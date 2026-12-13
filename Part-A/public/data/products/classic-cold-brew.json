@@ -1,0 +1,158 @@
+{
+  "id": "classic-cold-brew",
+  "slug": "classic-cold-brew",
+  "name": "Daily Brew Classic Cold Brew",
+  "subtitle": "100% Single-Origin Chikmagalur Arabica — Slow-Steeped for 18 Hours",
+  "tagline": "Velvety, naturally sweet, zero bitterness.",
+  "pack": "200 ml × 6 pack",
+  "badge": "Bestseller",
+  "roastLevel": "Medium-Dark Roast",
+  "caffeinePerBottle": "140 mg",
+  "price": 540,
+  "mrp": 600,
+  "currency": "₹",
+  "discountLabel": "10% OFF",
+  "rating": 4.8,
+  "reviewCount": 128,
+  "inStock": true,
+  "stockNote": "Freshly brewed in small batches • Ready to ship",
+  "description": "Crafted from 100% single-origin Chikmagalur Arabica beans, Daily Brew Classic Cold Brew is coarsely ground and cold-steeped in triple-filtered water for 18 slow hours. The result is an effortlessly smooth, low-acid coffee with rich dark cocoa undertones and a clean caramel finish—ready to pour straight from the bottle.",
+  "images": [
+    {
+      "src": "/images/classic-can-hero.jpg",
+      "alt": "Daily Brew Classic Cold Brew 200 ml chilled espresso-and-cream can beside a tall glass of iced cold brew coffee",
+      "caption": "200 ml Chilled Cold Brew Can"
+    },
+    {
+      "src": "/images/classic-can-pack.jpg",
+      "alt": "Daily Brew Classic Cold Brew 200 ml × 6 pack carrier box of chilled coffee cans with iced glass",
+      "caption": "200 ml × 6 Pack Box"
+    },
+    {
+      "src": "/images/classic-can-pour.jpg",
+      "alt": "Daily Brew Classic Cold Brew poured over crystal ice cubes in a fluted glass",
+      "caption": "Smooth Over Ice"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "slow-steeped",
+      "icon": "clock",
+      "title": "18-Hour Slow Cold Steep",
+      "description": "Extracted exclusively with cold water to unlock deep chocolate and roasted nut notes without harsh bitterness."
+    },
+    {
+      "id": "low-acidity",
+      "icon": "shield-check",
+      "title": "65% Lower Acidity",
+      "description": "Gentle on your stomach compared to hot-brewed iced coffee, making it ideal for daily mornings and afternoon pick-me-ups."
+    },
+    {
+      "id": "clean-label",
+      "icon": "leaf",
+      "title": "Zero Sugar & Preservatives",
+      "description": "Just 100% specialty-grade Arabica beans and purified water—naturally low calorie with no artificial flavors or stabilizers."
+    }
+  ],
+  "ingredients": {
+    "summary": "Pure, honest ingredients brewed without shortcuts.",
+    "items": [
+      {
+        "name": "Triple-Filtered Purified Water",
+        "detail": "Balanced mineral profile for clean extraction"
+      },
+      {
+        "name": "100% Specialty Arabica Coffee (Chikmagalur)",
+        "detail": "Ethically sourced, medium-dark roasted single-origin beans"
+      }
+    ],
+    "highlights": [
+      "0g Added Sugar",
+      "Vegan & Dairy-Free",
+      "Gluten-Free",
+      "No Artificial Preservatives"
+    ],
+    "nutritionPerBottle": {
+      "servingSize": "200 ml (1 Bottle)",
+      "energy": "8 kcal",
+      "sugar": "0 g",
+      "caffeine": "~140 mg"
+    }
+  },
+  "howToServe": [
+    {
+      "step": 1,
+      "title": "Chill & Shake Gently",
+      "description": "Refrigerate at 2–4°C and give the bottle a gentle swirl before opening to blend the natural coffee oils."
+    },
+    {
+      "step": 2,
+      "title": "Pour Over Fresh Ice",
+      "description": "Fill a tall glass with ice cubes and pour 200 ml of Classic Cold Brew straight over for a crisp, café-style black coffee."
+    },
+    {
+      "step": 3,
+      "title": "Customize Your Ritual",
+      "description": "Enjoy black, or top with 50 ml of oat milk, cold dairy milk, or tonic water and an orange peel twist."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "what-is-cold-brew",
+      "question": "What is cold brew coffee?",
+      "answer": "Cold brew coffee is made by steeping coarsely ground coffee beans in cold, filtered water for 18 hours instead of using hot water. This slow extraction produces a naturally sweeter, smoother, and 65% less acidic cup than traditional hot-brewed iced coffee."
+    },
+    {
+      "id": "shelf-life-opened",
+      "question": "How long does it last after opening?",
+      "answer": "Once opened, keep the bottle refrigerated with the cap tightly sealed and enjoy within 48 hours for peak aroma and freshness. Unopened bottles stay fresh for up to 90 days when stored in a cool, dark place or refrigerated."
+    },
+    {
+      "id": "how-to-serve",
+      "question": "How should I serve it?",
+      "answer": "Daily Brew Classic Cold Brew is ready to drink—no dilution needed. Serve it chilled straight from the fridge over a glass of ice, or add a splash of milk, oat milk, or a slice of citrus for a refreshing cold brew tonic."
+    },
+    {
+      "id": "contains-caffeine",
+      "question": "Does it contain caffeine?",
+      "answer": "Yes. Each 200 ml bottle contains approximately 140 mg of natural caffeine from 100% Arabica beans—roughly equivalent to a double shot of espresso, giving you steady focus without the sudden crash."
+    }
+  ],
+  "reviews": {
+    "demoNotice": "Sample demonstration reviews shown to illustrate customer feedback layout.",
+    "averageRating": 4.8,
+    "totalReviews": 128,
+    "items": [
+      {
+        "id": "rev-classic-1",
+        "author": "Aarav Mehta",
+        "location": "Bengaluru",
+        "rating": 5,
+        "date": "November 24, 2026",
+        "title": "Zero bitterness, pure café quality at home",
+        "comment": "I switched from instant iced coffee to the Daily Brew Classic 6-pack last month. The dark cocoa finish is genuinely smooth even completely black over ice.",
+        "verified": true
+      },
+      {
+        "id": "rev-classic-2",
+        "author": "Priya Nair",
+        "location": "Mumbai",
+        "rating": 5,
+        "date": "November 15, 2026",
+        "title": "My 9 AM work-from-home staple",
+        "comment": "200 ml is the exact portion I need before standup calls. Very gentle on the stomach compared to hot Americanos, and love that there is zero added sugar.",
+        "verified": true
+      },
+      {
+        "id": "rev-classic-3",
+        "author": "Rohan Kulkarni",
+        "location": "Pune",
+        "rating": 4,
+        "date": "October 30, 2026",
+        "title": "Great paired with oat milk",
+        "comment": "Really crisp flavor profile. I pour one bottle over ice with a splash of oat milk and it beats every coffee shop cold brew near my office.",
+        "verified": true
+      }
+    ]
+  }
+}

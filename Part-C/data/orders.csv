@@ -1,0 +1,1001 @@
+order_id,customer_phone,customer_name,created_at,status,courier,awb,pincode,items,total
+DB10231,9876500011,Asha R,2026-11-20T10:12:00,shipped,Delhivery,DL883201,560034,Cold Brew 6-pack x1,540
+DB10232,9876500022,Rohit K,2026-11-21T14:40:00,delivered,BlueDart,BD772110,400050,Beans 250g x2,798
+DB10233,9876500011,Asha R,2026-11-25T09:05:00,packed,,,560034,Instant Coffee x3,747
+DB10234,9876500033,Meera S,2026-11-18T18:22:00,returned,Delhivery,DL883355,110017,Cold Brew 6-pack x1,540
+DB10235,9811223344,Vikram Malhotra,2026-12-02T08:34:55,shipped,DTDC,DT851586,110016,"Mechanical Keyboard RGB x1, USB-C Fast Charger 65W x1",5398
+DB10236,9876543210,Ananya Iyer,2026-12-11T11:34:55,shipped,Ekart,EK734257,600042,French Press 600ml x1,1299
+DB10237,7207446660,Shruti Sinha,2026-12-12T14:52:04,packed,BlueDart,BD486451,700001,Stainless Steel Flask 1L x2,1598
+DB10238,9643171390,Sneha Sharma,2026-11-20T05:28:56,returned,BlueDart,BD432756,110017,"Mechanical Keyboard RGB x2, Instant Coffee x3",8545
+DB10239,6177115921,Rhea Sinha,2026-11-14T16:06:59,returned,Delhivery,DL248156,201301,Yoga Mat Anti-Slip 6mm x1,899
+DB10240,9265423511,Sanjay Pillai,2026-10-29T18:23:15,delivered,Ekart,EK206345,560066,Pour Over Filter Pack x1,349
+DB10241,8687056856,Lakshmi Desai,2026-10-23T09:40:17,delivered,Ekart,EK577242,560102,"Smartwatch Fitness Band x1, Running Shoes Ultra x1",6498
+DB10242,6513709859,Nisha Patel,2026-10-31T07:33:54,returned,BlueDart,BD173420,400076,Noise Cancelling Headphones x1,5499
+DB10243,7884247451,Isha Jain,2026-12-11T16:01:28,shipped,Ekart,EK713334,500001,USB-C Fast Charger 65W x1,1499
+DB10244,9699016272,Rajesh Jain,2026-10-19T04:48:12,delivered,BlueDart,BD626204,110017,"Stainless Steel Flask 1L x1, Organic Green Tea Tin x1, Electric Kettle 1.5L x1",2647
+DB10245,8620450533,Aditya Shetty,2026-10-27T01:51:42,delivered,Ekart,EK694118,380015,Smartwatch Fitness Band x2,6998
+DB10246,9759464743,Manish Kapoor,2026-10-24T18:49:08,returned,Delhivery,DL048964,560066,"Ceramic Coffee Mug Set x1, French Press 600ml x1, Yoga Mat Anti-Slip 6mm x1",2847
+DB10247,6578091343,Bhavna Shah,2026-12-02T12:14:10,delivered,Ekart,EK241502,302001,Mechanical Keyboard RGB x1,3899
+DB10248,6043315410,Tarun Shah,2026-11-19T18:41:07,returned,DTDC,DT856257,110017,"French Press 600ml x2, Yoga Mat Anti-Slip 6mm x1",3497
+DB10249,7310033092,Asha Desai,2026-12-03T13:04:39,shipped,BlueDart,BD761707,400076,Yoga Mat Anti-Slip 6mm x1,899
+DB10250,7110475412,Pallavi Saxena,2026-12-01T11:12:50,delivered,BlueDart,BD422849,110075,"LED Desk Lamp Touch x1, Cotton Kurta Set x3",5096
+DB10251,9544796275,Mohit Gupta,2026-12-10T22:51:49,shipped,DTDC,DT041659,500001,"Pour Over Filter Pack x1, Smartwatch Fitness Band x1, French Press 600ml x1",5147
+DB10252,6359255562,Pranav Verma,2026-10-28T17:34:34,returned,Delhivery,DL975923,462001,"Running Shoes Ultra x2, Smartwatch Fitness Band x1",9497
+DB10253,9467866912,Siddharth Gandhi,2026-12-11T06:45:00,shipped,Ekart,EK103266,560001,French Press 600ml x1,1299
+DB10254,8731585149,Sameer Mehta,2026-11-20T16:56:47,delivered,DTDC,DT158377,400076,"USB-C Fast Charger 65W x1, Mechanical Keyboard RGB x1",5398
+DB10255,7677005184,Suresh Mehta,2026-11-12T18:07:50,delivered,Delhivery,DL857327,160017,Denim Jacket Classic x1,2199
+DB10256,8010310518,Sakshi Mishra,2026-11-06T05:25:47,returned,DTDC,DT386490,400076,Beans 250g x1,399
+DB10257,6177115921,Rhea Sinha,2026-12-11T03:18:18,packed,,,201301,Pour Over Filter Pack x1,349
+DB10258,7678544587,Kavita Saxena,2026-12-12T00:38:10,shipped,DTDC,DT597794,500001,Wireless Earbuds Pro x1,2499
+DB10259,9467866912,Siddharth Gandhi,2026-12-08T21:33:55,shipped,Ekart,EK102776,560001,"Electric Kettle 1.5L x1, USB-C Fast Charger 65W x2",4347
+DB10260,6284639208,Ritu Pillai,2026-12-05T10:26:55,delivered,BlueDart,BD103037,226001,"Stainless Steel Flask 1L x2, Noise Cancelling Headphones x2",12596
+DB10261,7667010651,Chirag Tiwari,2026-12-09T01:33:48,shipped,BlueDart,BD277707,400076,Cotton Kurta Set x1,1299
+DB10262,9827553942,Swati Shah,2026-12-13T10:54:01,packed,Ekart,EK799840,302001,USB-C Fast Charger 65W x1,1499
+DB10263,9207016016,Neha Trivedi,2026-12-05T00:58:35,shipped,Delhivery,DL467179,560066,"Ceramic Coffee Mug Set x1, Organic Green Tea Tin x1, Noise Cancelling Headphones x1",6647
+DB10264,6769453147,Roshni Pillai,2026-11-02T17:12:57,delivered,Ekart,EK246657,400076,"Wireless Earbuds Pro x1, Cotton Kurta Set x1",3798
+DB10265,8834735977,Vikram Trivedi,2026-11-28T10:44:29,shipped,Ekart,EK433800,462001,Mechanical Keyboard RGB x1,3899
+DB10266,9489025039,Lakshmi Chauhan,2026-11-08T12:43:51,delivered,DTDC,DT619318,201301,Mechanical Keyboard RGB x3,11697
+DB10267,6277434873,Varun Tiwari,2026-11-05T05:37:46,delivered,Delhivery,DL077119,411001,Pour Over Filter Pack x2,698
+DB10268,7009788208,Sanjay Desai,2026-12-02T03:24:09,shipped,DTDC,DT787125,110075,French Press 600ml x1,1299
+DB10269,6984789611,Lakshmi Saxena,2026-12-10T06:41:04,delivered,Ekart,EK548214,682001,Noise Cancelling Headphones x1,5499
+DB10270,6785289226,Sneha Dubey,2026-11-07T00:44:41,delivered,BlueDart,BD666785,600001,"Organic Green Tea Tin x1, French Press 600ml x1, Cold Brew 6-pack x1",2338
+DB10271,7228421020,Farhan Agarwal,2026-11-26T01:31:30,returned,Delhivery,DL290846,560034,Yoga Mat Anti-Slip 6mm x2,1798
+DB10272,8927129666,Lakshmi Mehta,2026-12-06T05:37:22,returned,BlueDart,BD673899,560102,"Ceramic Coffee Mug Set x1, Laptop Backpack 28L x2",3847
+DB10273,9432898614,Aarav Gandhi,2026-12-07T10:01:21,shipped,DTDC,DT318848,400076,Wireless Earbuds Pro x1,2499
+DB10274,8652735435,Siddharth Varma,2026-11-25T04:48:28,delivered,Delhivery,DL054851,201301,Pour Over Filter Pack x1,349
+DB10275,9433218196,Simran Iyer,2026-11-24T14:57:19,delivered,BlueDart,BD544926,110017,Stainless Steel Flask 1L x1,799
+DB10276,8166587603,Tanvi Joshi,2026-11-17T00:28:46,delivered,Ekart,EK611062,160017,Organic Green Tea Tin x1,499
+DB10277,7939982455,Pranav Iyer,2026-11-07T01:39:39,delivered,Ekart,EK677622,380015,USB-C Fast Charger 65W x1,1499
+DB10278,7478872874,Sameer Gupta,2026-11-07T10:50:42,delivered,Ekart,EK702851,400050,Noise Cancelling Headphones x1,5499
+DB10279,6594013990,Shruti Chauhan,2026-12-12T11:11:36,packed,DTDC,DT470229,462001,Running Shoes Ultra x2,5998
+DB10280,9016668700,Karan Reddy,2026-12-10T10:59:33,delivered,Delhivery,DL067949,395007,Smartwatch Fitness Band x2,6998
+DB10281,8017426841,Sneha Shetty,2026-12-02T10:02:15,delivered,Ekart,EK772519,380001,"Noise Cancelling Headphones x1, Laptop Backpack 28L x1",7098
+DB10282,8075626368,Sameer Iyer,2026-10-24T05:53:50,delivered,BlueDart,BD094818,462001,Electric Kettle 1.5L x1,1349
+DB10283,7445189520,Gaurav Saxena,2026-10-22T23:01:58,delivered,Delhivery,DL182043,201301,LED Desk Lamp Touch x1,1199
+DB10284,7992618914,Pranav Gupta,2026-11-22T14:13:28,shipped,BlueDart,BD608564,122001,Pour Over Filter Pack x1,349
+DB10285,9727889579,Ananya Nair,2026-12-01T00:51:45,shipped,Delhivery,DL952004,160017,Smartwatch Fitness Band x1,3499
+DB10286,9863536541,Farhan Kulkarni,2026-12-12T13:22:40,shipped,BlueDart,BD788614,700001,Organic Green Tea Tin x1,499
+DB10287,9265423511,Sanjay Pillai,2026-11-21T14:17:20,shipped,Delhivery,DL382496,560066,Denim Jacket Classic x1,2199
+DB10288,8809202428,Sanjay Kapoor,2026-11-30T07:00:28,delivered,Ekart,EK007942,560066,USB-C Fast Charger 65W x1,1499
+DB10289,8757584419,Yash Rao,2026-12-07T07:57:02,shipped,DTDC,DT028914,380015,Pour Over Filter Pack x2,698
+DB10290,6752895392,Divya Kapoor,2026-11-26T19:02:04,delivered,DTDC,DT547435,560066,Organic Green Tea Tin x3,1497
+DB10291,8016571208,Ananya Mishra,2026-12-12T19:04:55,packed,BlueDart,BD687681,800001,"Instant Coffee x1, Yoga Mat Anti-Slip 6mm x2",2047
+DB10292,7665905151,Nisha Shetty,2026-12-05T19:12:31,shipped,BlueDart,BD017537,600042,Cold Brew 6-pack x1,540
+DB10293,7088210099,Farhan Reddy,2026-12-07T04:43:10,shipped,BlueDart,BD375047,560066,"Electric Kettle 1.5L x1, Cotton Kurta Set x2, Cold Brew 6-pack x1",4487
+DB10294,9448183219,Simran Sharma,2026-11-29T21:22:13,delivered,BlueDart,BD192124,462001,"Stainless Steel Flask 1L x1, Denim Jacket Classic x1, Mechanical Keyboard RGB x3",14695
+DB10295,8324876329,Yash Verma,2026-10-27T20:38:26,delivered,Delhivery,DL605664,395007,Denim Jacket Classic x1,2199
+DB10296,9306738302,Aditya Trivedi,2026-12-12T13:16:57,packed,,,600001,Cold Brew 6-pack x1,540
+DB10297,9544796275,Mohit Gupta,2026-10-24T06:50:28,delivered,Delhivery,DL332541,500001,"Pour Over Filter Pack x1, Cold Brew 6-pack x2",1429
+DB10298,6113055488,Rhea Shetty,2026-11-25T11:04:40,delivered,DTDC,DT058319,560034,Pour Over Filter Pack x1,349
+DB10299,9172400504,Bhavna Tiwari,2026-12-04T02:13:59,returned,Delhivery,DL207049,560034,"Instant Coffee x1, Pour Over Filter Pack x1",598
+DB10300,6461200471,Sneha Dubey,2026-12-09T06:39:17,shipped,Delhivery,DL767699,122001,Cold Brew 6-pack x1,540
+DB10301,8166587603,Tanvi Joshi,2026-12-12T18:49:51,packed,BlueDart,BD928456,160017,Electric Kettle 1.5L x1,1349
+DB10302,7777252287,Swati Shah,2026-12-12T04:57:28,packed,DTDC,DT498227,400001,Smartwatch Fitness Band x1,3499
+DB10303,7066504427,Gaurav Dubey,2026-10-28T10:31:40,delivered,Delhivery,DL653331,110075,USB-C Fast Charger 65W x1,1499
+DB10304,8644249363,Mohit Dubey,2026-10-16T19:58:34,delivered,DTDC,DT652170,122001,Cold Brew 6-pack x1,540
+DB10305,7922220644,Yash Kapoor,2026-11-24T22:47:06,delivered,DTDC,DT636205,302001,Ceramic Coffee Mug Set x1,649
+DB10306,6594013990,Shruti Chauhan,2026-10-30T19:36:07,delivered,DTDC,DT003342,462001,Mechanical Keyboard RGB x1,3899
+DB10307,7405153195,Simran Singh,2026-12-03T05:36:49,shipped,Delhivery,DL261534,201301,Ceramic Coffee Mug Set x2,1298
+DB10308,8102707903,Sagar Joshi,2026-10-28T00:38:10,returned,Delhivery,DL122338,395007,Ceramic Coffee Mug Set x1,649
+DB10309,8259532787,Pallavi Subramanian,2026-11-25T20:22:01,shipped,DTDC,DT253042,500081,"LED Desk Lamp Touch x1, USB-C Fast Charger 65W x1",2698
+DB10310,7705516940,Rohit Yadav,2026-11-29T22:10:07,delivered,DTDC,DT787255,700091,USB-C Fast Charger 65W x1,1499
+DB10311,9318699938,Sameer Reddy,2026-10-30T19:53:53,delivered,BlueDart,BD337363,560066,Laptop Backpack 28L x1,1599
+DB10312,7137977236,Shruti Bhat,2026-11-23T12:16:27,shipped,DTDC,DT390789,700091,Organic Green Tea Tin x1,499
+DB10313,9100623120,Sagar Desai,2026-11-23T02:33:44,delivered,Ekart,EK341514,400050,"Denim Jacket Classic x1, Yoga Mat Anti-Slip 6mm x2",3997
+DB10314,9643171390,Sneha Sharma,2026-12-11T13:00:43,packed,,,110017,"Mechanical Keyboard RGB x1, Running Shoes Ultra x1",6898
+DB10315,7995342836,Manish Mishra,2026-12-01T15:47:21,delivered,DTDC,DT044566,411038,"Cold Brew 6-pack x1, USB-C Fast Charger 65W x3",5037
+DB10316,6955276365,Kavita Pillai,2026-12-10T23:20:22,shipped,Ekart,EK751536,560034,"Noise Cancelling Headphones x1, Cotton Kurta Set x2",8097
+DB10317,6923226025,Chirag Sharma,2026-12-02T04:47:55,delivered,Ekart,EK553666,226001,"Yoga Mat Anti-Slip 6mm x1, Running Shoes Ultra x1",3898
+DB10318,7277221704,Aditya Sharma,2026-12-09T19:54:04,shipped,Ekart,EK636186,400050,Pour Over Filter Pack x1,349
+DB10319,8346800722,Jalp Mishra,2026-12-12T16:59:44,packed,,,700091,"USB-C Fast Charger 65W x1, Cold Brew 6-pack x1",2039
+DB10320,6267658617,Pallavi Trivedi,2026-11-27T12:05:52,shipped,DTDC,DT802566,226001,Pour Over Filter Pack x1,349
+DB10321,6046226567,Ananya Dubey,2026-12-12T09:39:42,packed,,,682001,"USB-C Fast Charger 65W x1, Wireless Earbuds Pro x2",6497
+DB10322,6532690973,Priya Trivedi,2026-11-11T06:22:55,delivered,BlueDart,BD716938,395007,LED Desk Lamp Touch x2,2398
+DB10323,6401658202,Aditya Sharma,2026-12-13T04:52:59,packed,DTDC,DT469263,682001,Electric Kettle 1.5L x1,1349
+DB10324,7952694958,Rohit Jain,2026-12-08T16:32:40,shipped,BlueDart,BD484137,160017,Yoga Mat Anti-Slip 6mm x1,899
+DB10325,8106903311,Farhan Pillai,2026-12-11T01:06:45,packed,,,700091,Organic Green Tea Tin x1,499
+DB10326,9388608680,Rahul Varma,2026-12-06T08:09:53,shipped,Delhivery,DL412577,400050,Instant Coffee x1,249
+DB10327,9201836675,Suresh Sinha,2026-12-06T09:24:02,shipped,Delhivery,DL912418,400001,"Wireless Earbuds Pro x1, Instant Coffee x1",2748
+DB10328,9201836675,Suresh Sinha,2026-12-04T17:00:42,shipped,Ekart,EK081647,400001,Cold Brew 6-pack x1,540
+DB10329,6346706562,Vidya Mishra,2026-11-13T07:22:50,returned,Delhivery,DL600531,160017,Pour Over Filter Pack x2,698
+DB10330,8075626368,Sameer Iyer,2026-12-08T01:02:49,delivered,DTDC,DT583938,462001,Noise Cancelling Headphones x1,5499
+DB10331,8695944064,Rhea Gupta,2026-11-25T04:34:31,shipped,BlueDart,BD731495,110001,Cotton Kurta Set x1,1299
+DB10332,7666683272,Priya Sinha,2026-11-29T16:00:05,returned,BlueDart,BD419562,400050,Smartwatch Fitness Band x3,10497
+DB10333,7964990913,Rahul Trivedi,2026-12-08T00:10:23,shipped,BlueDart,BD890309,380001,"Pour Over Filter Pack x1, Running Shoes Ultra x1",3348
+DB10334,8010310518,Sakshi Mishra,2026-12-10T23:16:43,packed,,,400076,Beans 250g x1,399
+DB10335,8146591166,Vidya Nair,2026-11-19T10:17:35,delivered,Delhivery,DL864035,560034,Cotton Kurta Set x1,1299
+DB10336,9438983640,Shruti Rao,2026-10-26T15:20:17,delivered,Ekart,EK852701,226001,"Instant Coffee x1, Cotton Kurta Set x3",4146
+DB10337,8914865281,Tanvi Sinha,2026-12-12T07:02:50,packed,,,380001,Wireless Earbuds Pro x1,2499
+DB10338,6632016328,Tanvi Singh,2026-11-21T04:58:27,delivered,BlueDart,BD471566,500001,Organic Green Tea Tin x1,499
+DB10339,8897558556,Rohit Shah,2026-10-18T23:33:07,delivered,Ekart,EK614982,462001,Wireless Earbuds Pro x1,2499
+DB10340,7510762268,Divya Patel,2026-12-09T12:13:47,shipped,Ekart,EK323008,395007,"Ceramic Coffee Mug Set x1, USB-C Fast Charger 65W x1",2148
+DB10341,6046226567,Ananya Dubey,2026-12-06T20:30:29,shipped,Delhivery,DL169236,682001,"Ceramic Coffee Mug Set x1, Denim Jacket Classic x1, USB-C Fast Charger 65W x1",4347
+DB10342,7271111615,Mohit Patel,2026-11-24T23:31:57,delivered,DTDC,DT024972,226001,Electric Kettle 1.5L x1,1349
+DB10343,9983584168,Aditya Sinha,2026-12-12T17:48:57,packed,,,500001,"Instant Coffee x2, Denim Jacket Classic x2",4896
+DB10344,7165604945,Divya Desai,2026-11-26T16:38:31,shipped,DTDC,DT611952,122001,Cotton Kurta Set x2,2598
+DB10345,8859770348,Pranav Desai,2026-12-11T23:34:49,packed,,,201301,"Denim Jacket Classic x1, Noise Cancelling Headphones x1",7698
+DB10346,8685160481,Arjun Joshi,2026-11-28T09:02:48,shipped,Ekart,EK932302,500001,"Cotton Kurta Set x3, Mechanical Keyboard RGB x2",11695
+DB10347,7473647102,Asha Yadav,2026-12-12T12:16:50,packed,,,500001,Smartwatch Fitness Band x1,3499
+DB10348,9793597820,Pallavi Varma,2026-12-04T14:31:38,delivered,Delhivery,DL901380,500001,Denim Jacket Classic x3,6597
+DB10349,9422410988,Mohit Trivedi,2026-11-18T19:07:34,delivered,DTDC,DT553566,122001,Ceramic Coffee Mug Set x2,1298
+DB10350,9811223344,Vikram Malhotra,2026-10-27T01:48:02,delivered,BlueDart,BD091843,110016,Electric Kettle 1.5L x1,1349
+DB10351,9618175344,Aarav Dubey,2026-11-25T04:33:15,shipped,DTDC,DT057397,400050,Electric Kettle 1.5L x2,2698
+DB10352,8127799799,Isha Kulkarni,2026-11-29T15:10:37,returned,BlueDart,BD289802,560001,Instant Coffee x1,249
+DB10353,8253817933,Sneha Dubey,2026-11-07T08:37:27,returned,Delhivery,DL783332,560001,"Instant Coffee x1, Pour Over Filter Pack x1",598
+DB10354,6533963605,Neha Singh,2026-11-19T06:48:39,returned,Ekart,EK128715,302001,"LED Desk Lamp Touch x1, Instant Coffee x1",1448
+DB10355,7946368872,Sagar Tiwari,2026-10-20T20:40:28,delivered,BlueDart,BD341411,560034,LED Desk Lamp Touch x2,2398
+DB10356,7160529751,Pooja Subramanian,2026-12-02T04:10:19,delivered,Delhivery,DL409836,560102,"Smartwatch Fitness Band x1, Ceramic Coffee Mug Set x1, French Press 600ml x1",5447
+DB10357,9432898614,Aarav Gandhi,2026-11-20T09:42:37,delivered,BlueDart,BD772942,400076,"Beans 250g x1, Smartwatch Fitness Band x3",10896
+DB10358,6888610158,Harsh Tiwari,2026-11-09T17:41:42,delivered,Ekart,EK460523,110075,"Stainless Steel Flask 1L x2, Beans 250g x1",1997
+DB10359,9827553942,Swati Shah,2026-12-06T09:33:20,shipped,Ekart,EK567566,302001,Running Shoes Ultra x1,2999
+DB10360,8253817933,Sneha Dubey,2026-11-22T19:39:04,shipped,Delhivery,DL472927,560001,"Running Shoes Ultra x1, French Press 600ml x2",5597
+DB10361,9216558523,Vikram Pillai,2026-12-12T16:44:01,packed,,,700091,"Noise Cancelling Headphones x1, Wireless Earbuds Pro x3, Beans 250g x1",13395
+DB10362,8927065379,Farhan Kapoor,2026-11-03T01:25:15,delivered,Ekart,EK301367,411038,Electric Kettle 1.5L x3,4047
+DB10363,7257991366,Farhan Kulkarni,2026-10-20T16:52:50,delivered,Ekart,EK647501,201301,Pour Over Filter Pack x1,349
+DB10364,6524372805,Sanjay Joshi,2026-12-07T23:17:11,shipped,Delhivery,DL926764,110075,Pour Over Filter Pack x1,349
+DB10365,7635315313,Kavita Trivedi,2026-12-12T01:59:03,shipped,Ekart,EK189813,302001,"Pour Over Filter Pack x1, Wireless Earbuds Pro x1, LED Desk Lamp Touch x1",4047
+DB10366,6401658202,Aditya Sharma,2026-11-27T05:40:07,shipped,Delhivery,DL118458,682001,Cold Brew 6-pack x1,540
+DB10367,8834735977,Vikram Trivedi,2026-11-17T17:00:27,returned,BlueDart,BD975859,462001,Cotton Kurta Set x1,1299
+DB10368,6632016328,Tanvi Singh,2026-12-01T08:26:17,shipped,BlueDart,BD954296,500001,Mechanical Keyboard RGB x1,3899
+DB10369,9002578729,Rohit Sinha,2026-11-30T17:07:11,shipped,BlueDart,BD831435,440001,Denim Jacket Classic x1,2199
+DB10370,6981693406,Varun Saxena,2026-12-09T13:56:40,shipped,Delhivery,DL418186,110001,Instant Coffee x1,249
+DB10371,7964990913,Rahul Trivedi,2026-12-10T14:28:31,shipped,BlueDart,BD611284,380001,USB-C Fast Charger 65W x1,1499
+DB10372,9544796275,Mohit Gupta,2026-11-05T05:56:49,delivered,Delhivery,DL256258,500001,Laptop Backpack 28L x1,1599
+DB10373,9876500033,Meera S,2026-10-26T09:52:47,delivered,BlueDart,BD694053,110017,"Noise Cancelling Headphones x1, Organic Green Tea Tin x3",6996
+DB10374,6532690973,Priya Trivedi,2026-12-07T15:37:56,shipped,BlueDart,BD414651,395007,"Instant Coffee x3, Stainless Steel Flask 1L x1",1546
+DB10375,6046226567,Ananya Dubey,2026-12-06T14:07:12,shipped,BlueDart,BD778816,682001,Cotton Kurta Set x2,2598
+DB10376,9827448570,Sakshi Kapoor,2026-10-24T03:19:08,delivered,Delhivery,DL972832,462001,French Press 600ml x1,1299
+DB10377,9950052812,Gaurav Yadav,2026-11-30T03:27:34,delivered,BlueDart,BD814474,500081,Cold Brew 6-pack x1,540
+DB10378,8752654793,Meera Saxena,2026-10-25T21:41:58,returned,Delhivery,DL797050,560001,Smartwatch Fitness Band x1,3499
+DB10379,6923747407,Pallavi Nair,2026-11-29T02:12:55,delivered,Delhivery,DL673188,440001,"Noise Cancelling Headphones x2, Pour Over Filter Pack x1",11347
+DB10380,7827109104,Pallavi Subramanian,2026-12-10T03:06:58,shipped,BlueDart,BD841772,400050,Noise Cancelling Headphones x1,5499
+DB10381,7235369378,Sakshi Subramanian,2026-12-11T13:26:30,packed,,,380001,Beans 250g x1,399
+DB10382,8717744905,Simran Saxena,2026-11-19T11:08:24,returned,Ekart,EK256862,600001,Pour Over Filter Pack x2,698
+DB10383,8386922219,Nisha Tiwari,2026-10-21T17:19:52,delivered,DTDC,DT690674,682001,Instant Coffee x1,249
+DB10384,6981693406,Varun Saxena,2026-11-29T07:17:06,delivered,Delhivery,DL436371,110001,"Denim Jacket Classic x1, Wireless Earbuds Pro x2",7197
+DB10385,7188442258,Swati Saxena,2026-12-05T06:21:56,shipped,BlueDart,BD609310,400076,Denim Jacket Classic x1,2199
+DB10386,8827422579,Harsh Yadav,2026-12-11T22:07:14,shipped,Delhivery,DL414545,110017,"Stainless Steel Flask 1L x2, Smartwatch Fitness Band x1",5097
+DB10387,7705516940,Rohit Yadav,2026-11-27T05:04:38,delivered,Delhivery,DL624755,700091,Pour Over Filter Pack x1,349
+DB10388,6239240758,Manish Singh,2026-12-09T14:45:18,shipped,DTDC,DT343961,800001,"French Press 600ml x1, Pour Over Filter Pack x3",2346
+DB10389,7995342836,Manish Mishra,2026-12-12T12:00:16,shipped,DTDC,DT473820,411038,Noise Cancelling Headphones x1,5499
+DB10390,9306738302,Aditya Trivedi,2026-11-05T02:37:32,delivered,Ekart,EK161768,600001,"Denim Jacket Classic x1, Cold Brew 6-pack x1, Wireless Earbuds Pro x1",5238
+DB10391,7415667652,Nikhil Desai,2026-12-11T14:42:30,packed,,,500081,Denim Jacket Classic x3,6597
+DB10392,9478686337,Karan Agarwal,2026-11-05T02:09:17,delivered,DTDC,DT320293,560034,Cold Brew 6-pack x2,1080
+DB10393,8520566474,Varun Iyer,2026-10-24T22:18:36,delivered,BlueDart,BD448123,201301,Stainless Steel Flask 1L x1,799
+DB10394,7932525002,Rhea Agarwal,2026-11-19T12:53:40,returned,BlueDart,BD810595,700001,Yoga Mat Anti-Slip 6mm x1,899
+DB10395,8422535841,Ananya Iyer,2026-12-07T13:42:33,shipped,BlueDart,BD424089,411001,Laptop Backpack 28L x3,4797
+DB10396,6359255562,Pranav Verma,2026-11-05T07:42:27,delivered,BlueDart,BD543962,462001,Noise Cancelling Headphones x1,5499
+DB10397,8685160481,Arjun Joshi,2026-11-11T08:42:00,delivered,BlueDart,BD397240,500001,Wireless Earbuds Pro x2,4998
+DB10398,9478686337,Karan Agarwal,2026-12-13T01:19:26,packed,Ekart,EK182091,560034,Cold Brew 6-pack x1,540
+DB10399,9429396856,Vikram Sinha,2026-12-08T10:19:06,delivered,Delhivery,DL429001,462001,Smartwatch Fitness Band x2,6998
+DB10400,6923226025,Chirag Sharma,2026-11-03T23:42:45,delivered,DTDC,DT572308,226001,"Yoga Mat Anti-Slip 6mm x1, Pour Over Filter Pack x1",1248
+DB10401,7009788208,Sanjay Desai,2026-10-18T01:25:55,delivered,BlueDart,BD036625,110075,"Stainless Steel Flask 1L x1, Laptop Backpack 28L x1",2398
+DB10402,7599281615,Rajesh Kapoor,2026-12-04T05:12:51,shipped,DTDC,DT151092,600042,Denim Jacket Classic x1,2199
+DB10403,7271111615,Mohit Patel,2026-12-09T18:42:37,shipped,DTDC,DT147541,226001,"French Press 600ml x1, Electric Kettle 1.5L x1",2648
+DB10404,6027278576,Swati Verma,2026-12-02T20:07:09,delivered,DTDC,DT215226,800001,USB-C Fast Charger 65W x1,1499
+DB10405,6634163894,Kavita Kapoor,2026-10-31T04:26:04,delivered,BlueDart,BD668788,411038,Yoga Mat Anti-Slip 6mm x2,1798
+DB10406,9213556909,Shruti Trivedi,2026-11-06T19:45:11,delivered,BlueDart,BD135030,201301,USB-C Fast Charger 65W x3,4497
+DB10407,9831367837,Lakshmi Pillai,2026-11-13T10:16:26,returned,BlueDart,BD863330,380001,"Pour Over Filter Pack x1, French Press 600ml x1",1648
+DB10408,8222591365,Rohit Pillai,2026-12-12T16:57:51,packed,,,302001,Wireless Earbuds Pro x1,2499
+DB10409,8010310518,Sakshi Mishra,2026-11-22T01:25:07,shipped,BlueDart,BD728476,400076,"Organic Green Tea Tin x1, Cold Brew 6-pack x1",1039
+DB10410,8487401640,Tarun Shah,2026-11-28T22:24:55,delivered,Ekart,EK678498,110001,Stainless Steel Flask 1L x1,799
+DB10411,6262473178,Isha Malhotra,2026-12-01T15:21:30,delivered,Delhivery,DL362891,122001,"Organic Green Tea Tin x1, USB-C Fast Charger 65W x1",1998
+DB10412,7952694958,Rohit Jain,2026-12-10T18:07:43,packed,,,160017,Ceramic Coffee Mug Set x1,649
+DB10413,7353462475,Pranav Saxena,2026-12-04T12:21:17,shipped,Delhivery,DL438303,800001,LED Desk Lamp Touch x1,1199
+DB10414,6681040915,Varun Chauhan,2026-12-11T12:15:55,packed,DTDC,DT683565,500001,"Pour Over Filter Pack x2, Smartwatch Fitness Band x1, Noise Cancelling Headphones x1",9696
+DB10415,9326773602,Ananya Agarwal,2026-11-15T22:57:00,delivered,Delhivery,DL422711,560066,"Stainless Steel Flask 1L x1, Cotton Kurta Set x1, French Press 600ml x3",5995
+DB10416,8918785191,Rhea Mehta,2026-11-07T04:06:05,delivered,BlueDart,BD545960,110017,"Laptop Backpack 28L x1, Stainless Steel Flask 1L x1",2398
+DB10417,6981693406,Varun Saxena,2026-11-09T10:43:55,delivered,BlueDart,BD481717,110001,Running Shoes Ultra x1,2999
+DB10418,7709521456,Chirag Chauhan,2026-11-24T00:18:25,shipped,DTDC,DT721970,400001,Running Shoes Ultra x1,2999
+DB10419,8834735977,Vikram Trivedi,2026-11-07T19:14:32,delivered,Delhivery,DL687409,462001,"Beans 250g x1, Stainless Steel Flask 1L x2, Yoga Mat Anti-Slip 6mm x1",2896
+DB10420,7228421020,Farhan Agarwal,2026-11-26T01:39:26,delivered,Delhivery,DL577871,560034,Pour Over Filter Pack x2,698
+DB10421,8897558556,Rohit Shah,2026-11-30T03:56:24,shipped,BlueDart,BD714708,462001,USB-C Fast Charger 65W x1,1499
+DB10422,7841616928,Tanvi Yadav,2026-12-10T12:35:04,packed,,,411038,USB-C Fast Charger 65W x1,1499
+DB10423,9433218196,Simran Iyer,2026-10-24T01:17:39,returned,BlueDart,BD121461,110017,Organic Green Tea Tin x2,998
+DB10424,8075626368,Sameer Iyer,2026-11-29T13:28:58,delivered,Ekart,EK542356,462001,Yoga Mat Anti-Slip 6mm x1,899
+DB10425,6734540193,Gaurav Subramanian,2026-10-26T20:10:03,delivered,Delhivery,DL893199,600042,Smartwatch Fitness Band x1,3499
+DB10426,7731217271,Rahul Mehta,2026-11-20T10:44:12,delivered,Ekart,EK480727,226001,"LED Desk Lamp Touch x1, Pour Over Filter Pack x1",1548
+DB10427,6734540193,Gaurav Subramanian,2026-11-29T19:10:42,delivered,DTDC,DT339055,600042,Running Shoes Ultra x1,2999
+DB10428,7666683272,Priya Sinha,2026-11-11T01:08:33,delivered,DTDC,DT868512,400050,Ceramic Coffee Mug Set x1,649
+DB10429,8356939290,Varun Tiwari,2026-11-21T16:50:12,delivered,Ekart,EK491111,560102,"Electric Kettle 1.5L x1, Noise Cancelling Headphones x1",6848
+DB10430,6325431074,Bhavna Agarwal,2026-12-09T21:57:04,packed,,,400001,Noise Cancelling Headphones x1,5499
+DB10431,9124127238,Harsh Rao,2026-11-28T11:12:05,shipped,Ekart,EK660538,380001,Mechanical Keyboard RGB x1,3899
+DB10432,6312241797,Sneha Pillai,2026-12-10T01:32:55,delivered,Delhivery,DL258955,411001,LED Desk Lamp Touch x3,3597
+DB10433,9643171390,Sneha Sharma,2026-12-06T12:42:56,shipped,Ekart,EK262658,110017,Stainless Steel Flask 1L x1,799
+DB10434,8847818913,Rhea Gandhi,2026-12-09T17:36:39,packed,BlueDart,BD531106,500081,LED Desk Lamp Touch x1,1199
+DB10435,6806867177,Aditya Chauhan,2026-11-30T20:10:54,returned,BlueDart,BD752334,400076,Stainless Steel Flask 1L x1,799
+DB10436,8765991624,Aditya Tiwari,2026-10-29T13:17:50,delivered,BlueDart,BD091179,500081,French Press 600ml x1,1299
+DB10437,8685160481,Arjun Joshi,2026-12-11T08:09:49,packed,,,500001,Instant Coffee x1,249
+DB10438,9943114262,Swati Singh,2026-11-16T03:53:57,delivered,Ekart,EK224029,302001,"Beans 250g x3, Pour Over Filter Pack x3",2244
+DB10439,8498182992,Isha Pillai,2026-12-10T09:01:08,delivered,DTDC,DT139080,400001,French Press 600ml x1,1299
+DB10440,9937452991,Divya Verma,2026-12-12T07:29:09,packed,BlueDart,BD447315,462001,"Running Shoes Ultra x1, Organic Green Tea Tin x1",3498
+DB10441,7228421020,Farhan Agarwal,2026-11-20T09:22:12,returned,DTDC,DT619942,560034,"USB-C Fast Charger 65W x2, Noise Cancelling Headphones x1",8497
+DB10442,9648909010,Deepak Shetty,2026-11-02T02:07:43,delivered,DTDC,DT517208,110017,Noise Cancelling Headphones x1,5499
+DB10443,7827390219,Pranav Kapoor,2026-12-03T04:07:05,shipped,BlueDart,BD531355,560066,Smartwatch Fitness Band x1,3499
+DB10444,9876500033,Meera S,2026-11-26T23:58:05,delivered,DTDC,DT381649,110017,Cotton Kurta Set x1,1299
+DB10445,6785289226,Sneha Dubey,2026-10-25T11:57:58,returned,Ekart,EK655330,600001,"USB-C Fast Charger 65W x3, Beans 250g x1",4896
+DB10446,8148951343,Jalp Verma,2026-11-03T02:19:19,delivered,Delhivery,DL409074,226001,Laptop Backpack 28L x1,1599
+DB10447,9606853615,Rahul Sharma,2026-12-13T12:04:49,packed,Ekart,EK445561,400076,Smartwatch Fitness Band x1,3499
+DB10448,6551256746,Rhea Sharma,2026-11-10T22:40:14,delivered,Delhivery,DL591030,160017,"French Press 600ml x3, Pour Over Filter Pack x2",4595
+DB10449,8622660937,Priya Varma,2026-11-21T02:41:58,shipped,Delhivery,DL040104,700001,Smartwatch Fitness Band x1,3499
+DB10450,9498643009,Yash Mishra,2026-12-02T20:05:48,shipped,BlueDart,BD529671,600001,Stainless Steel Flask 1L x1,799
+DB10451,8209690295,Meera Rao,2026-12-11T12:18:06,shipped,DTDC,DT158331,800001,USB-C Fast Charger 65W x1,1499
+DB10452,9937452991,Divya Verma,2026-11-16T08:03:49,delivered,DTDC,DT398854,462001,"French Press 600ml x1, Denim Jacket Classic x1",3498
+DB10453,9277038430,Sneha Rao,2026-10-27T22:22:06,returned,Ekart,EK314624,226001,"LED Desk Lamp Touch x1, Pour Over Filter Pack x1, French Press 600ml x1",2847
+DB10454,9606071596,Karan Sharma,2026-11-24T22:06:33,shipped,DTDC,DT181563,700001,Denim Jacket Classic x1,2199
+DB10455,9201836675,Suresh Sinha,2026-11-25T01:47:56,shipped,Ekart,EK343629,400001,Electric Kettle 1.5L x1,1349
+DB10456,8757584419,Yash Rao,2026-12-12T11:20:48,packed,,,380015,Mechanical Keyboard RGB x1,3899
+DB10457,9232812067,Jalp Patel,2026-12-07T02:09:30,shipped,Delhivery,DL347323,395007,Running Shoes Ultra x1,2999
+DB10458,9876500011,Asha R,2026-12-09T15:15:01,packed,BlueDart,BD251225,560034,"French Press 600ml x1, Cold Brew 6-pack x1",1839
+DB10459,6116719022,Ananya Patel,2026-11-29T16:46:01,delivered,Delhivery,DL957907,226001,"USB-C Fast Charger 65W x1, Pour Over Filter Pack x1",1848
+DB10460,9477434902,Harsh Trivedi,2026-11-06T22:24:07,delivered,BlueDart,BD114577,462001,"Yoga Mat Anti-Slip 6mm x1, Mechanical Keyboard RGB x1",4798
+DB10461,9489025039,Lakshmi Chauhan,2026-12-07T16:40:00,shipped,Ekart,EK148026,201301,"French Press 600ml x1, Ceramic Coffee Mug Set x1",1948
+DB10462,8811386338,Meera Dubey,2026-12-11T01:54:49,shipped,DTDC,DT878245,380015,"Laptop Backpack 28L x1, LED Desk Lamp Touch x3",5196
+DB10463,8553419283,Simran Shetty,2026-10-27T03:41:16,delivered,Delhivery,DL679541,400001,"USB-C Fast Charger 65W x1, French Press 600ml x1, Organic Green Tea Tin x1",3297
+DB10464,9216558523,Vikram Pillai,2026-11-23T05:34:26,shipped,Delhivery,DL349107,700091,Noise Cancelling Headphones x1,5499
+DB10465,6346706562,Vidya Mishra,2026-12-09T21:52:06,shipped,BlueDart,BD142369,160017,"Running Shoes Ultra x1, Stainless Steel Flask 1L x1, Beans 250g x2",4596
+DB10466,9950052812,Gaurav Yadav,2026-12-10T04:56:36,shipped,BlueDart,BD965923,500081,Noise Cancelling Headphones x1,5499
+DB10467,8829973763,Lakshmi Yadav,2026-12-08T21:23:31,shipped,Ekart,EK128758,122001,"Ceramic Coffee Mug Set x1, Organic Green Tea Tin x1, Electric Kettle 1.5L x1",2497
+DB10468,9548687403,Aditya Malhotra,2026-12-10T11:46:47,packed,DTDC,DT398529,411038,LED Desk Lamp Touch x2,2398
+DB10469,7110475412,Pallavi Saxena,2026-12-11T23:43:07,shipped,Ekart,EK010415,110075,Running Shoes Ultra x1,2999
+DB10470,6014363495,Tarun Yadav,2026-12-12T16:21:22,packed,,,500081,"USB-C Fast Charger 65W x1, French Press 600ml x1",2798
+DB10471,8330307053,Yash Bhat,2026-10-25T13:43:24,delivered,BlueDart,BD110291,411001,Stainless Steel Flask 1L x1,799
+DB10472,9850163159,Vidya Jain,2026-11-15T12:35:48,delivered,DTDC,DT672384,462001,"Organic Green Tea Tin x1, Pour Over Filter Pack x1",848
+DB10473,9016668700,Karan Reddy,2026-11-25T09:02:08,delivered,BlueDart,BD774419,395007,Mechanical Keyboard RGB x1,3899
+DB10474,7165604945,Divya Desai,2026-10-19T01:25:54,delivered,DTDC,DT719609,122001,Electric Kettle 1.5L x1,1349
+DB10475,6766506180,Komal Subramanian,2026-11-06T15:05:38,returned,Delhivery,DL258835,380001,"Denim Jacket Classic x1, Laptop Backpack 28L x1, Electric Kettle 1.5L x1",5147
+DB10476,7654722698,Tanvi Nair,2026-10-17T10:17:05,delivered,DTDC,DT617679,411038,"LED Desk Lamp Touch x1, Denim Jacket Classic x1",3398
+DB10477,9449972787,Rohit Pillai,2026-11-03T02:57:16,delivered,Ekart,EK100231,560034,"USB-C Fast Charger 65W x1, Electric Kettle 1.5L x1",2848
+DB10478,9958498254,Jalp Mehta,2026-12-11T14:37:31,packed,Ekart,EK109410,411038,"Instant Coffee x1, Organic Green Tea Tin x1",748
+DB10479,6734540193,Gaurav Subramanian,2026-12-09T09:54:19,shipped,BlueDart,BD347743,600042,Wireless Earbuds Pro x1,2499
+DB10480,7355609320,Chirag Verma,2026-12-06T17:28:42,shipped,Delhivery,DL205698,411001,"Smartwatch Fitness Band x1, Wireless Earbuds Pro x3",10996
+DB10481,9204179291,Sneha Jain,2026-10-18T07:58:03,delivered,Ekart,EK855982,160017,"Organic Green Tea Tin x1, Noise Cancelling Headphones x2",11497
+DB10482,7188805929,Farhan Dubey,2026-11-21T11:27:24,delivered,BlueDart,BD098503,560066,"Running Shoes Ultra x1, Mechanical Keyboard RGB x1",6898
+DB10483,7371473210,Nisha Gupta,2026-12-01T20:58:40,returned,DTDC,DT690819,411038,Mechanical Keyboard RGB x1,3899
+DB10484,6736576615,Sneha Mehta,2026-11-23T13:26:42,shipped,DTDC,DT037199,560102,"Beans 250g x3, Ceramic Coffee Mug Set x3",3144
+DB10485,9449972787,Rohit Pillai,2026-11-10T10:17:09,delivered,Delhivery,DL107835,560034,Running Shoes Ultra x2,5998
+DB10486,9478596969,Isha Varma,2026-12-13T13:45:05,packed,Ekart,EK087066,122001,"Noise Cancelling Headphones x1, Electric Kettle 1.5L x1",6848
+DB10487,8498182992,Isha Pillai,2026-11-13T03:22:34,returned,Ekart,EK033190,400001,Yoga Mat Anti-Slip 6mm x1,899
+DB10488,7146270482,Sagar Pillai,2026-11-25T13:30:52,delivered,BlueDart,BD724055,600001,Stainless Steel Flask 1L x3,2397
+DB10489,8931839335,Neha Nair,2026-12-02T17:30:51,delivered,DTDC,DT837537,462001,"Ceramic Coffee Mug Set x1, Yoga Mat Anti-Slip 6mm x1",1548
+DB10490,9318699938,Sameer Reddy,2026-12-12T13:11:58,shipped,Ekart,EK974132,560066,"Denim Jacket Classic x1, Stainless Steel Flask 1L x1",2998
+DB10491,8327279568,Manish Shetty,2026-12-01T13:19:11,delivered,Ekart,EK710704,800001,Laptop Backpack 28L x1,1599
+DB10492,9831367837,Lakshmi Pillai,2026-12-09T13:39:31,shipped,Ekart,EK703362,380001,"Yoga Mat Anti-Slip 6mm x1, Beans 250g x1",1298
+DB10493,7009788208,Sanjay Desai,2026-11-15T05:43:07,returned,BlueDart,BD059660,110075,"Yoga Mat Anti-Slip 6mm x3, Laptop Backpack 28L x2",5895
+DB10494,9522047277,Asha Saxena,2026-11-03T14:58:06,delivered,DTDC,DT267320,700091,Mechanical Keyboard RGB x1,3899
+DB10495,9369711798,Meera Iyer,2026-12-11T19:17:32,shipped,DTDC,DT490149,110001,"Mechanical Keyboard RGB x1, Wireless Earbuds Pro x1",6398
+DB10496,8103413164,Simran Shetty,2026-11-05T17:40:20,returned,BlueDart,BD609149,500001,Instant Coffee x1,249
+DB10497,7678544587,Kavita Saxena,2026-12-11T06:54:44,shipped,BlueDart,BD903102,500001,"Organic Green Tea Tin x1, LED Desk Lamp Touch x1",1698
+DB10498,6851612275,Simran Sinha,2026-11-20T13:51:01,returned,DTDC,DT809351,800001,Organic Green Tea Tin x1,499
+DB10499,9699016272,Rajesh Jain,2026-12-05T17:08:51,shipped,Ekart,EK420595,110017,Noise Cancelling Headphones x2,10998
+DB10500,9278742967,Swati Pillai,2026-11-30T03:32:37,delivered,BlueDart,BD901935,110075,Denim Jacket Classic x2,4398
+DB10501,6154379937,Pranav Reddy,2026-12-06T15:25:31,shipped,Delhivery,DL139898,122001,"Yoga Mat Anti-Slip 6mm x2, Pour Over Filter Pack x1",2147
+DB10502,9883552312,Gaurav Dubey,2026-11-07T00:14:38,delivered,BlueDart,BD943535,411001,Smartwatch Fitness Band x1,3499
+DB10503,9831367837,Lakshmi Pillai,2026-10-15T01:11:50,delivered,DTDC,DT881579,380001,Noise Cancelling Headphones x1,5499
+DB10504,8914865281,Tanvi Sinha,2026-11-21T00:51:18,returned,BlueDart,BD944551,380001,Noise Cancelling Headphones x1,5499
+DB10505,7665905151,Nisha Shetty,2026-10-22T07:37:44,delivered,Ekart,EK021648,600042,"USB-C Fast Charger 65W x1, Pour Over Filter Pack x1",1848
+DB10506,8848421993,Rhea Mehta,2026-11-26T21:36:31,shipped,Ekart,EK526834,400076,Smartwatch Fitness Band x1,3499
+DB10507,9727889579,Ananya Nair,2026-12-10T23:36:29,packed,Ekart,EK472298,160017,Cold Brew 6-pack x1,540
+DB10508,9216558523,Vikram Pillai,2026-11-20T00:23:23,delivered,DTDC,DT134750,700091,Denim Jacket Classic x1,2199
+DB10509,8095935186,Simran Singh,2026-12-06T09:25:53,shipped,BlueDart,BD684995,400050,Running Shoes Ultra x1,2999
+DB10510,9793597820,Pallavi Varma,2026-10-15T09:15:57,delivered,DTDC,DT913421,500001,Denim Jacket Classic x1,2199
+DB10511,8553419283,Simran Shetty,2026-11-01T20:43:43,returned,Delhivery,DL705349,400001,Organic Green Tea Tin x1,499
+DB10512,9998616229,Lakshmi Varma,2026-11-28T23:38:28,returned,Ekart,EK412415,700001,"Stainless Steel Flask 1L x1, Instant Coffee x1",1048
+DB10513,7371473210,Nisha Gupta,2026-10-28T11:49:11,delivered,DTDC,DT061853,411038,"Beans 250g x1, Cold Brew 6-pack x1",939
+DB10514,9797968868,Priya Singh,2026-11-23T23:25:24,delivered,BlueDart,BD742318,110017,"Cotton Kurta Set x1, Cold Brew 6-pack x1",1839
+DB10515,6851612275,Simran Sinha,2026-12-10T19:10:15,packed,DTDC,DT782434,800001,"USB-C Fast Charger 65W x1, Laptop Backpack 28L x1",3098
+DB10516,9904966319,Gaurav Reddy,2026-12-11T01:06:35,packed,,,395007,Wireless Earbuds Pro x1,2499
+DB10517,9799118384,Vikram Dubey,2026-12-10T22:41:04,shipped,Ekart,EK963044,201301,Noise Cancelling Headphones x1,5499
+DB10518,8206038505,Ritu Malhotra,2026-11-14T01:43:27,delivered,Ekart,EK640473,110001,Beans 250g x1,399
+DB10519,9544796275,Mohit Gupta,2026-11-06T07:45:15,delivered,Delhivery,DL995298,500001,Cold Brew 6-pack x2,1080
+DB10520,7478872874,Sameer Gupta,2026-12-05T21:30:14,shipped,Delhivery,DL835832,400050,"Laptop Backpack 28L x1, Stainless Steel Flask 1L x1",2398
+DB10521,6177115921,Rhea Sinha,2026-12-12T12:40:54,shipped,Delhivery,DL867024,201301,Stainless Steel Flask 1L x1,799
+DB10522,8620450533,Aditya Shetty,2026-11-23T01:53:30,shipped,BlueDart,BD411186,380015,Yoga Mat Anti-Slip 6mm x1,899
+DB10523,9728679087,Rohit Trivedi,2026-11-15T07:41:17,delivered,DTDC,DT568044,380015,Pour Over Filter Pack x1,349
+DB10524,6950145561,Sakshi Kulkarni,2026-12-11T00:59:38,shipped,Ekart,EK488360,462001,"Laptop Backpack 28L x1, Ceramic Coffee Mug Set x1, Yoga Mat Anti-Slip 6mm x1",3147
+DB10525,6287334270,Farhan Reddy,2026-12-08T10:53:36,shipped,DTDC,DT211823,600042,"USB-C Fast Charger 65W x1, LED Desk Lamp Touch x1",2698
+DB10526,9981794695,Jalp Desai,2026-10-17T19:46:41,delivered,Delhivery,DL746452,411001,LED Desk Lamp Touch x1,1199
+DB10527,8171210032,Pooja Trivedi,2026-10-22T20:44:24,delivered,Ekart,EK535778,400050,Instant Coffee x2,498
+DB10528,7787133150,Meera Sinha,2026-12-10T21:47:48,shipped,BlueDart,BD371067,700001,Denim Jacket Classic x1,2199
+DB10529,7016579055,Neha Desai,2026-12-04T01:16:09,shipped,DTDC,DT859592,400001,Denim Jacket Classic x1,2199
+DB10530,8222591365,Rohit Pillai,2026-11-23T23:05:42,delivered,DTDC,DT228705,302001,French Press 600ml x1,1299
+DB10531,9433218196,Simran Iyer,2026-11-24T11:00:26,shipped,DTDC,DT109792,110017,Yoga Mat Anti-Slip 6mm x2,1798
+DB10532,9811223344,Vikram Malhotra,2026-11-19T04:41:57,returned,Ekart,EK945964,110016,Cotton Kurta Set x1,1299
+DB10533,8258713971,Sakshi Malhotra,2026-11-26T11:26:04,shipped,Ekart,EK599949,440001,"USB-C Fast Charger 65W x1, Cotton Kurta Set x2",4097
+DB10534,7709521456,Chirag Chauhan,2026-10-28T10:25:45,returned,Ekart,EK051028,400001,"Noise Cancelling Headphones x1, USB-C Fast Charger 65W x1",6998
+DB10535,9548687403,Aditya Malhotra,2026-12-06T23:12:36,shipped,DTDC,DT819324,411038,"Noise Cancelling Headphones x1, Yoga Mat Anti-Slip 6mm x1",6398
+DB10536,8542784980,Nikhil Dubey,2026-11-12T18:12:44,delivered,Delhivery,DL575639,380015,Cotton Kurta Set x1,1299
+DB10537,9825128682,Pallavi Singh,2026-11-24T00:11:22,returned,BlueDart,BD094515,302001,"Denim Jacket Classic x1, Cold Brew 6-pack x1, Mechanical Keyboard RGB x1",6638
+DB10538,6734540193,Gaurav Subramanian,2026-11-22T18:31:19,delivered,Delhivery,DL797727,600042,"Yoga Mat Anti-Slip 6mm x1, Pour Over Filter Pack x1",1248
+DB10539,8422535841,Ananya Iyer,2026-11-29T10:29:29,delivered,Delhivery,DL070518,411001,Cotton Kurta Set x1,1299
+DB10540,9166088019,Deepak Yadav,2026-10-17T03:37:10,delivered,BlueDart,BD958066,700091,"Beans 250g x1, Instant Coffee x1",648
+DB10541,9318699938,Sameer Reddy,2026-12-10T13:17:17,packed,,,560066,Wireless Earbuds Pro x1,2499
+DB10542,9811223344,Vikram Malhotra,2026-12-12T04:05:19,shipped,Delhivery,DL971112,110016,"Wireless Earbuds Pro x1, Smartwatch Fitness Band x3",12996
+DB10543,8553419283,Simran Shetty,2026-12-11T15:19:36,shipped,BlueDart,BD240642,400001,LED Desk Lamp Touch x1,1199
+DB10544,7345581223,Rahul Dubey,2026-12-01T05:50:27,shipped,DTDC,DT175955,560066,"Denim Jacket Classic x2, Organic Green Tea Tin x1",4897
+DB10545,9850163159,Vidya Jain,2026-11-30T20:58:42,delivered,Ekart,EK543588,462001,"Mechanical Keyboard RGB x1, Instant Coffee x1",4148
+DB10546,8710947775,Sakshi Rao,2026-12-12T21:52:15,packed,,,400001,LED Desk Lamp Touch x1,1199
+DB10547,6624671978,Tarun Kapoor,2026-11-15T16:28:15,returned,DTDC,DT026755,380015,"Pour Over Filter Pack x2, Wireless Earbuds Pro x1",3197
+DB10548,6277434873,Varun Tiwari,2026-11-11T19:05:18,delivered,Ekart,EK673459,411001,Laptop Backpack 28L x1,1599
+DB10549,6881914858,Gaurav Varma,2026-10-13T22:28:29,delivered,Ekart,EK496902,160017,Running Shoes Ultra x2,5998
+DB10550,6346157173,Sakshi Chauhan,2026-12-06T10:26:13,shipped,DTDC,DT014257,201301,Organic Green Tea Tin x1,499
+DB10551,9037917693,Isha Joshi,2026-12-02T08:07:50,shipped,BlueDart,BD285072,395007,USB-C Fast Charger 65W x1,1499
+DB10552,7310033092,Asha Desai,2026-10-25T01:41:26,returned,BlueDart,BD162526,400076,"Running Shoes Ultra x1, Noise Cancelling Headphones x1",8498
+DB10553,8075626368,Sameer Iyer,2026-11-03T14:19:59,delivered,BlueDart,BD355580,462001,Laptop Backpack 28L x2,3198
+DB10554,7405153195,Simran Singh,2026-12-08T08:15:28,delivered,Delhivery,DL562624,201301,USB-C Fast Charger 65W x1,1499
+DB10555,6300979251,Lakshmi Iyer,2026-12-08T11:05:04,shipped,Delhivery,DL516025,400076,Denim Jacket Classic x1,2199
+DB10556,9793597820,Pallavi Varma,2026-10-29T02:07:06,delivered,Delhivery,DL464197,500001,USB-C Fast Charger 65W x1,1499
+DB10557,9080996930,Varun Dubey,2026-12-12T01:00:07,packed,,,600042,"French Press 600ml x1, Cold Brew 6-pack x2",2379
+DB10558,7355609320,Chirag Verma,2026-10-31T14:39:26,delivered,Ekart,EK074017,411001,Beans 250g x2,798
+DB10559,9418328569,Farhan Pillai,2026-10-28T04:45:03,delivered,Delhivery,DL842456,380001,Smartwatch Fitness Band x1,3499
+DB10560,7353462475,Pranav Saxena,2026-11-24T02:19:44,shipped,Delhivery,DL812276,800001,"Ceramic Coffee Mug Set x1, Organic Green Tea Tin x1",1148
+DB10561,6346157173,Sakshi Chauhan,2026-12-08T12:14:32,delivered,Delhivery,DL291681,201301,Running Shoes Ultra x1,2999
+DB10562,9825128682,Pallavi Singh,2026-12-12T01:27:05,shipped,BlueDart,BD944988,302001,"Stainless Steel Flask 1L x1, Beans 250g x1",1198
+DB10563,8459334419,Nikhil Joshi,2026-12-11T06:02:13,shipped,Delhivery,DL962440,560066,Cold Brew 6-pack x2,1080
+DB10564,8133480396,Sanjay Mishra,2026-12-07T04:28:41,shipped,BlueDart,BD053194,560034,"Electric Kettle 1.5L x1, Organic Green Tea Tin x1",1848
+DB10565,9537735158,Pranav Pillai,2026-11-05T14:13:34,delivered,DTDC,DT572773,440001,Wireless Earbuds Pro x1,2499
+DB10566,7940781618,Chirag Sharma,2026-11-04T11:54:24,delivered,DTDC,DT138544,411038,"Organic Green Tea Tin x1, Electric Kettle 1.5L x1",1848
+DB10567,9759464743,Manish Kapoor,2026-11-14T13:46:37,delivered,Ekart,EK368269,560066,"Pour Over Filter Pack x1, Electric Kettle 1.5L x3, Laptop Backpack 28L x1",5995
+DB10568,7615951484,Roshni Malhotra,2026-10-24T01:59:29,delivered,DTDC,DT369455,380015,"Smartwatch Fitness Band x1, Denim Jacket Classic x1",5698
+DB10569,6199758172,Suresh Dubey,2026-11-22T00:23:56,delivered,BlueDart,BD640857,411038,"Pour Over Filter Pack x1, Laptop Backpack 28L x1",1948
+DB10570,7345581223,Rahul Dubey,2026-11-01T07:26:16,delivered,Delhivery,DL996059,560066,LED Desk Lamp Touch x1,1199
+DB10571,7779082723,Pooja Sharma,2026-12-09T21:02:00,packed,,,110075,"Organic Green Tea Tin x1, Ceramic Coffee Mug Set x2, Stainless Steel Flask 1L x2",3395
+DB10572,9278742967,Swati Pillai,2026-12-13T07:58:26,packed,,,110075,"Organic Green Tea Tin x2, Stainless Steel Flask 1L x3",3395
+DB10573,7353462475,Pranav Saxena,2026-10-18T03:38:57,delivered,BlueDart,BD371006,800001,"USB-C Fast Charger 65W x1, Laptop Backpack 28L x1",3098
+DB10574,7637454990,Kavita Agarwal,2026-10-25T18:53:21,delivered,Delhivery,DL770460,411001,Denim Jacket Classic x1,2199
+DB10575,7678544587,Kavita Saxena,2026-12-12T05:46:03,packed,Delhivery,DL256523,500001,"Cotton Kurta Set x1, Mechanical Keyboard RGB x1",5198
+DB10576,8742054932,Deepak Shah,2026-11-25T06:13:37,delivered,Ekart,EK574949,700091,French Press 600ml x1,1299
+DB10577,9904966319,Gaurav Reddy,2026-11-04T02:49:37,delivered,DTDC,DT294774,395007,French Press 600ml x1,1299
+DB10578,6758692617,Kavita Jain,2026-11-22T07:57:36,shipped,BlueDart,BD904588,700091,Electric Kettle 1.5L x2,2698
+DB10579,7473647102,Asha Yadav,2026-11-08T04:01:32,delivered,Ekart,EK728727,500001,"Cold Brew 6-pack x1, Instant Coffee x1",789
+DB10580,7034471349,Shruti Verma,2026-10-25T10:53:43,delivered,DTDC,DT779083,380015,"Ceramic Coffee Mug Set x1, Beans 250g x1",1048
+DB10581,7303911718,Deepak Shetty,2026-12-05T15:00:00,shipped,Delhivery,DL079833,462001,Wireless Earbuds Pro x1,2499
+DB10582,9051627136,Roshni Trivedi,2026-12-11T12:56:38,shipped,DTDC,DT131284,110075,Stainless Steel Flask 1L x1,799
+DB10583,7569902355,Aarav Iyer,2026-11-06T13:14:05,delivered,Delhivery,DL371717,800001,Yoga Mat Anti-Slip 6mm x1,899
+DB10584,6850821486,Jalp Subramanian,2026-11-03T00:38:58,delivered,Delhivery,DL739970,201301,Noise Cancelling Headphones x1,5499
+DB10585,6632016328,Tanvi Singh,2026-12-09T18:15:39,shipped,BlueDart,BD548847,500001,Wireless Earbuds Pro x1,2499
+DB10586,7188805929,Farhan Dubey,2026-11-30T09:30:07,delivered,Ekart,EK417582,560066,Pour Over Filter Pack x1,349
+DB10587,8914865281,Tanvi Sinha,2026-12-09T10:51:36,shipped,BlueDart,BD925236,380001,"Wireless Earbuds Pro x1, Electric Kettle 1.5L x1",3848
+DB10588,7188442258,Swati Saxena,2026-10-21T15:17:41,delivered,DTDC,DT745245,400076,"Smartwatch Fitness Band x1, Organic Green Tea Tin x1",3998
+DB10589,9433218196,Simran Iyer,2026-11-15T13:08:33,delivered,BlueDart,BD740334,110017,Ceramic Coffee Mug Set x1,649
+DB10590,6461200471,Sneha Dubey,2026-12-11T07:55:23,shipped,Ekart,EK411325,122001,"LED Desk Lamp Touch x3, USB-C Fast Charger 65W x3",8094
+DB10591,7779071416,Yash Nair,2026-10-25T23:19:38,delivered,Ekart,EK010548,380001,Running Shoes Ultra x1,2999
+DB10592,9825128682,Pallavi Singh,2026-12-10T09:39:46,packed,BlueDart,BD817359,302001,Mechanical Keyboard RGB x1,3899
+DB10593,7667010651,Chirag Tiwari,2026-12-05T15:49:08,shipped,DTDC,DT573257,400076,Ceramic Coffee Mug Set x1,649
+DB10594,9238061744,Nisha Iyer,2026-12-12T10:27:14,shipped,Ekart,EK667080,560001,"Denim Jacket Classic x1, Ceramic Coffee Mug Set x3, Cold Brew 6-pack x3",5766
+DB10595,8120216979,Rhea Subramanian,2026-11-09T04:58:34,delivered,Delhivery,DL191818,380015,Denim Jacket Classic x2,4398
+DB10596,6968164535,Chirag Nair,2026-11-28T11:45:12,delivered,Ekart,EK477251,462001,LED Desk Lamp Touch x1,1199
+DB10597,8016571208,Ananya Mishra,2026-11-13T14:09:19,delivered,DTDC,DT096003,800001,French Press 600ml x1,1299
+DB10598,9283857865,Siddharth Verma,2026-11-05T23:53:13,delivered,BlueDart,BD959232,400001,Wireless Earbuds Pro x1,2499
+DB10599,7110475412,Pallavi Saxena,2026-12-11T21:12:51,packed,,,110075,Stainless Steel Flask 1L x1,799
+DB10600,6482366299,Pranav Saxena,2026-11-23T06:34:57,delivered,BlueDart,BD502716,411038,Cotton Kurta Set x1,1299
+DB10601,7228421020,Farhan Agarwal,2026-12-08T11:29:44,shipped,Delhivery,DL231795,560034,"Smartwatch Fitness Band x1, Noise Cancelling Headphones x3",19996
+DB10602,9290878141,Komal Malhotra,2026-11-08T11:05:54,delivered,Delhivery,DL666155,411001,"Instant Coffee x1, Noise Cancelling Headphones x1, Running Shoes Ultra x1",8747
+DB10603,6950145561,Sakshi Kulkarni,2026-12-10T14:52:58,packed,,,462001,Stainless Steel Flask 1L x1,799
+DB10604,8834735977,Vikram Trivedi,2026-12-06T13:31:17,shipped,BlueDart,BD459626,462001,Denim Jacket Classic x3,6597
+DB10605,8327279568,Manish Shetty,2026-12-06T09:33:24,shipped,BlueDart,BD465495,800001,Cold Brew 6-pack x1,540
+DB10606,6923226025,Chirag Sharma,2026-12-01T01:32:21,delivered,Ekart,EK982210,226001,Stainless Steel Flask 1L x1,799
+DB10607,7036900343,Manish Yadav,2026-11-07T00:39:58,returned,Ekart,EK290477,462001,"Mechanical Keyboard RGB x1, French Press 600ml x1",5198
+DB10608,6758692617,Kavita Jain,2026-10-23T20:22:47,delivered,BlueDart,BD822311,700091,"Running Shoes Ultra x1, Pour Over Filter Pack x1",3348
+DB10609,8330307053,Yash Bhat,2026-12-06T20:01:22,shipped,DTDC,DT256529,411001,"Beans 250g x1, Laptop Backpack 28L x2",3597
+DB10610,9669784801,Gaurav Tiwari,2026-11-23T07:24:30,shipped,DTDC,DT097753,380015,"LED Desk Lamp Touch x1, Laptop Backpack 28L x1",2798
+DB10611,9772625701,Tarun Varma,2026-10-24T05:53:06,delivered,DTDC,DT524578,560066,Pour Over Filter Pack x1,349
+DB10612,8834735977,Vikram Trivedi,2026-12-08T18:33:21,shipped,BlueDart,BD137118,462001,"French Press 600ml x1, Ceramic Coffee Mug Set x1",1948
+DB10613,6270289517,Rhea Singh,2026-11-04T09:09:03,returned,BlueDart,BD230358,122001,French Press 600ml x1,1299
+DB10614,8767242388,Jalp Saxena,2026-11-16T21:20:11,delivered,BlueDart,BD521293,411001,"French Press 600ml x3, Yoga Mat Anti-Slip 6mm x1",4796
+DB10615,9851569154,Tarun Joshi,2026-12-10T05:09:58,packed,Ekart,EK775240,560001,Yoga Mat Anti-Slip 6mm x1,899
+DB10616,8258713971,Sakshi Malhotra,2026-12-06T12:46:29,delivered,BlueDart,BD272362,440001,"Laptop Backpack 28L x1, LED Desk Lamp Touch x2",3997
+DB10617,9232812067,Jalp Patel,2026-12-06T14:57:12,shipped,BlueDart,BD372450,395007,"Denim Jacket Classic x1, Running Shoes Ultra x1",5198
+DB10618,6236887676,Nikhil Agarwal,2026-11-21T11:00:08,delivered,Ekart,EK215406,395007,"Mechanical Keyboard RGB x1, Pour Over Filter Pack x1",4248
+DB10619,8742054932,Deepak Shah,2026-10-20T22:46:37,delivered,BlueDart,BD811995,700091,USB-C Fast Charger 65W x2,2998
+DB10620,6300979251,Lakshmi Iyer,2026-12-13T05:41:09,packed,DTDC,DT856451,400076,USB-C Fast Charger 65W x1,1499
+DB10621,7731217271,Rahul Mehta,2026-11-23T10:45:03,delivered,Ekart,EK899698,226001,"Laptop Backpack 28L x1, Beans 250g x1",1998
+DB10622,9643171390,Sneha Sharma,2026-12-03T07:11:18,delivered,Ekart,EK605779,110017,"Beans 250g x2, Laptop Backpack 28L x1",2397
+DB10623,7009788208,Sanjay Desai,2026-11-25T04:28:37,shipped,Ekart,EK074555,110075,"Stainless Steel Flask 1L x2, Mechanical Keyboard RGB x1, Organic Green Tea Tin x1",5996
+DB10624,6480162456,Manish Yadav,2026-12-07T18:14:08,shipped,Ekart,EK527155,560034,Stainless Steel Flask 1L x1,799
+DB10625,8017426841,Sneha Shetty,2026-12-10T03:55:24,packed,Ekart,EK347557,380001,"Wireless Earbuds Pro x1, Electric Kettle 1.5L x1",3848
+DB10626,6544209494,Varun Shah,2026-11-05T04:46:20,delivered,BlueDart,BD691311,110017,"Laptop Backpack 28L x1, Mechanical Keyboard RGB x1",5498
+DB10627,8620450533,Aditya Shetty,2026-11-29T14:41:59,returned,DTDC,DT991537,380015,"Stainless Steel Flask 1L x1, Yoga Mat Anti-Slip 6mm x3",3496
+DB10628,9491905865,Simran Nair,2026-11-26T06:38:41,delivered,Ekart,EK320430,110075,"USB-C Fast Charger 65W x1, Organic Green Tea Tin x1",1998
+DB10629,7930853686,Aarav Tiwari,2026-12-08T17:57:59,shipped,Ekart,EK454655,560066,"Stainless Steel Flask 1L x1, Smartwatch Fitness Band x3, Yoga Mat Anti-Slip 6mm x1",12195
+DB10630,6532697311,Aarav Kapoor,2026-11-03T10:27:57,delivered,Ekart,EK851935,201301,"Yoga Mat Anti-Slip 6mm x1, Stainless Steel Flask 1L x1",1698
+DB10631,9010943969,Suresh Shah,2026-11-03T01:30:45,delivered,Delhivery,DL878057,380001,"French Press 600ml x1, Instant Coffee x1",1548
+DB10632,7445189520,Gaurav Saxena,2026-12-11T15:56:24,shipped,Ekart,EK263748,201301,"Running Shoes Ultra x1, Smartwatch Fitness Band x2",9997
+DB10633,9783908470,Yash Shetty,2026-12-06T20:14:00,shipped,Delhivery,DL905911,110017,Denim Jacket Classic x1,2199
+DB10634,8166587603,Tanvi Joshi,2026-12-06T08:41:44,shipped,Delhivery,DL715116,160017,Laptop Backpack 28L x2,3198
+DB10635,8127799799,Isha Kulkarni,2026-12-11T09:28:36,packed,,,560001,"Mechanical Keyboard RGB x1, USB-C Fast Charger 65W x1",5398
+DB10636,6923747407,Pallavi Nair,2026-10-27T12:13:27,returned,Delhivery,DL840908,440001,Ceramic Coffee Mug Set x1,649
+DB10637,9606853615,Rahul Sharma,2026-12-11T02:15:54,packed,DTDC,DT123972,400076,Ceramic Coffee Mug Set x1,649
+DB10638,9010943969,Suresh Shah,2026-11-04T08:37:27,delivered,BlueDart,BD827090,380001,"Pour Over Filter Pack x1, Running Shoes Ultra x1, LED Desk Lamp Touch x1",4547
+DB10639,7746872343,Aarav Singh,2026-11-02T09:54:57,delivered,DTDC,DT786718,110017,Stainless Steel Flask 1L x1,799
+DB10640,9016668700,Karan Reddy,2026-10-21T02:32:33,delivered,Delhivery,DL791815,395007,"LED Desk Lamp Touch x1, Electric Kettle 1.5L x1, Yoga Mat Anti-Slip 6mm x1",3447
+DB10641,8620450533,Aditya Shetty,2026-11-28T04:54:28,delivered,Ekart,EK661707,380015,Yoga Mat Anti-Slip 6mm x1,899
+DB10642,7492519254,Swati Singh,2026-11-17T16:50:52,returned,Delhivery,DL314998,380001,Smartwatch Fitness Band x1,3499
+DB10643,8767242388,Jalp Saxena,2026-11-12T08:12:21,returned,Delhivery,DL688285,411001,"Beans 250g x1, Cotton Kurta Set x3",4296
+DB10644,6761847230,Tanvi Iyer,2026-12-11T23:21:19,packed,Delhivery,DL063140,411038,"Smartwatch Fitness Band x2, Wireless Earbuds Pro x1, Laptop Backpack 28L x2",12695
+DB10645,7216073375,Pranav Nair,2026-10-31T17:17:59,delivered,Ekart,EK943460,411038,Noise Cancelling Headphones x1,5499
+DB10646,9306738302,Aditya Trivedi,2026-11-09T05:56:55,delivered,Ekart,EK072311,600001,USB-C Fast Charger 65W x1,1499
+DB10647,7436995777,Pooja Agarwal,2026-11-19T16:48:56,returned,Ekart,EK484494,380015,Pour Over Filter Pack x1,349
+DB10648,7099770088,Rohit Varma,2026-10-31T23:22:47,returned,Delhivery,DL771130,560102,"Wireless Earbuds Pro x1, Instant Coffee x2",2997
+DB10649,8498182992,Isha Pillai,2026-12-08T18:45:53,shipped,BlueDart,BD350902,400001,Mechanical Keyboard RGB x2,7798
+DB10650,6346706562,Vidya Mishra,2026-12-03T02:10:46,returned,DTDC,DT813235,160017,"Organic Green Tea Tin x2, Cold Brew 6-pack x1",1538
+DB10651,9606853615,Rahul Sharma,2026-11-27T04:31:48,shipped,Delhivery,DL688092,400076,"Smartwatch Fitness Band x1, Ceramic Coffee Mug Set x2",4797
+DB10652,8389083863,Asha Gandhi,2026-12-06T01:45:19,shipped,Delhivery,DL309810,500001,"USB-C Fast Charger 65W x1, LED Desk Lamp Touch x1",2698
+DB10653,8681579812,Sneha Singh,2026-11-20T17:03:16,returned,DTDC,DT577278,400050,"Stainless Steel Flask 1L x1, French Press 600ml x1",2098
+DB10654,8769042681,Lakshmi Mishra,2026-11-26T02:47:54,returned,Ekart,EK420768,600042,"Laptop Backpack 28L x2, French Press 600ml x1",4497
+DB10655,6300979251,Lakshmi Iyer,2026-11-10T15:06:27,delivered,Ekart,EK755562,400076,"Cotton Kurta Set x1, Stainless Steel Flask 1L x1",2098
+DB10656,8918785191,Rhea Mehta,2026-11-01T02:37:26,delivered,Ekart,EK543627,110017,Organic Green Tea Tin x1,499
+DB10657,7930853686,Aarav Tiwari,2026-12-12T03:58:59,packed,,,560066,Denim Jacket Classic x1,2199
+DB10658,9326773602,Ananya Agarwal,2026-11-15T19:52:44,delivered,DTDC,DT926932,560066,Organic Green Tea Tin x1,499
+DB10659,7424932149,Jalp Sharma,2026-12-07T21:47:15,shipped,Delhivery,DL111000,440001,Instant Coffee x1,249
+DB10660,7840862118,Aarav Bhat,2026-11-27T04:41:51,delivered,DTDC,DT959775,201301,"Running Shoes Ultra x1, Electric Kettle 1.5L x1",4348
+DB10661,6785289226,Sneha Dubey,2026-11-20T19:08:45,shipped,Ekart,EK431271,600001,"French Press 600ml x1, Laptop Backpack 28L x1",2898
+DB10662,6848588006,Suresh Yadav,2026-10-19T02:35:27,delivered,BlueDart,BD707955,440001,"Ceramic Coffee Mug Set x1, Instant Coffee x1, Wireless Earbuds Pro x1",3397
+DB10663,7355609320,Chirag Verma,2026-11-23T18:14:37,returned,Delhivery,DL597099,411001,Wireless Earbuds Pro x1,2499
+DB10664,8927065379,Farhan Kapoor,2026-12-11T23:13:58,shipped,BlueDart,BD034476,411038,Mechanical Keyboard RGB x1,3899
+DB10665,6223306046,Pallavi Yadav,2026-11-18T21:32:47,delivered,Delhivery,DL904637,400076,Beans 250g x1,399
+DB10666,6513709859,Nisha Patel,2026-12-06T01:08:10,shipped,DTDC,DT254837,400076,Instant Coffee x2,498
+DB10667,6578091343,Bhavna Shah,2026-11-19T21:37:48,delivered,Delhivery,DL213125,302001,LED Desk Lamp Touch x2,2398
+DB10668,6154516808,Vikram Chauhan,2026-12-12T14:43:34,packed,Delhivery,DL297519,500001,French Press 600ml x1,1299
+DB10669,6533963605,Neha Singh,2026-12-12T14:07:05,shipped,BlueDart,BD301658,302001,Cotton Kurta Set x1,1299
+DB10670,7478872874,Sameer Gupta,2026-11-24T19:39:00,shipped,Delhivery,DL728012,400050,"Mechanical Keyboard RGB x1, French Press 600ml x1, Yoga Mat Anti-Slip 6mm x1",6097
+DB10671,9478686337,Karan Agarwal,2026-12-02T09:09:15,shipped,DTDC,DT968436,560034,Ceramic Coffee Mug Set x1,649
+DB10672,9002578729,Rohit Sinha,2026-10-28T06:16:07,delivered,BlueDart,BD101750,440001,Noise Cancelling Headphones x1,5499
+DB10673,8352110392,Rahul Chauhan,2026-12-13T03:57:06,packed,DTDC,DT919457,682001,USB-C Fast Charger 65W x1,1499
+DB10674,9820377889,Chirag Shah,2026-12-11T06:57:45,shipped,Delhivery,DL567756,400001,Organic Green Tea Tin x1,499
+DB10675,9478686337,Karan Agarwal,2026-12-06T09:44:35,shipped,Ekart,EK265062,560034,Wireless Earbuds Pro x1,2499
+DB10676,9883552312,Gaurav Dubey,2026-12-04T23:09:45,shipped,DTDC,DT843379,411001,"Noise Cancelling Headphones x3, Electric Kettle 1.5L x1",17846
+DB10677,9831367837,Lakshmi Pillai,2026-11-29T16:04:17,shipped,DTDC,DT238736,380001,Running Shoes Ultra x1,2999
+DB10678,6109324808,Manish Trivedi,2026-11-12T19:27:17,delivered,BlueDart,BD845525,560102,USB-C Fast Charger 65W x1,1499
+DB10679,6984789611,Lakshmi Saxena,2026-12-07T06:36:00,shipped,DTDC,DT748595,682001,"French Press 600ml x2, Smartwatch Fitness Band x1",6097
+DB10680,6407905696,Suresh Tiwari,2026-10-19T07:03:19,delivered,Ekart,EK058162,560001,"Instant Coffee x1, Denim Jacket Classic x1",2448
+DB10681,8747411249,Deepak Sharma,2026-12-10T07:44:06,packed,,,110017,Beans 250g x1,399
+DB10682,9876500011,Asha R,2026-12-08T21:25:05,shipped,DTDC,DT575983,560034,"Cotton Kurta Set x1, Pour Over Filter Pack x1",1648
+DB10683,6346157173,Sakshi Chauhan,2026-11-22T06:44:31,delivered,Ekart,EK044324,201301,Noise Cancelling Headphones x1,5499
+DB10684,9365414586,Karan Mishra,2026-11-15T21:24:17,delivered,Ekart,EK514743,380015,"Organic Green Tea Tin x1, Running Shoes Ultra x1",3498
+DB10685,7665905151,Nisha Shetty,2026-12-10T21:04:32,packed,,,600042,"Laptop Backpack 28L x1, Yoga Mat Anti-Slip 6mm x1",2498
+DB10686,6632016328,Tanvi Singh,2026-12-11T18:16:35,shipped,Delhivery,DL802711,500001,Pour Over Filter Pack x1,349
+DB10687,6836134074,Vikram Chauhan,2026-12-11T03:13:50,packed,,,560034,"USB-C Fast Charger 65W x1, Laptop Backpack 28L x1",3098
+DB10688,9856271875,Priya Verma,2026-11-05T11:42:42,delivered,Ekart,EK214330,395007,"Yoga Mat Anti-Slip 6mm x1, Cold Brew 6-pack x2",1979
+DB10689,8553419283,Simran Shetty,2026-12-12T09:39:47,packed,DTDC,DT660847,400001,Noise Cancelling Headphones x1,5499
+DB10690,9027868144,Lakshmi Nair,2026-12-11T20:03:55,packed,,,395007,Ceramic Coffee Mug Set x1,649
+DB10691,8691559428,Aarav Agarwal,2026-12-06T14:55:37,shipped,DTDC,DT858623,411001,"Mechanical Keyboard RGB x1, Smartwatch Fitness Band x2",10897
+DB10692,9216558523,Vikram Pillai,2026-11-25T17:52:23,shipped,Ekart,EK321061,700091,"Cotton Kurta Set x1, Electric Kettle 1.5L x1",2648
+DB10693,8848421993,Rhea Mehta,2026-10-14T19:42:36,delivered,DTDC,DT703943,400076,Running Shoes Ultra x1,2999
+DB10694,8755037589,Simran Reddy,2026-12-08T15:14:26,shipped,Ekart,EK927789,700091,Stainless Steel Flask 1L x1,799
+DB10695,9876500011,Asha R,2026-11-01T12:40:55,delivered,DTDC,DT047692,560034,Ceramic Coffee Mug Set x1,649
+DB10696,7271111615,Mohit Patel,2026-11-17T12:17:29,delivered,Delhivery,DL401424,226001,Cotton Kurta Set x1,1299
+DB10697,9241182449,Sakshi Reddy,2026-11-10T09:34:48,delivered,Delhivery,DL379844,400050,LED Desk Lamp Touch x1,1199
+DB10698,8422535841,Ananya Iyer,2026-12-09T14:32:24,shipped,Ekart,EK762090,411001,"Mechanical Keyboard RGB x1, Running Shoes Ultra x1",6898
+DB10699,8075626368,Sameer Iyer,2026-12-10T16:06:04,shipped,Delhivery,DL096873,462001,"Beans 250g x1, Running Shoes Ultra x1",3398
+DB10700,9883552312,Gaurav Dubey,2026-11-16T16:37:32,delivered,BlueDart,BD556296,411001,Ceramic Coffee Mug Set x1,649
+DB10701,9283857865,Siddharth Verma,2026-11-08T17:00:29,delivered,DTDC,DT619425,400001,"Organic Green Tea Tin x2, Electric Kettle 1.5L x1, Yoga Mat Anti-Slip 6mm x1",3246
+DB10702,6154379937,Pranav Reddy,2026-11-26T19:13:21,returned,BlueDart,BD923616,122001,"Denim Jacket Classic x1, Yoga Mat Anti-Slip 6mm x1",3098
+DB10703,7188888067,Suresh Gandhi,2026-11-29T15:20:12,delivered,DTDC,DT715586,110017,Laptop Backpack 28L x1,1599
+DB10704,9783908470,Yash Shetty,2026-12-04T06:54:14,delivered,Ekart,EK230817,110017,Instant Coffee x1,249
+DB10705,8106903311,Farhan Pillai,2026-12-07T18:28:03,shipped,BlueDart,BD000413,700091,Instant Coffee x1,249
+DB10706,8542784980,Nikhil Dubey,2026-11-17T17:09:55,delivered,DTDC,DT565346,380015,USB-C Fast Charger 65W x1,1499
+DB10707,7599281615,Rajesh Kapoor,2026-11-05T04:12:54,returned,DTDC,DT768169,600042,"Ceramic Coffee Mug Set x3, USB-C Fast Charger 65W x1",3446
+DB10708,8386922219,Nisha Tiwari,2026-11-06T12:29:40,delivered,Delhivery,DL765397,682001,Running Shoes Ultra x1,2999
+DB10709,7438404608,Swati Sharma,2026-12-11T17:26:18,shipped,Delhivery,DL871827,411001,LED Desk Lamp Touch x1,1199
+DB10710,8166587603,Tanvi Joshi,2026-11-26T23:22:58,shipped,Ekart,EK420495,160017,French Press 600ml x3,3897
+DB10711,6700541199,Arjun Reddy,2026-12-10T01:45:08,delivered,BlueDart,BD604235,600001,"LED Desk Lamp Touch x1, USB-C Fast Charger 65W x1",2698
+DB10712,7160529751,Pooja Subramanian,2026-12-12T09:47:17,packed,Ekart,EK756085,560102,"Pour Over Filter Pack x1, Noise Cancelling Headphones x1",5848
+DB10713,9950052812,Gaurav Yadav,2026-12-13T05:38:13,packed,,,500081,Stainless Steel Flask 1L x2,1598
+DB10714,6700541199,Arjun Reddy,2026-12-12T20:23:13,packed,,,600001,"Yoga Mat Anti-Slip 6mm x1, Ceramic Coffee Mug Set x1",1548
+DB10715,6403910651,Meera Bhat,2026-12-02T21:32:41,delivered,BlueDart,BD242605,600042,Cold Brew 6-pack x1,540
+DB10716,8499118773,Shruti Saxena,2026-11-21T10:13:57,delivered,BlueDart,BD733777,411038,Wireless Earbuds Pro x1,2499
+DB10717,8168739774,Gaurav Kapoor,2026-12-06T09:52:47,delivered,BlueDart,BD178192,110001,Noise Cancelling Headphones x2,10998
+DB10718,9491905865,Simran Nair,2026-11-14T12:46:28,delivered,Delhivery,DL560356,110075,Stainless Steel Flask 1L x1,799
+DB10719,8498182992,Isha Pillai,2026-11-04T00:53:00,returned,BlueDart,BD398471,400001,Cold Brew 6-pack x1,540
+DB10720,7571928565,Swati Trivedi,2026-12-08T03:17:30,delivered,DTDC,DT754895,380001,"USB-C Fast Charger 65W x1, Denim Jacket Classic x2, Electric Kettle 1.5L x1",7246
+DB10721,8123476490,Priya Mehta,2026-10-20T20:26:25,delivered,DTDC,DT175889,500081,"Mechanical Keyboard RGB x2, Electric Kettle 1.5L x2",10496
+DB10722,9478596969,Isha Varma,2026-12-10T20:22:33,shipped,DTDC,DT358644,122001,Cotton Kurta Set x1,1299
+DB10723,7277221704,Aditya Sharma,2026-10-27T05:22:12,delivered,DTDC,DT885379,400050,Pour Over Filter Pack x1,349
+DB10724,6532697311,Aarav Kapoor,2026-12-06T04:22:59,shipped,Ekart,EK536749,201301,Smartwatch Fitness Band x1,3499
+DB10725,9418328569,Farhan Pillai,2026-12-09T21:09:55,packed,,,380001,"Mechanical Keyboard RGB x1, USB-C Fast Charger 65W x3",8396
+DB10726,7270103930,Isha Yadav,2026-11-14T08:17:52,delivered,Ekart,EK791766,600001,French Press 600ml x1,1299
+DB10727,9100623120,Sagar Desai,2026-12-04T12:17:49,returned,DTDC,DT216309,400050,Pour Over Filter Pack x1,349
+DB10728,7270103930,Isha Yadav,2026-12-01T18:56:19,shipped,DTDC,DT853208,600001,Stainless Steel Flask 1L x1,799
+DB10729,7890260127,Jalp Sinha,2026-12-11T11:58:08,shipped,DTDC,DT711363,800001,Electric Kettle 1.5L x1,1349
+DB10730,9904966319,Gaurav Reddy,2026-11-25T05:07:18,shipped,Ekart,EK733116,395007,"Organic Green Tea Tin x1, French Press 600ml x1",1798
+DB10731,6356512694,Deepak Agarwal,2026-12-11T07:38:12,packed,,,411001,"Denim Jacket Classic x1, Smartwatch Fitness Band x1",5698
+DB10732,8517908641,Pooja Joshi,2026-11-17T09:49:51,delivered,Ekart,EK263355,560066,Stainless Steel Flask 1L x1,799
+DB10733,9498643009,Yash Mishra,2026-11-10T13:50:56,delivered,BlueDart,BD170695,600001,Cold Brew 6-pack x1,540
+DB10734,6392855749,Rahul Rao,2026-12-11T03:20:38,packed,,,800001,"USB-C Fast Charger 65W x1, Wireless Earbuds Pro x1, LED Desk Lamp Touch x1",5197
+DB10735,9967054668,Pranav Singh,2026-11-16T03:31:07,delivered,BlueDart,BD121980,302001,Denim Jacket Classic x2,4398
+DB10736,9278742967,Swati Pillai,2026-12-06T09:20:29,shipped,DTDC,DT281319,110075,Wireless Earbuds Pro x1,2499
+DB10737,7271111615,Mohit Patel,2026-11-25T13:43:43,delivered,Delhivery,DL114281,226001,"Yoga Mat Anti-Slip 6mm x1, Ceramic Coffee Mug Set x1",1548
+DB10738,9554262218,Varun Gupta,2026-11-20T08:45:38,delivered,Delhivery,DL880622,700001,French Press 600ml x2,2598
+DB10739,6785289226,Sneha Dubey,2026-11-04T06:05:40,delivered,Ekart,EK213290,600001,Laptop Backpack 28L x1,1599
+DB10740,9606853615,Rahul Sharma,2026-10-28T01:59:21,delivered,Ekart,EK878599,400076,"Laptop Backpack 28L x1, Mechanical Keyboard RGB x1",5498
+DB10741,7492519254,Swati Singh,2026-12-13T08:30:17,packed,DTDC,DT196664,380001,Smartwatch Fitness Band x1,3499
+DB10742,6154379937,Pranav Reddy,2026-10-31T10:06:00,delivered,BlueDart,BD463203,122001,"Mechanical Keyboard RGB x1, USB-C Fast Charger 65W x1, Laptop Backpack 28L x2",8596
+DB10743,6984789611,Lakshmi Saxena,2026-11-21T09:37:15,returned,Delhivery,DL450576,682001,"Noise Cancelling Headphones x1, Instant Coffee x1",5748
+DB10744,8717744905,Simran Saxena,2026-12-10T12:12:34,packed,,,600001,"Wireless Earbuds Pro x1, Cold Brew 6-pack x1, Pour Over Filter Pack x1",3388
+DB10745,9937452991,Divya Verma,2026-11-17T14:06:30,delivered,DTDC,DT975954,462001,Denim Jacket Classic x1,2199
+DB10746,9207016016,Neha Trivedi,2026-11-08T12:52:06,delivered,Delhivery,DL265742,560066,Cotton Kurta Set x1,1299
+DB10747,9643171390,Sneha Sharma,2026-12-05T10:22:29,shipped,BlueDart,BD626894,110017,"Cotton Kurta Set x1, Cold Brew 6-pack x1, Instant Coffee x1",2088
+DB10748,6416724342,Rajesh Mehta,2026-11-29T17:03:48,delivered,Delhivery,DL759574,395007,Yoga Mat Anti-Slip 6mm x2,1798
+DB10749,8175354083,Rhea Yadav,2026-11-19T22:25:13,delivered,DTDC,DT933067,600042,Denim Jacket Classic x1,2199
+DB10750,9125355449,Siddharth Sinha,2026-12-11T06:28:03,packed,,,380001,Stainless Steel Flask 1L x2,1598
+DB10751,6981693406,Varun Saxena,2026-11-01T22:11:29,returned,Ekart,EK695413,110001,USB-C Fast Charger 65W x3,4497
+DB10752,8927129666,Lakshmi Mehta,2026-12-03T01:09:03,returned,Ekart,EK267055,560102,Stainless Steel Flask 1L x1,799
+DB10753,9856271875,Priya Verma,2026-11-15T00:40:40,delivered,DTDC,DT392529,395007,Laptop Backpack 28L x2,3198
+DB10754,8829973763,Lakshmi Yadav,2026-12-10T10:00:28,delivered,Ekart,EK120072,122001,Running Shoes Ultra x3,8997
+DB10755,6524041574,Sagar Singh,2026-11-13T16:58:50,returned,Delhivery,DL245109,302001,Beans 250g x1,399
+DB10756,8687056856,Lakshmi Desai,2026-10-14T01:42:24,delivered,Delhivery,DL494981,560102,"Running Shoes Ultra x1, French Press 600ml x1",4298
+DB10757,6480162456,Manish Yadav,2026-11-08T11:03:17,delivered,BlueDart,BD406527,560034,"Ceramic Coffee Mug Set x1, Denim Jacket Classic x1",2848
+DB10758,7601367303,Harsh Malhotra,2026-11-25T04:52:35,delivered,BlueDart,BD372201,500001,Pour Over Filter Pack x1,349
+DB10759,7054235733,Suresh Tiwari,2026-11-23T03:50:35,shipped,BlueDart,BD766189,201301,Cotton Kurta Set x2,2598
+DB10760,6812914283,Yash Reddy,2026-12-04T13:32:02,shipped,DTDC,DT627765,411001,Smartwatch Fitness Band x1,3499
+DB10761,9083505830,Rhea Singh,2026-10-30T16:23:55,returned,BlueDart,BD461752,380015,French Press 600ml x1,1299
+DB10762,7932525002,Rhea Agarwal,2026-11-25T01:32:06,returned,Delhivery,DL559550,700001,Denim Jacket Classic x1,2199
+DB10763,8757584419,Yash Rao,2026-10-23T15:02:38,delivered,Ekart,EK899936,380015,"Beans 250g x3, Organic Green Tea Tin x1",1696
+DB10764,8106903311,Farhan Pillai,2026-11-22T04:33:29,delivered,Delhivery,DL767993,700091,"LED Desk Lamp Touch x1, Stainless Steel Flask 1L x2, Organic Green Tea Tin x2",3795
+DB10765,9157164794,Nisha Rao,2026-11-27T07:32:41,shipped,Ekart,EK360601,380015,"Mechanical Keyboard RGB x2, Yoga Mat Anti-Slip 6mm x1",8697
+DB10766,8914865281,Tanvi Sinha,2026-10-24T17:44:36,delivered,Delhivery,DL793884,380001,"Stainless Steel Flask 1L x1, Laptop Backpack 28L x1",2398
+DB10767,6346706562,Vidya Mishra,2026-12-10T12:13:14,packed,,,160017,Pour Over Filter Pack x1,349
+DB10768,9863536541,Farhan Kulkarni,2026-12-01T01:23:58,shipped,Ekart,EK325144,700001,"Yoga Mat Anti-Slip 6mm x3, Instant Coffee x2, LED Desk Lamp Touch x2",5593
+DB10769,9831367837,Lakshmi Pillai,2026-12-11T09:27:07,packed,,,380001,Yoga Mat Anti-Slip 6mm x1,899
+DB10770,8075626368,Sameer Iyer,2026-10-21T12:12:05,delivered,Delhivery,DL526384,462001,"Electric Kettle 1.5L x3, Instant Coffee x1",4296
+DB10771,6239240758,Manish Singh,2026-11-06T08:03:56,delivered,DTDC,DT056618,800001,"Laptop Backpack 28L x1, Cotton Kurta Set x1",2898
+DB10772,9027868144,Lakshmi Nair,2026-12-05T15:20:02,delivered,Ekart,EK876553,395007,"Beans 250g x1, Organic Green Tea Tin x1",898
+DB10773,8097289623,Rhea Patel,2026-10-26T04:08:08,returned,Delhivery,DL571219,110017,Pour Over Filter Pack x1,349
+DB10774,7405153195,Simran Singh,2026-11-15T10:55:04,returned,Delhivery,DL534864,201301,Pour Over Filter Pack x1,349
+DB10775,6923226025,Chirag Sharma,2026-10-19T02:25:38,delivered,DTDC,DT618517,226001,Running Shoes Ultra x1,2999
+DB10776,9832421024,Isha Tiwari,2026-12-06T09:35:22,shipped,Delhivery,DL511455,700091,"Wireless Earbuds Pro x1, LED Desk Lamp Touch x2",4897
+DB10777,9232812067,Jalp Patel,2026-12-05T20:36:01,shipped,Delhivery,DL898484,395007,Laptop Backpack 28L x1,1599
+DB10778,6736576615,Sneha Mehta,2026-12-11T05:47:52,packed,,,560102,LED Desk Lamp Touch x1,1199
+DB10779,8148951343,Jalp Verma,2026-11-17T02:00:49,delivered,DTDC,DT298315,226001,LED Desk Lamp Touch x1,1199
+DB10780,7840862118,Aarav Bhat,2026-12-11T14:49:47,packed,,,201301,"Denim Jacket Classic x1, Stainless Steel Flask 1L x1, Noise Cancelling Headphones x1",8497
+DB10781,9478686337,Karan Agarwal,2026-11-25T13:07:42,delivered,Ekart,EK384526,560034,"Noise Cancelling Headphones x1, LED Desk Lamp Touch x1, Running Shoes Ultra x2",12696
+DB10782,8524105648,Varun Patel,2026-11-09T14:27:30,delivered,BlueDart,BD429291,110075,"Stainless Steel Flask 1L x1, French Press 600ml x1, Beans 250g x1",2497
+DB10783,8931839335,Neha Nair,2026-12-12T06:27:19,packed,,,462001,Pour Over Filter Pack x2,698
+DB10784,9361939909,Harsh Dubey,2026-12-10T14:53:05,shipped,Delhivery,DL556684,110075,Cotton Kurta Set x2,2598
+DB10785,9537735158,Pranav Pillai,2026-12-05T17:19:24,shipped,Ekart,EK460406,440001,Beans 250g x2,798
+DB10786,6223306046,Pallavi Yadav,2026-11-27T01:26:59,delivered,DTDC,DT244260,400076,Denim Jacket Classic x1,2199
+DB10787,6154516808,Vikram Chauhan,2026-11-12T07:50:00,delivered,DTDC,DT764273,500001,French Press 600ml x1,1299
+DB10788,9793597820,Pallavi Varma,2026-12-07T21:52:56,shipped,BlueDart,BD145841,500001,Denim Jacket Classic x2,4398
+DB10789,8010310518,Sakshi Mishra,2026-12-13T06:37:37,packed,,,400076,Yoga Mat Anti-Slip 6mm x2,1798
+DB10790,7309251142,Swati Jain,2026-10-26T23:01:55,returned,BlueDart,BD058695,462001,Cotton Kurta Set x1,1299
+DB10791,9827448570,Sakshi Kapoor,2026-12-08T07:54:30,shipped,DTDC,DT167933,462001,Smartwatch Fitness Band x1,3499
+DB10792,8324876329,Yash Verma,2026-11-27T13:50:51,shipped,Delhivery,DL923603,395007,Yoga Mat Anti-Slip 6mm x3,2697
+DB10793,8757584419,Yash Rao,2026-10-31T23:49:47,returned,BlueDart,BD335104,380015,LED Desk Lamp Touch x1,1199
+DB10794,6624671978,Tarun Kapoor,2026-10-14T08:29:34,delivered,BlueDart,BD911498,380015,"Stainless Steel Flask 1L x1, Beans 250g x1",1198
+DB10795,8106903311,Farhan Pillai,2026-12-09T22:42:42,delivered,Ekart,EK511893,700091,"Mechanical Keyboard RGB x1, Cold Brew 6-pack x2, Noise Cancelling Headphones x1",10478
+DB10796,7952694958,Rohit Jain,2026-12-12T17:58:54,packed,BlueDart,BD223023,160017,"Cotton Kurta Set x1, French Press 600ml x1",2598
+DB10797,9010943969,Suresh Shah,2026-12-12T14:36:09,packed,,,380001,"Running Shoes Ultra x1, Noise Cancelling Headphones x1",8498
+DB10798,8997877293,Roshni Sharma,2026-12-04T21:23:12,shipped,Ekart,EK112312,395007,Noise Cancelling Headphones x1,5499
+DB10799,8747411249,Deepak Sharma,2026-10-25T20:38:12,delivered,DTDC,DT729893,110017,"Noise Cancelling Headphones x1, Wireless Earbuds Pro x1, Organic Green Tea Tin x1",8497
+DB10800,8010310518,Sakshi Mishra,2026-11-22T21:04:56,shipped,Delhivery,DL912038,400076,"Pour Over Filter Pack x1, Yoga Mat Anti-Slip 6mm x1, USB-C Fast Charger 65W x1",2747
+DB10801,7310033092,Asha Desai,2026-11-06T06:43:47,delivered,BlueDart,BD089813,400076,Instant Coffee x1,249
+DB10802,8710947775,Sakshi Rao,2026-12-06T09:32:28,shipped,Ekart,EK323182,400001,"Instant Coffee x1, Noise Cancelling Headphones x1",5748
+DB10803,8934835642,Chirag Yadav,2026-10-28T05:40:34,delivered,Delhivery,DL000001,110017,LED Desk Lamp Touch x1,1199
+DB10804,7046173574,Vikram Reddy,2026-11-29T23:43:58,returned,DTDC,DT090255,400050,Pour Over Filter Pack x2,698
+DB10805,6594013990,Shruti Chauhan,2026-11-24T09:29:21,delivered,BlueDart,BD998747,462001,Instant Coffee x1,249
+DB10806,7973103241,Priya Gandhi,2026-10-21T13:14:31,delivered,Ekart,EK086700,500081,Cold Brew 6-pack x1,540
+DB10807,9729806865,Aditya Iyer,2026-11-29T15:01:38,shipped,BlueDart,BD669136,682001,Mechanical Keyboard RGB x1,3899
+DB10808,8665918463,Vidya Patel,2026-11-17T04:42:45,delivered,Ekart,EK080706,600001,Noise Cancelling Headphones x1,5499
+DB10809,6569998808,Yash Chauhan,2026-10-21T13:45:16,delivered,BlueDart,BD210401,122001,"Mechanical Keyboard RGB x1, Denim Jacket Classic x1",6098
+DB10810,9876500022,Rohit K,2026-12-05T18:23:20,shipped,Ekart,EK738363,400050,Instant Coffee x1,249
+DB10811,9283857865,Siddharth Verma,2026-12-09T18:51:37,packed,DTDC,DT642036,400001,"French Press 600ml x1, Ceramic Coffee Mug Set x2",2597
+DB10812,7009788208,Sanjay Desai,2026-12-11T23:39:53,shipped,Ekart,EK462554,110075,"Beans 250g x1, Wireless Earbuds Pro x1",2898
+DB10813,8339452288,Tanvi Saxena,2026-11-29T05:22:00,delivered,Delhivery,DL176464,395007,"Denim Jacket Classic x3, LED Desk Lamp Touch x1",7796
+DB10814,6262473178,Isha Malhotra,2026-10-25T11:11:40,delivered,BlueDart,BD452790,122001,"Smartwatch Fitness Band x1, Beans 250g x1",3898
+DB10815,9586938068,Tanvi Gupta,2026-12-11T03:22:02,shipped,DTDC,DT951632,560102,"Instant Coffee x1, Pour Over Filter Pack x1",598
+DB10816,7678544587,Kavita Saxena,2026-12-12T19:22:40,packed,BlueDart,BD732653,500001,Noise Cancelling Headphones x2,10998
+DB10817,9262174596,Roshni Varma,2026-10-27T22:03:07,returned,DTDC,DT617868,380001,"Denim Jacket Classic x1, Cold Brew 6-pack x1",2739
+DB10818,8542784980,Nikhil Dubey,2026-11-19T01:27:20,delivered,BlueDart,BD980365,380015,USB-C Fast Charger 65W x1,1499
+DB10819,7188442258,Swati Saxena,2026-12-10T13:38:16,packed,Ekart,EK595201,400076,Instant Coffee x2,498
+DB10820,6140140119,Suresh Desai,2026-12-11T07:09:22,shipped,Ekart,EK509263,400050,Wireless Earbuds Pro x3,7497
+DB10821,7905807787,Simran Dubey,2026-12-01T04:13:29,shipped,Delhivery,DL140428,700001,Beans 250g x2,798
+DB10822,6080869782,Sanjay Jain,2026-12-09T00:44:08,shipped,Delhivery,DL811260,395007,"Cotton Kurta Set x2, Beans 250g x1, Denim Jacket Classic x1",5196
+DB10823,9361939909,Harsh Dubey,2026-12-12T03:47:42,shipped,Delhivery,DL234550,110075,"Denim Jacket Classic x1, Yoga Mat Anti-Slip 6mm x1",3098
+DB10824,7110475412,Pallavi Saxena,2026-10-22T20:52:58,delivered,BlueDart,BD938440,110075,Running Shoes Ultra x2,5998
+DB10825,9606853615,Rahul Sharma,2026-11-24T04:15:40,returned,Ekart,EK882603,400076,Ceramic Coffee Mug Set x1,649
+DB10826,7009788208,Sanjay Desai,2026-11-11T15:50:54,delivered,Delhivery,DL859914,110075,Wireless Earbuds Pro x2,4998
+DB10827,7621689363,Karan Joshi,2026-10-30T09:09:07,returned,Ekart,EK996489,700001,"Organic Green Tea Tin x2, Instant Coffee x1",1247
+DB10828,7709521456,Chirag Chauhan,2026-10-30T20:19:46,delivered,DTDC,DT914084,400001,Cotton Kurta Set x3,3897
+DB10829,8731585149,Sameer Mehta,2026-12-06T07:16:06,shipped,BlueDart,BD669806,400076,"Cold Brew 6-pack x1, Yoga Mat Anti-Slip 6mm x1",1439
+DB10830,7995342836,Manish Mishra,2026-12-07T00:23:08,shipped,BlueDart,BD483893,411038,Electric Kettle 1.5L x2,2698
+DB10831,9011947072,Rahul Patel,2026-12-13T04:42:55,packed,Ekart,EK129965,380001,French Press 600ml x1,1299
+DB10832,6325431074,Bhavna Agarwal,2026-11-12T17:17:50,delivered,Ekart,EK965613,400001,USB-C Fast Charger 65W x2,2998
+DB10833,9429396856,Vikram Sinha,2026-12-01T07:43:22,delivered,DTDC,DT951434,462001,French Press 600ml x1,1299
+DB10834,7947170999,Neha Shetty,2026-11-22T17:37:53,delivered,Delhivery,DL273008,110075,Laptop Backpack 28L x2,3198
+DB10835,9669784801,Gaurav Tiwari,2026-12-09T22:22:51,packed,,,380015,Electric Kettle 1.5L x1,1349
+DB10836,7009788208,Sanjay Desai,2026-12-13T02:01:52,packed,DTDC,DT149150,110075,Wireless Earbuds Pro x2,4998
+DB10837,7571928565,Swati Trivedi,2026-10-26T00:54:46,returned,Delhivery,DL534407,380001,Electric Kettle 1.5L x1,1349
+DB10838,6851612275,Simran Sinha,2026-11-27T15:09:07,returned,Ekart,EK292508,800001,"USB-C Fast Charger 65W x2, Electric Kettle 1.5L x2",5696
+DB10839,9494787300,Sakshi Yadav,2026-11-02T11:45:06,delivered,DTDC,DT068841,201301,"Cotton Kurta Set x1, Electric Kettle 1.5L x2, Organic Green Tea Tin x3",5494
+DB10840,7637454990,Kavita Agarwal,2026-11-24T02:36:30,returned,Delhivery,DL781703,411001,"Wireless Earbuds Pro x1, Pour Over Filter Pack x1",2848
+DB10841,9904966319,Gaurav Reddy,2026-11-24T21:52:35,delivered,BlueDart,BD778956,395007,Cotton Kurta Set x1,1299
+DB10842,9772625701,Tarun Varma,2026-12-04T15:24:00,shipped,DTDC,DT026480,560066,"Pour Over Filter Pack x1, Noise Cancelling Headphones x1, Mechanical Keyboard RGB x1",9747
+DB10843,9783908470,Yash Shetty,2026-12-10T23:47:05,shipped,Ekart,EK822102,110017,"USB-C Fast Charger 65W x1, LED Desk Lamp Touch x1",2698
+DB10844,8206038505,Ritu Malhotra,2026-11-14T08:58:21,delivered,DTDC,DT797363,110001,"Yoga Mat Anti-Slip 6mm x2, Stainless Steel Flask 1L x2",3396
+DB10845,8757584419,Yash Rao,2026-11-10T14:13:41,returned,Ekart,EK079866,380015,"Pour Over Filter Pack x1, Organic Green Tea Tin x1",848
+DB10846,8278469973,Vikram Agarwal,2026-12-06T09:39:05,shipped,Delhivery,DL506821,400050,"Wireless Earbuds Pro x1, Electric Kettle 1.5L x1",3848
+DB10847,8386922219,Nisha Tiwari,2026-10-23T17:11:55,returned,DTDC,DT871469,682001,Instant Coffee x1,249
+DB10848,6734540193,Gaurav Subramanian,2026-12-12T03:58:30,packed,Delhivery,DL898436,600042,"Yoga Mat Anti-Slip 6mm x2, Running Shoes Ultra x2",7796
+DB10849,7054235733,Suresh Tiwari,2026-12-08T03:43:53,delivered,BlueDart,BD869484,201301,"Running Shoes Ultra x2, Smartwatch Fitness Band x1",9497
+DB10850,6116719022,Ananya Patel,2026-11-22T03:06:15,delivered,Ekart,EK071523,226001,"Laptop Backpack 28L x1, Organic Green Tea Tin x1",2098
+DB10851,9825128682,Pallavi Singh,2026-12-10T06:10:06,packed,,,302001,Organic Green Tea Tin x1,499
+DB10852,6758692617,Kavita Jain,2026-10-16T18:57:57,delivered,Ekart,EK872258,700091,USB-C Fast Charger 65W x3,4497
+DB10853,6480162456,Manish Yadav,2026-10-27T22:34:30,delivered,BlueDart,BD350405,560034,"Laptop Backpack 28L x1, Electric Kettle 1.5L x1",2948
+DB10854,8103413164,Simran Shetty,2026-12-13T09:16:58,packed,DTDC,DT544286,500001,Laptop Backpack 28L x1,1599
+DB10855,7546156793,Kavita Malhotra,2026-11-28T18:19:15,delivered,BlueDart,BD894633,395007,LED Desk Lamp Touch x2,2398
+DB10856,7436995777,Pooja Agarwal,2026-12-10T09:00:07,shipped,DTDC,DT725629,380015,LED Desk Lamp Touch x1,1199
+DB10857,8805719838,Ananya Rao,2026-10-20T17:11:49,delivered,BlueDart,BD818655,560066,USB-C Fast Charger 65W x1,1499
+DB10858,9406937515,Aditya Jain,2026-12-05T22:45:12,shipped,DTDC,DT430349,110017,Denim Jacket Classic x2,4398
+DB10859,9850163159,Vidya Jain,2026-12-09T19:04:45,packed,,,462001,Smartwatch Fitness Band x1,3499
+DB10860,8103413164,Simran Shetty,2026-12-11T08:09:36,packed,,,500001,Pour Over Filter Pack x1,349
+DB10861,9361939909,Harsh Dubey,2026-11-26T07:42:29,shipped,Ekart,EK813675,110075,Electric Kettle 1.5L x1,1349
+DB10862,7024455022,Priya Bhat,2026-12-12T12:45:33,shipped,BlueDart,BD769819,700001,Yoga Mat Anti-Slip 6mm x1,899
+DB10863,7124782613,Chirag Iyer,2026-12-10T06:11:47,delivered,BlueDart,BD888562,160017,"Smartwatch Fitness Band x2, Yoga Mat Anti-Slip 6mm x2",8796
+DB10864,9669784801,Gaurav Tiwari,2026-10-29T22:08:05,returned,Ekart,EK874422,380015,Smartwatch Fitness Band x1,3499
+DB10865,6752895392,Divya Kapoor,2026-11-18T14:57:28,delivered,DTDC,DT594282,560066,Electric Kettle 1.5L x2,2698
+DB10866,9317310967,Divya Kulkarni,2026-12-05T09:35:01,returned,Delhivery,DL002453,600001,Stainless Steel Flask 1L x1,799
+DB10867,6480162456,Manish Yadav,2026-10-15T10:43:35,delivered,DTDC,DT130557,560034,Cotton Kurta Set x1,1299
+DB10868,9728679087,Rohit Trivedi,2026-12-01T04:40:22,shipped,Ekart,EK699727,380015,"Stainless Steel Flask 1L x2, Noise Cancelling Headphones x2, Organic Green Tea Tin x1",13095
+DB10869,6177115921,Rhea Sinha,2026-11-29T21:47:10,shipped,BlueDart,BD543183,201301,"Wireless Earbuds Pro x2, Yoga Mat Anti-Slip 6mm x1",5897
+DB10870,7047735866,Siddharth Sinha,2026-12-11T19:24:59,packed,Delhivery,DL491060,400001,"Denim Jacket Classic x1, Stainless Steel Flask 1L x1",2998
+DB10871,7405153195,Simran Singh,2026-12-08T21:24:06,delivered,Ekart,EK681722,201301,"USB-C Fast Charger 65W x1, Organic Green Tea Tin x1",1998
+DB10872,6359255562,Pranav Verma,2026-12-02T20:32:35,shipped,BlueDart,BD918768,462001,Pour Over Filter Pack x1,349
+DB10873,9727889579,Ananya Nair,2026-12-02T18:04:44,delivered,Delhivery,DL733739,160017,"Wireless Earbuds Pro x1, Cold Brew 6-pack x1",3039
+DB10874,6964715890,Arjun Shetty,2026-11-22T15:07:59,returned,BlueDart,BD165914,682001,Yoga Mat Anti-Slip 6mm x1,899
+DB10875,7561100225,Aditya Rao,2026-10-27T06:44:19,delivered,BlueDart,BD584461,560034,Organic Green Tea Tin x1,499
+DB10876,6416724342,Rajesh Mehta,2026-12-11T13:58:34,shipped,DTDC,DT497912,395007,"Electric Kettle 1.5L x1, LED Desk Lamp Touch x1",2548
+DB10877,7303911718,Deepak Shetty,2026-11-24T19:05:07,shipped,Ekart,EK137529,462001,"Denim Jacket Classic x1, Stainless Steel Flask 1L x2, French Press 600ml x1",5096
+DB10878,7235369378,Sakshi Subramanian,2026-12-07T12:59:43,shipped,BlueDart,BD004879,380001,"Organic Green Tea Tin x1, Denim Jacket Classic x2",4897
+DB10879,6524041574,Sagar Singh,2026-12-07T02:52:23,shipped,DTDC,DT238600,302001,Mechanical Keyboard RGB x3,11697
+DB10880,9537735158,Pranav Pillai,2026-10-18T19:40:05,delivered,DTDC,DT171523,440001,"LED Desk Lamp Touch x1, Instant Coffee x1",1448
+DB10881,6848588006,Suresh Yadav,2026-10-29T14:29:36,delivered,BlueDart,BD748309,440001,"Cold Brew 6-pack x1, LED Desk Lamp Touch x1",1739
+DB10882,7731217271,Rahul Mehta,2026-11-02T11:25:30,delivered,Delhivery,DL221321,226001,"Organic Green Tea Tin x1, Noise Cancelling Headphones x1",5998
+DB10883,6785289226,Sneha Dubey,2026-10-28T12:27:48,delivered,Ekart,EK612201,600001,Beans 250g x1,399
+DB10884,6993136565,Chirag Iyer,2026-11-25T07:35:16,delivered,BlueDart,BD049366,122001,Yoga Mat Anti-Slip 6mm x1,899
+DB10885,9216558523,Vikram Pillai,2026-10-20T04:45:22,delivered,Delhivery,DL242114,700091,Yoga Mat Anti-Slip 6mm x1,899
+DB10886,9548687403,Aditya Malhotra,2026-12-05T19:52:35,returned,BlueDart,BD294620,411038,"LED Desk Lamp Touch x1, Cotton Kurta Set x1",2498
+DB10887,6356512694,Deepak Agarwal,2026-12-05T14:47:14,delivered,Delhivery,DL399529,411001,Cold Brew 6-pack x1,540
+DB10888,7510762268,Divya Patel,2026-12-11T08:06:56,packed,,,395007,Ceramic Coffee Mug Set x1,649
+DB10889,6239240758,Manish Singh,2026-12-03T14:45:46,shipped,Delhivery,DL270615,800001,USB-C Fast Charger 65W x1,1499
+DB10890,7146270482,Sagar Pillai,2026-12-08T14:48:50,shipped,Ekart,EK690632,600001,Running Shoes Ultra x1,2999
+DB10891,7165604945,Divya Desai,2026-11-22T08:41:59,shipped,Delhivery,DL340301,122001,Ceramic Coffee Mug Set x2,1298
+DB10892,7492519254,Swati Singh,2026-10-21T18:06:32,delivered,Ekart,EK491579,380001,"Ceramic Coffee Mug Set x1, Electric Kettle 1.5L x2",3347
+DB10893,6848666188,Aditya Desai,2026-12-04T09:41:04,delivered,DTDC,DT760108,700091,Pour Over Filter Pack x2,698
+DB10894,8103413164,Simran Shetty,2026-12-07T00:59:41,shipped,Delhivery,DL764172,500001,Beans 250g x1,399
+DB10895,7840862118,Aarav Bhat,2026-11-17T00:28:46,delivered,Delhivery,DL150713,201301,Noise Cancelling Headphones x1,5499
+DB10896,7160529751,Pooja Subramanian,2026-11-19T12:31:03,delivered,DTDC,DT584743,560102,"Wireless Earbuds Pro x1, Pour Over Filter Pack x1",2848
+DB10897,8918785191,Rhea Mehta,2026-12-07T03:06:28,shipped,Ekart,EK947031,110017,Smartwatch Fitness Band x1,3499
+DB10898,9100623120,Sagar Desai,2026-11-29T23:35:39,delivered,Ekart,EK662159,400050,Stainless Steel Flask 1L x2,1598
+DB10899,9107139660,Manish Malhotra,2026-12-13T06:09:29,packed,,,560001,Smartwatch Fitness Band x1,3499
+DB10900,7303911718,Deepak Shetty,2026-12-06T23:57:24,delivered,Ekart,EK140049,462001,Yoga Mat Anti-Slip 6mm x1,899
+DB10901,9702966706,Neha Iyer,2026-11-20T06:52:10,delivered,Delhivery,DL520499,380015,LED Desk Lamp Touch x1,1199
+DB10902,8278469973,Vikram Agarwal,2026-11-10T19:01:24,returned,BlueDart,BD137971,400050,"Laptop Backpack 28L x1, Yoga Mat Anti-Slip 6mm x1",2498
+DB10903,8931839335,Neha Nair,2026-12-11T23:04:19,shipped,DTDC,DT332562,462001,Denim Jacket Classic x1,2199
+DB10904,7396136749,Nisha Malhotra,2026-12-02T19:06:04,delivered,Delhivery,DL142620,700001,Beans 250g x1,399
+DB10905,7217762534,Aditya Desai,2026-12-04T12:08:52,delivered,BlueDart,BD041813,700091,Electric Kettle 1.5L x1,1349
+DB10906,6320101702,Komal Yadav,2026-12-01T11:29:27,delivered,Delhivery,DL889480,560066,"Instant Coffee x2, Yoga Mat Anti-Slip 6mm x2",2296
+DB10907,6923226025,Chirag Sharma,2026-11-21T03:01:23,shipped,BlueDart,BD978570,226001,Beans 250g x2,798
+DB10908,7835030564,Rajesh Singh,2026-11-25T11:41:02,shipped,BlueDart,BD369149,110075,Instant Coffee x2,498
+DB10909,7492519254,Swati Singh,2026-11-03T05:44:45,delivered,Ekart,EK882769,380001,"USB-C Fast Charger 65W x1, Beans 250g x1, Mechanical Keyboard RGB x1",5797
+DB10910,7355609320,Chirag Verma,2026-12-10T11:12:28,packed,,,411001,"Stainless Steel Flask 1L x1, Wireless Earbuds Pro x1",3298
+DB10911,7695579887,Asha Mishra,2026-11-18T15:10:33,delivered,Delhivery,DL796240,500001,"Noise Cancelling Headphones x2, Running Shoes Ultra x1",13997
+DB10912,8017426841,Sneha Shetty,2026-12-12T06:06:23,shipped,DTDC,DT217028,380001,Laptop Backpack 28L x1,1599
+DB10913,9158144914,Varun Dubey,2026-11-24T18:08:38,delivered,BlueDart,BD089348,462001,Denim Jacket Classic x1,2199
+DB10914,7024455022,Priya Bhat,2026-12-11T02:04:46,packed,Ekart,EK991609,700001,"Instant Coffee x1, Running Shoes Ultra x3",9246
+DB10915,8106903311,Farhan Pillai,2026-11-21T02:52:07,returned,BlueDart,BD361337,700091,"Cold Brew 6-pack x1, Smartwatch Fitness Band x1",4039
+DB10916,7992618914,Pranav Gupta,2026-12-04T02:13:06,delivered,Delhivery,DL254472,122001,Electric Kettle 1.5L x1,1349
+DB10917,7940781618,Chirag Sharma,2026-10-27T05:17:54,delivered,Ekart,EK617718,411038,Mechanical Keyboard RGB x1,3899
+DB10918,9464989319,Tanvi Shah,2026-11-05T20:36:09,delivered,Delhivery,DL678214,440001,Mechanical Keyboard RGB x1,3899
+DB10919,6736576615,Sneha Mehta,2026-10-18T03:55:44,delivered,Ekart,EK648698,560102,Stainless Steel Flask 1L x1,799
+DB10920,6401557788,Nikhil Pillai,2026-11-08T01:58:36,delivered,Delhivery,DL559450,160017,Electric Kettle 1.5L x1,1349
+DB10921,8017426841,Sneha Shetty,2026-12-10T03:19:11,packed,Delhivery,DL511716,380001,"Beans 250g x2, Stainless Steel Flask 1L x1",1597
+DB10922,6284639208,Ritu Pillai,2026-11-28T15:53:47,shipped,Delhivery,DL894559,226001,USB-C Fast Charger 65W x1,1499
+DB10923,9002578729,Rohit Sinha,2026-11-21T10:15:22,delivered,DTDC,DT204664,440001,"Yoga Mat Anti-Slip 6mm x1, Noise Cancelling Headphones x1",6398
+DB10924,7024455022,Priya Bhat,2026-11-23T05:14:28,shipped,DTDC,DT775809,700001,Running Shoes Ultra x1,2999
+DB10925,8687056856,Lakshmi Desai,2026-10-19T19:33:28,delivered,BlueDart,BD354662,560102,"Wireless Earbuds Pro x1, Noise Cancelling Headphones x1",7998
+DB10926,7371473210,Nisha Gupta,2026-12-11T13:34:11,shipped,Ekart,EK221224,411038,Organic Green Tea Tin x1,499
+DB10927,8997877293,Roshni Sharma,2026-11-29T19:30:31,shipped,Delhivery,DL112411,395007,Denim Jacket Classic x2,4398
+DB10928,7777252287,Swati Shah,2026-11-16T13:34:07,delivered,Delhivery,DL179867,400001,"Yoga Mat Anti-Slip 6mm x1, French Press 600ml x1",2198
+DB10929,7088210099,Farhan Reddy,2026-10-21T13:35:04,delivered,DTDC,DT726426,560066,Pour Over Filter Pack x2,698
+DB10930,9606853615,Rahul Sharma,2026-12-09T04:20:28,shipped,DTDC,DT968078,400076,Wireless Earbuds Pro x1,2499
+DB10931,8927065379,Farhan Kapoor,2026-11-24T20:50:07,shipped,BlueDart,BD854540,411038,Noise Cancelling Headphones x1,5499
+DB10932,8181599706,Gaurav Singh,2026-11-18T15:25:00,delivered,BlueDart,BD112327,380001,Yoga Mat Anti-Slip 6mm x1,899
+DB10933,7599281615,Rajesh Kapoor,2026-10-31T14:42:50,delivered,Ekart,EK763342,600042,Cold Brew 6-pack x1,540
+DB10934,6317970623,Pranav Malhotra,2026-12-03T23:12:10,shipped,Delhivery,DL801963,800001,"Mechanical Keyboard RGB x1, Smartwatch Fitness Band x1",7398
+DB10935,7355609320,Chirag Verma,2026-11-15T15:00:23,returned,BlueDart,BD493534,411001,Pour Over Filter Pack x1,349
+DB10936,9856271875,Priya Verma,2026-11-08T05:01:58,delivered,Delhivery,DL652444,395007,"Ceramic Coffee Mug Set x1, Mechanical Keyboard RGB x2, LED Desk Lamp Touch x1",9646
+DB10937,6439533942,Sameer Desai,2026-11-09T18:55:42,delivered,Ekart,EK810539,380001,Yoga Mat Anti-Slip 6mm x1,899
+DB10938,7705516940,Rohit Yadav,2026-12-08T18:58:18,shipped,Ekart,EK988290,700091,Smartwatch Fitness Band x1,3499
+DB10939,7958803955,Vidya Desai,2026-12-09T17:26:39,packed,,,110075,Instant Coffee x2,498
+DB10940,7217762534,Aditya Desai,2026-11-15T16:18:44,delivered,DTDC,DT238397,700091,Stainless Steel Flask 1L x1,799
+DB10941,9467866912,Siddharth Gandhi,2026-10-25T16:59:24,returned,Delhivery,DL629328,560001,"Beans 250g x1, LED Desk Lamp Touch x1",1598
+DB10942,7835030564,Rajesh Singh,2026-12-10T09:20:44,delivered,Delhivery,DL018676,110075,Beans 250g x2,798
+DB10943,7371473210,Nisha Gupta,2026-10-15T20:36:04,delivered,Ekart,EK610814,411038,Laptop Backpack 28L x2,3198
+DB10944,8327279568,Manish Shetty,2026-12-09T18:19:14,shipped,Delhivery,DL980746,800001,"Yoga Mat Anti-Slip 6mm x1, French Press 600ml x1",2198
+DB10945,6624671978,Tarun Kapoor,2026-12-12T13:34:43,shipped,Delhivery,DL762054,380015,"LED Desk Lamp Touch x2, Laptop Backpack 28L x1, Organic Green Tea Tin x2",4995
+DB10946,8731585149,Sameer Mehta,2026-10-25T02:07:38,returned,Delhivery,DL106541,400076,"Stainless Steel Flask 1L x1, Running Shoes Ultra x1",3798
+DB10947,7228421020,Farhan Agarwal,2026-11-03T05:45:16,delivered,Ekart,EK089058,560034,"Noise Cancelling Headphones x1, Electric Kettle 1.5L x1",6848
+DB10948,9522047277,Asha Saxena,2026-11-03T19:09:45,delivered,Ekart,EK970838,700091,Yoga Mat Anti-Slip 6mm x1,899
+DB10949,8127799799,Isha Kulkarni,2026-10-27T16:53:24,delivered,Delhivery,DL505962,560001,Instant Coffee x1,249
+DB10950,6262473178,Isha Malhotra,2026-11-25T10:33:50,delivered,BlueDart,BD657898,122001,"Wireless Earbuds Pro x1, Laptop Backpack 28L x3",7296
+DB10951,9433218196,Simran Iyer,2026-10-13T20:10:56,delivered,BlueDart,BD175585,110017,"Pour Over Filter Pack x1, Organic Green Tea Tin x1, USB-C Fast Charger 65W x1",2347
+DB10952,9278742967,Swati Pillai,2026-12-04T11:00:12,shipped,BlueDart,BD419962,110075,Wireless Earbuds Pro x1,2499
+DB10953,7569902355,Aarav Iyer,2026-12-09T12:43:10,shipped,DTDC,DT542185,800001,"Ceramic Coffee Mug Set x2, USB-C Fast Charger 65W x1",2797
+DB10954,7054235733,Suresh Tiwari,2026-12-12T09:40:00,packed,,,201301,"LED Desk Lamp Touch x2, Cold Brew 6-pack x1",2938
+DB10955,6416724342,Rajesh Mehta,2026-11-15T01:17:52,returned,Ekart,EK232472,395007,Yoga Mat Anti-Slip 6mm x1,899
+DB10956,6752895392,Divya Kapoor,2026-12-12T23:01:14,packed,BlueDart,BD247312,560066,"Instant Coffee x2, Laptop Backpack 28L x2, Yoga Mat Anti-Slip 6mm x1",4595
+DB10957,7146270482,Sagar Pillai,2026-11-04T17:50:07,delivered,Delhivery,DL119509,600001,Organic Green Tea Tin x2,998
+DB10958,7546156793,Kavita Malhotra,2026-11-20T09:07:50,delivered,Delhivery,DL537092,395007,Beans 250g x1,399
+DB10959,6407905696,Suresh Tiwari,2026-11-28T05:37:11,shipped,Delhivery,DL894854,560001,French Press 600ml x2,2598
+DB10960,6177115921,Rhea Sinha,2026-11-04T07:39:01,delivered,Ekart,EK529447,201301,"Noise Cancelling Headphones x3, Instant Coffee x2",16995
+DB10961,7216073375,Pranav Nair,2026-11-24T04:43:21,returned,Delhivery,DL310450,411038,Yoga Mat Anti-Slip 6mm x1,899
+DB10962,6524041574,Sagar Singh,2026-12-10T07:38:05,shipped,DTDC,DT748352,302001,Beans 250g x1,399
+DB10963,8460953962,Simran Nair,2026-10-24T01:06:43,delivered,BlueDart,BD448838,380015,Wireless Earbuds Pro x1,2499
+DB10964,7777252287,Swati Shah,2026-11-17T01:36:47,returned,Delhivery,DL550774,400001,"Laptop Backpack 28L x1, Ceramic Coffee Mug Set x1",2248
+DB10965,8931839335,Neha Nair,2026-12-07T13:56:53,shipped,DTDC,DT510740,462001,"Electric Kettle 1.5L x2, Pour Over Filter Pack x1",3047
+DB10966,7746872343,Aarav Singh,2026-11-08T02:28:17,delivered,Delhivery,DL254760,110017,"Wireless Earbuds Pro x1, Electric Kettle 1.5L x1",3848
+DB10967,6881914858,Gaurav Varma,2026-12-09T16:29:12,shipped,BlueDart,BD012275,160017,"LED Desk Lamp Touch x2, Ceramic Coffee Mug Set x1",3047
+DB10968,6984789611,Lakshmi Saxena,2026-10-27T13:29:35,delivered,Delhivery,DL532594,682001,Electric Kettle 1.5L x1,1349
+DB10969,7835030564,Rajesh Singh,2026-11-05T10:46:27,returned,BlueDart,BD279805,110075,"LED Desk Lamp Touch x1, Ceramic Coffee Mug Set x2",2497
+DB10970,6116719022,Ananya Patel,2026-12-10T04:51:16,packed,,,226001,Cold Brew 6-pack x1,540
+DB10971,8127799799,Isha Kulkarni,2026-12-11T10:31:59,packed,,,560001,Electric Kettle 1.5L x1,1349
+DB10972,7352408240,Chirag Malhotra,2026-12-10T17:54:57,packed,,,110017,Smartwatch Fitness Band x2,6998
+DB10973,6734540193,Gaurav Subramanian,2026-11-14T02:46:07,returned,BlueDart,BD595205,600042,Beans 250g x1,399
+DB10974,7445189520,Gaurav Saxena,2026-12-05T18:33:30,returned,Ekart,EK801867,201301,Beans 250g x1,399
+DB10975,7958803955,Vidya Desai,2026-10-26T17:26:10,delivered,BlueDart,BD394495,110075,"Cold Brew 6-pack x1, Electric Kettle 1.5L x1",1889
+DB10976,6359255562,Pranav Verma,2026-12-02T18:12:02,shipped,Delhivery,DL173654,462001,Laptop Backpack 28L x1,1599
+DB10977,9432898614,Aarav Gandhi,2026-12-07T08:52:19,shipped,BlueDart,BD334511,400076,Beans 250g x1,399
+DB10978,6300979251,Lakshmi Iyer,2026-12-08T03:19:55,delivered,Ekart,EK843021,400076,Laptop Backpack 28L x1,1599
+DB10979,8389083863,Asha Gandhi,2026-12-09T03:45:59,shipped,Ekart,EK592129,500001,"Noise Cancelling Headphones x1, Running Shoes Ultra x1",8498
+DB10980,8637454589,Sagar Sinha,2026-12-11T13:38:11,shipped,BlueDart,BD755821,201301,Organic Green Tea Tin x2,998
+DB10981,7054235733,Suresh Tiwari,2026-12-10T11:29:04,packed,,,201301,Yoga Mat Anti-Slip 6mm x1,899
+DB10982,8620672400,Vidya Chauhan,2026-11-29T17:44:17,returned,BlueDart,BD158189,411038,"Cold Brew 6-pack x1, Ceramic Coffee Mug Set x1, Pour Over Filter Pack x1",1538
+DB10983,8685160481,Arjun Joshi,2026-12-06T19:38:35,shipped,Ekart,EK721688,500001,Beans 250g x1,399
+DB10984,9958498254,Jalp Mehta,2026-10-22T15:56:01,delivered,BlueDart,BD186928,411038,"USB-C Fast Charger 65W x1, Wireless Earbuds Pro x3, Denim Jacket Classic x1",11195
+DB10985,9326773602,Ananya Agarwal,2026-11-28T08:48:07,returned,Ekart,EK200283,560066,Yoga Mat Anti-Slip 6mm x1,899
+DB10986,6924991251,Nikhil Sharma,2026-12-12T13:18:50,packed,,,400076,Mechanical Keyboard RGB x1,3899
+DB10987,9937618478,Aditya Malhotra,2026-12-06T01:11:19,delivered,BlueDart,BD020203,160017,"Mechanical Keyboard RGB x2, French Press 600ml x1, Stainless Steel Flask 1L x1",9896
+DB10988,8487401640,Tarun Shah,2026-12-04T07:11:10,delivered,BlueDart,BD028165,110001,"Noise Cancelling Headphones x1, Mechanical Keyboard RGB x1",9398
+DB10989,9671657262,Rohit Shah,2026-12-11T00:05:26,shipped,DTDC,DT691983,302001,Instant Coffee x1,249
+DB10990,9829737489,Suresh Kulkarni,2026-12-12T23:15:31,packed,Delhivery,DL298310,682001,Yoga Mat Anti-Slip 6mm x2,1798
+DB10991,9537735158,Pranav Pillai,2026-12-04T08:27:29,shipped,Ekart,EK080568,440001,"Noise Cancelling Headphones x1, Laptop Backpack 28L x1",7098
+DB10992,7890260127,Jalp Sinha,2026-12-11T11:58:23,shipped,Ekart,EK550494,800001,"Mechanical Keyboard RGB x1, Running Shoes Ultra x1",6898
+DB10993,9967054668,Pranav Singh,2026-11-02T07:49:41,delivered,Ekart,EK504962,302001,French Press 600ml x2,2598
+DB10994,7024455022,Priya Bhat,2026-12-03T12:16:46,delivered,DTDC,DT362585,700001,French Press 600ml x1,1299
+DB10995,8927065379,Farhan Kapoor,2026-12-07T20:47:24,delivered,Delhivery,DL962341,411038,"LED Desk Lamp Touch x1, Laptop Backpack 28L x1",2798
+DB10996,9831367837,Lakshmi Pillai,2026-10-25T05:05:44,delivered,DTDC,DT058333,380001,Cotton Kurta Set x3,3897
+DB10997,8848421993,Rhea Mehta,2026-11-22T02:40:13,shipped,Ekart,EK605457,400076,"Laptop Backpack 28L x1, LED Desk Lamp Touch x1",2798
+DB10998,9754558845,Komal Verma,2026-10-13T14:43:38,delivered,DTDC,DT353659,110001,Mechanical Keyboard RGB x1,3899
+DB10999,6135785294,Sameer Gupta,2026-11-16T12:07:42,delivered,DTDC,DT212545,560034,Cold Brew 6-pack x1,540
+DB11000,9085899441,Meera Sinha,2026-10-19T04:23:07,delivered,Ekart,EK925596,500081,Organic Green Tea Tin x1,499
+DB11001,7775901751,Vidya Pillai,2026-12-11T10:19:32,packed,Delhivery,DL426140,226001,"Mechanical Keyboard RGB x1, Yoga Mat Anti-Slip 6mm x2, Cotton Kurta Set x3",9594
+DB11002,8330307053,Yash Bhat,2026-10-15T05:21:10,delivered,Delhivery,DL796373,411001,Cold Brew 6-pack x1,540
+DB11003,9793597820,Pallavi Varma,2026-11-07T02:36:45,delivered,BlueDart,BD115871,500001,"Yoga Mat Anti-Slip 6mm x1, Mechanical Keyboard RGB x1, Smartwatch Fitness Band x3",15295
+DB11004,6632016328,Tanvi Singh,2026-10-13T21:43:26,delivered,DTDC,DT470173,500001,"Wireless Earbuds Pro x1, Cold Brew 6-pack x1",3039
+DB11005,6403910651,Meera Bhat,2026-11-26T00:05:27,delivered,BlueDart,BD966563,600042,Cold Brew 6-pack x1,540
+DB11006,6277434873,Varun Tiwari,2026-10-26T16:12:03,returned,BlueDart,BD781055,411001,"Beans 250g x1, Electric Kettle 1.5L x1",1748
+DB11007,6851612275,Simran Sinha,2026-12-06T05:23:35,delivered,Ekart,EK316094,800001,LED Desk Lamp Touch x1,1199
+DB11008,9937452991,Divya Verma,2026-11-06T17:50:50,delivered,Ekart,EK203136,462001,"Ceramic Coffee Mug Set x1, French Press 600ml x1",1948
+DB11009,9361939909,Harsh Dubey,2026-11-28T19:48:15,delivered,Ekart,EK352595,110075,"Cotton Kurta Set x1, Stainless Steel Flask 1L x1",2098
+DB11010,8278376938,Rohit Tiwari,2026-12-07T18:56:44,shipped,Delhivery,DL457353,700091,Noise Cancelling Headphones x1,5499
+DB11011,7940781618,Chirag Sharma,2026-12-05T12:59:26,delivered,Delhivery,DL826971,411038,"Wireless Earbuds Pro x1, Cotton Kurta Set x1",3798
+DB11012,6981693406,Varun Saxena,2026-12-05T21:19:58,shipped,BlueDart,BD176484,110001,"USB-C Fast Charger 65W x1, Cotton Kurta Set x1",2798
+DB11013,7375564641,Komal Singh,2026-11-22T16:25:46,returned,BlueDart,BD801944,500081,"Ceramic Coffee Mug Set x1, Yoga Mat Anti-Slip 6mm x1, French Press 600ml x1",2847
+DB11014,6851612275,Simran Sinha,2026-11-18T02:31:31,delivered,BlueDart,BD953506,800001,USB-C Fast Charger 65W x2,2998
+DB11015,6046618398,Shruti Saxena,2026-11-06T13:17:30,delivered,Ekart,EK413075,400001,Yoga Mat Anti-Slip 6mm x3,2697
+DB11016,6813767426,Nikhil Reddy,2026-11-25T12:20:06,shipped,Ekart,EK260846,302001,USB-C Fast Charger 65W x1,1499
+DB11017,9712748467,Bhavna Mishra,2026-10-20T23:32:32,delivered,DTDC,DT491215,500081,Mechanical Keyboard RGB x1,3899
+DB11018,9620034244,Aarav Gupta,2026-11-25T17:29:19,shipped,Ekart,EK939578,201301,Wireless Earbuds Pro x1,2499
+DB11019,7188888067,Suresh Gandhi,2026-12-12T01:24:13,packed,,,110017,"USB-C Fast Charger 65W x1, Pour Over Filter Pack x1",1848
+DB11020,6824896383,Divya Jain,2026-10-31T06:46:10,returned,Ekart,EK967897,395007,LED Desk Lamp Touch x3,3597
+DB11021,6824896383,Divya Jain,2026-12-09T07:29:04,shipped,BlueDart,BD276075,395007,"Denim Jacket Classic x1, Yoga Mat Anti-Slip 6mm x1",3098
+DB11022,6507527354,Vikram Varma,2026-11-26T17:51:19,delivered,DTDC,DT319165,560001,Cold Brew 6-pack x3,1620
+DB11023,8615171827,Priya Mehta,2026-11-29T07:27:46,delivered,Delhivery,DL219150,462001,"USB-C Fast Charger 65W x1, Laptop Backpack 28L x1",3098
+DB11024,6267658617,Pallavi Trivedi,2026-10-26T13:34:47,delivered,Ekart,EK876448,226001,"Noise Cancelling Headphones x1, USB-C Fast Charger 65W x1",6998
+DB11025,7387584282,Tarun Malhotra,2026-12-05T00:42:43,delivered,Ekart,EK560450,411038,Stainless Steel Flask 1L x1,799
+DB11026,7101622499,Aditya Reddy,2026-12-09T05:58:28,shipped,BlueDart,BD771195,700001,Laptop Backpack 28L x1,1599
+DB11027,8016571208,Ananya Mishra,2026-12-12T09:11:33,shipped,Delhivery,DL282763,800001,Stainless Steel Flask 1L x3,2397
+DB11028,6774186256,Deepak Reddy,2026-10-27T20:41:19,returned,DTDC,DT965466,560034,Smartwatch Fitness Band x1,3499
+DB11029,8741608989,Sagar Verma,2026-11-20T16:18:05,delivered,Delhivery,DL491699,380015,Electric Kettle 1.5L x1,1349
+DB11030,9863536541,Farhan Kulkarni,2026-12-10T19:38:38,shipped,Ekart,EK408822,700001,LED Desk Lamp Touch x1,1199
+DB11031,9467866912,Siddharth Gandhi,2026-10-25T07:58:13,delivered,DTDC,DT132109,560001,Beans 250g x1,399
+DB11032,8717744905,Simran Saxena,2026-11-10T04:14:58,delivered,DTDC,DT346557,600001,"French Press 600ml x1, Electric Kettle 1.5L x1",2648
+DB11033,7841616928,Tanvi Yadav,2026-11-21T01:35:51,delivered,BlueDart,BD939002,411038,"Ceramic Coffee Mug Set x1, Pour Over Filter Pack x1",998
+DB11034,9388608680,Rahul Varma,2026-12-09T21:49:17,shipped,Ekart,EK359570,400050,Noise Cancelling Headphones x3,16497
+DB11035,9544796275,Mohit Gupta,2026-12-06T05:49:32,delivered,DTDC,DT345663,500001,Stainless Steel Flask 1L x2,1598
+DB11036,8166587603,Tanvi Joshi,2026-11-22T09:22:02,delivered,Ekart,EK220334,160017,Wireless Earbuds Pro x1,2499
+DB11037,9361939909,Harsh Dubey,2026-12-11T17:06:10,packed,Ekart,EK800852,110075,Mechanical Keyboard RGB x1,3899
+DB11038,6346706562,Vidya Mishra,2026-12-11T17:52:24,shipped,Ekart,EK417430,160017,Smartwatch Fitness Band x1,3499
+DB11039,7235369378,Sakshi Subramanian,2026-11-17T13:24:45,delivered,DTDC,DT665275,380001,"Wireless Earbuds Pro x1, Cotton Kurta Set x1",3798
+DB11040,7235369378,Sakshi Subramanian,2026-12-03T04:09:19,shipped,Delhivery,DL330303,380001,Noise Cancelling Headphones x1,5499
+DB11041,8016571208,Ananya Mishra,2026-12-10T00:10:56,packed,Ekart,EK627995,800001,"Smartwatch Fitness Band x2, Stainless Steel Flask 1L x1",7797
+DB11042,7884247451,Isha Jain,2026-11-21T08:36:41,shipped,DTDC,DT723034,500001,"French Press 600ml x1, Beans 250g x1",1698
+DB11043,7777252287,Swati Shah,2026-10-24T14:29:26,delivered,BlueDart,BD224050,400001,Noise Cancelling Headphones x2,10998
+DB11044,8460953962,Simran Nair,2026-10-22T10:40:57,delivered,Ekart,EK754619,380015,"Electric Kettle 1.5L x2, Wireless Earbuds Pro x1",5197
+DB11045,9369711798,Meera Iyer,2026-12-09T09:44:12,shipped,Ekart,EK258122,110001,Beans 250g x2,798
+DB11046,8805719838,Ananya Rao,2026-12-09T16:17:57,shipped,BlueDart,BD373379,560066,"Instant Coffee x1, Wireless Earbuds Pro x1",2748
+DB11047,8717744905,Simran Saxena,2026-11-08T13:19:11,delivered,DTDC,DT869017,600001,"USB-C Fast Charger 65W x1, Running Shoes Ultra x2",7497
+DB11048,9829737489,Suresh Kulkarni,2026-11-25T19:18:11,shipped,DTDC,DT295171,682001,French Press 600ml x2,2598
+DB11049,8102027588,Ananya Reddy,2026-12-11T09:33:32,shipped,DTDC,DT221626,226001,"Mechanical Keyboard RGB x2, LED Desk Lamp Touch x1",8997
+DB11050,9469901398,Varun Malhotra,2026-12-09T16:00:03,delivered,BlueDart,BD344470,400050,Denim Jacket Classic x1,2199
+DB11051,8175354083,Rhea Yadav,2026-12-10T13:43:45,packed,,,600042,Laptop Backpack 28L x1,1599
+DB11052,6174648877,Vidya Rao,2026-10-16T04:22:05,delivered,Ekart,EK749266,110075,"Cotton Kurta Set x3, Wireless Earbuds Pro x1",6396
+DB11053,6769453147,Roshni Pillai,2026-12-08T23:14:05,shipped,BlueDart,BD259206,400076,Laptop Backpack 28L x1,1599
+DB11054,7840862118,Aarav Bhat,2026-12-08T18:11:19,delivered,BlueDart,BD294115,201301,"Noise Cancelling Headphones x1, Cotton Kurta Set x1, Beans 250g x1",7197
+DB11055,9754558845,Komal Verma,2026-11-24T14:43:46,shipped,Ekart,EK294206,110001,Smartwatch Fitness Band x1,3499
+DB11056,9361939909,Harsh Dubey,2026-11-05T04:28:43,delivered,BlueDart,BD138004,110075,Stainless Steel Flask 1L x1,799
+DB11057,9016668700,Karan Reddy,2026-11-29T10:28:02,delivered,BlueDart,BD154815,395007,Noise Cancelling Headphones x1,5499
+DB11058,7228421020,Farhan Agarwal,2026-11-22T20:27:22,shipped,DTDC,DT488064,560034,"French Press 600ml x2, Cold Brew 6-pack x1, Beans 250g x2",3936
+DB11059,7946519098,Swati Saxena,2026-11-06T23:19:02,delivered,DTDC,DT856646,560066,"Pour Over Filter Pack x1, Noise Cancelling Headphones x1",5848
+DB11060,6976438156,Rahul Tiwari,2026-10-26T00:43:46,delivered,BlueDart,BD132041,122001,Wireless Earbuds Pro x1,2499
+DB11061,7235369378,Sakshi Subramanian,2026-11-17T15:03:23,returned,Delhivery,DL179726,380001,Electric Kettle 1.5L x3,4047
+DB11062,8848421993,Rhea Mehta,2026-10-30T09:02:11,delivered,BlueDart,BD180036,400076,Cold Brew 6-pack x1,540
+DB11063,9876500033,Meera S,2026-12-11T07:47:45,packed,BlueDart,BD863105,110017,"Smartwatch Fitness Band x1, Wireless Earbuds Pro x2",8497
+DB11064,7795137116,Deepak Verma,2026-11-17T20:50:45,delivered,Ekart,EK929900,440001,Yoga Mat Anti-Slip 6mm x1,899
+DB11065,9606071596,Karan Sharma,2026-11-25T07:23:01,delivered,BlueDart,BD896337,700001,Instant Coffee x1,249
+DB11066,8356939290,Varun Tiwari,2026-11-11T09:09:26,returned,Delhivery,DL368410,560102,"Cotton Kurta Set x2, French Press 600ml x1, Denim Jacket Classic x1",6096
+DB11067,8931839335,Neha Nair,2026-10-16T21:48:41,delivered,DTDC,DT279187,462001,Cold Brew 6-pack x1,540
+DB11068,7876963938,Sneha Dubey,2026-12-08T17:48:32,shipped,BlueDart,BD088143,400001,"Electric Kettle 1.5L x1, French Press 600ml x1",2648
+DB11069,9606071596,Karan Sharma,2026-11-29T02:57:29,returned,BlueDart,BD845720,700001,"French Press 600ml x1, Laptop Backpack 28L x3, LED Desk Lamp Touch x1",7295
+DB11070,8148951343,Jalp Verma,2026-11-17T19:41:49,delivered,BlueDart,BD573498,226001,Wireless Earbuds Pro x1,2499
+DB11071,7964990913,Rahul Trivedi,2026-10-30T18:34:07,delivered,Ekart,EK429907,380001,USB-C Fast Charger 65W x1,1499
+DB11072,7730652407,Karan Saxena,2026-11-21T11:46:27,delivered,Ekart,EK708089,395007,USB-C Fast Charger 65W x1,1499
+DB11073,9010943969,Suresh Shah,2026-11-22T02:17:51,delivered,BlueDart,BD984167,380001,Organic Green Tea Tin x1,499
+DB11074,9489025039,Lakshmi Chauhan,2026-12-05T21:28:31,shipped,DTDC,DT980445,201301,Electric Kettle 1.5L x1,1349
+DB11075,9179080759,Farhan Gupta,2026-11-20T09:27:02,delivered,Delhivery,DL262706,560001,Yoga Mat Anti-Slip 6mm x1,899
+DB11076,9943114262,Swati Singh,2026-11-22T20:41:39,delivered,DTDC,DT813088,302001,Cotton Kurta Set x2,2598
+DB11077,6562890028,Priya Nair,2026-10-28T20:59:40,delivered,Ekart,EK418563,682001,Organic Green Tea Tin x2,998
+DB11078,7345581223,Rahul Dubey,2026-12-12T17:12:09,packed,,,560066,"Pour Over Filter Pack x2, LED Desk Lamp Touch x1",1897
+DB11079,9699016272,Rajesh Jain,2026-12-11T02:16:49,packed,BlueDart,BD784679,110017,USB-C Fast Charger 65W x2,2998
+DB11080,8127799799,Isha Kulkarni,2026-11-30T00:38:14,delivered,Delhivery,DL013651,560001,Mechanical Keyboard RGB x2,7798
+DB11081,9823374989,Isha Saxena,2026-12-13T02:04:38,packed,Ekart,EK865240,411038,French Press 600ml x1,1299
+DB11082,7685366498,Arjun Reddy,2026-11-10T10:13:56,delivered,Ekart,EK222190,500001,Cotton Kurta Set x2,2598
+DB11083,8945116868,Priya Malhotra,2026-12-09T06:03:36,delivered,Ekart,EK648455,560001,Electric Kettle 1.5L x1,1349
+DB11084,6888610158,Harsh Tiwari,2026-11-25T21:20:35,delivered,Delhivery,DL712455,110075,Wireless Earbuds Pro x1,2499
+DB11085,9954198763,Karan Gandhi,2026-12-12T02:26:13,packed,,,560034,Instant Coffee x2,498
+DB11086,9958498254,Jalp Mehta,2026-10-27T09:54:26,returned,Ekart,EK264883,411038,Yoga Mat Anti-Slip 6mm x1,899
+DB11087,7243754025,Meera Jain,2026-11-25T05:24:12,shipped,DTDC,DT251618,411038,Ceramic Coffee Mug Set x1,649
+DB11088,9669784801,Gaurav Tiwari,2026-11-21T18:31:32,shipped,DTDC,DT914774,380015,Stainless Steel Flask 1L x1,799
+DB11089,6072832684,Rahul Singh,2026-11-20T23:39:22,delivered,DTDC,DT171594,380001,"LED Desk Lamp Touch x1, Organic Green Tea Tin x1",1698
+DB11090,7546156793,Kavita Malhotra,2026-12-11T23:02:21,packed,,,395007,Denim Jacket Classic x1,2199
+DB11091,7678544587,Kavita Saxena,2026-12-12T06:42:14,packed,BlueDart,BD608788,500001,"Yoga Mat Anti-Slip 6mm x1, Instant Coffee x1",1148
+DB11092,9967054668,Pranav Singh,2026-12-10T09:14:12,packed,,,302001,Organic Green Tea Tin x1,499
+DB11093,9429396856,Vikram Sinha,2026-11-19T15:20:25,delivered,Delhivery,DL189156,462001,"Cotton Kurta Set x1, Running Shoes Ultra x1",4298
+DB11094,8717744905,Simran Saxena,2026-11-16T08:57:04,delivered,Ekart,EK914336,600001,Electric Kettle 1.5L x1,1349
+DB11095,7865094801,Simran Desai,2026-12-11T18:57:19,shipped,Delhivery,DL010898,160017,Stainless Steel Flask 1L x1,799
+DB11096,6769453147,Roshni Pillai,2026-10-27T16:13:45,delivered,Delhivery,DL189684,400076,"Wireless Earbuds Pro x1, Running Shoes Ultra x2, Laptop Backpack 28L x1",10096
+DB11097,9478686337,Karan Agarwal,2026-10-24T18:48:26,returned,DTDC,DT728575,560034,"LED Desk Lamp Touch x1, Ceramic Coffee Mug Set x1",1848
+DB11098,7353462475,Pranav Saxena,2026-12-07T09:25:51,delivered,Ekart,EK978912,800001,Yoga Mat Anti-Slip 6mm x1,899
+DB11099,7438404608,Swati Sharma,2026-11-11T13:35:34,delivered,DTDC,DT451436,411001,Wireless Earbuds Pro x1,2499
+DB11100,6239240758,Manish Singh,2026-12-11T15:21:15,packed,,,800001,Smartwatch Fitness Band x1,3499
+DB11101,7510762268,Divya Patel,2026-11-04T06:55:24,delivered,Delhivery,DL459009,395007,"LED Desk Lamp Touch x2, Wireless Earbuds Pro x1",4897
+DB11102,7779082723,Pooja Sharma,2026-12-09T00:57:42,shipped,BlueDart,BD515880,110075,"Organic Green Tea Tin x1, Cold Brew 6-pack x1",1039
+DB11103,9283857865,Siddharth Verma,2026-12-12T10:58:40,shipped,Delhivery,DL038297,400001,Smartwatch Fitness Band x1,3499
+DB11104,7165604945,Divya Desai,2026-12-12T16:01:35,packed,Delhivery,DL810450,122001,"Running Shoes Ultra x1, Cotton Kurta Set x1",4298
+DB11105,9172400504,Bhavna Tiwari,2026-11-02T23:21:31,returned,Ekart,EK271358,560034,"Laptop Backpack 28L x1, LED Desk Lamp Touch x1",2798
+DB11106,9831367837,Lakshmi Pillai,2026-10-31T04:00:35,delivered,Ekart,EK154731,380001,"Laptop Backpack 28L x1, Electric Kettle 1.5L x1",2948
+DB11107,8386922219,Nisha Tiwari,2026-12-03T11:10:37,delivered,BlueDart,BD690283,682001,Wireless Earbuds Pro x1,2499
+DB11108,6325431074,Bhavna Agarwal,2026-10-21T18:10:29,delivered,Delhivery,DL534281,400001,Mechanical Keyboard RGB x1,3899
+DB11109,7930853686,Aarav Tiwari,2026-12-12T18:50:26,packed,DTDC,DT358464,560066,Ceramic Coffee Mug Set x3,1947
+DB11110,8075626368,Sameer Iyer,2026-12-10T10:03:42,delivered,Delhivery,DL427636,462001,Denim Jacket Classic x2,4398
+DB11111,8710947775,Sakshi Rao,2026-11-11T11:01:07,delivered,BlueDart,BD953096,400001,Beans 250g x1,399
+DB11112,8016571208,Ananya Mishra,2026-10-28T18:54:11,delivered,Delhivery,DL922884,800001,"Denim Jacket Classic x2, Organic Green Tea Tin x1, Mechanical Keyboard RGB x1",8796
+DB11113,9958498254,Jalp Mehta,2026-10-22T04:00:08,delivered,Ekart,EK271743,411038,Noise Cancelling Headphones x2,10998
+DB11114,8717744905,Simran Saxena,2026-10-23T01:41:02,delivered,DTDC,DT034398,600001,"Instant Coffee x1, Denim Jacket Classic x1",2448
+DB11115,9825128682,Pallavi Singh,2026-12-07T07:21:30,shipped,DTDC,DT770413,302001,"Electric Kettle 1.5L x1, Cold Brew 6-pack x1",1889
+DB11116,6287334270,Farhan Reddy,2026-10-31T01:33:44,delivered,BlueDart,BD625420,600042,"Instant Coffee x2, Wireless Earbuds Pro x1, Stainless Steel Flask 1L x1",3796
+DB11117,7160529751,Pooja Subramanian,2026-12-11T06:30:54,packed,,,560102,"LED Desk Lamp Touch x1, Mechanical Keyboard RGB x1",5098
+DB11118,9469901398,Varun Malhotra,2026-12-12T12:55:25,shipped,DTDC,DT122487,400050,Yoga Mat Anti-Slip 6mm x1,899
+DB11119,8524105648,Varun Patel,2026-11-04T01:21:44,delivered,BlueDart,BD517422,110075,Mechanical Keyboard RGB x2,7798
+DB11120,8244472126,Swati Singh,2026-11-26T19:31:53,shipped,BlueDart,BD468616,411001,USB-C Fast Charger 65W x1,1499
+DB11121,6976438156,Rahul Tiwari,2026-11-30T12:34:56,delivered,BlueDart,BD009536,122001,"Noise Cancelling Headphones x1, French Press 600ml x1",6798
+DB11122,8460953962,Simran Nair,2026-12-10T04:05:25,delivered,DTDC,DT001732,380015,LED Desk Lamp Touch x3,3597
+DB11123,7160529751,Pooja Subramanian,2026-12-11T12:53:27,shipped,BlueDart,BD211386,560102,Denim Jacket Classic x1,2199
+DB11124,9537735158,Pranav Pillai,2026-11-29T11:33:04,delivered,DTDC,DT546171,440001,Yoga Mat Anti-Slip 6mm x2,1798
+DB11125,8997877293,Roshni Sharma,2026-11-11T06:15:40,delivered,Ekart,EK023442,395007,French Press 600ml x1,1299
+DB11126,7216073375,Pranav Nair,2026-11-26T05:46:50,shipped,BlueDart,BD094477,411038,"Laptop Backpack 28L x1, Cold Brew 6-pack x1",2139
+DB11127,8361386120,Aarav Dubey,2026-12-02T23:08:50,shipped,Ekart,EK948024,500001,"Ceramic Coffee Mug Set x1, LED Desk Lamp Touch x1, Yoga Mat Anti-Slip 6mm x1",2747
+DB11128,8097289623,Rhea Patel,2026-12-13T08:43:28,packed,Ekart,EK498647,110017,Denim Jacket Classic x1,2199
+DB11129,7160529751,Pooja Subramanian,2026-12-04T22:01:38,shipped,DTDC,DT740837,560102,"Yoga Mat Anti-Slip 6mm x3, Instant Coffee x1",2946
+DB11130,6594013990,Shruti Chauhan,2026-11-04T10:29:28,delivered,DTDC,DT006983,462001,French Press 600ml x2,2598
+DB11131,8528669296,Meera Iyer,2026-11-29T06:06:53,shipped,BlueDart,BD139865,560102,Wireless Earbuds Pro x1,2499
+DB11132,9283857865,Siddharth Verma,2026-12-12T07:47:09,packed,,,400001,"French Press 600ml x2, Cold Brew 6-pack x1, Ceramic Coffee Mug Set x1",3787
+DB11133,7146270482,Sagar Pillai,2026-12-10T06:44:37,packed,Ekart,EK739190,600001,Denim Jacket Classic x1,2199
+DB11134,6439533942,Sameer Desai,2026-12-13T01:43:55,packed,,,380001,"Instant Coffee x2, Laptop Backpack 28L x1, French Press 600ml x1",3396
+DB11135,6811266912,Chirag Sinha,2026-10-21T19:48:26,delivered,Delhivery,DL608548,110075,"Instant Coffee x1, Yoga Mat Anti-Slip 6mm x1, Noise Cancelling Headphones x1",6647
+DB11136,7188442258,Swati Saxena,2026-11-02T22:17:12,delivered,BlueDart,BD361137,400076,Pour Over Filter Pack x1,349
+DB11137,6262473178,Isha Malhotra,2026-11-04T18:11:11,delivered,DTDC,DT582942,122001,"Cotton Kurta Set x1, Mechanical Keyboard RGB x1, Cold Brew 6-pack x1",5738
+DB11138,6177115921,Rhea Sinha,2026-12-11T01:58:17,packed,DTDC,DT946672,201301,"Pour Over Filter Pack x1, Beans 250g x1",748
+DB11139,8252880957,Chirag Reddy,2026-10-25T20:36:50,delivered,BlueDart,BD238794,110001,"French Press 600ml x1, Laptop Backpack 28L x1, Electric Kettle 1.5L x2",5596
+DB11140,8848421993,Rhea Mehta,2026-12-02T02:54:43,shipped,Ekart,EK423570,400076,Instant Coffee x1,249
+DB11141,6287334270,Farhan Reddy,2026-12-01T20:50:34,delivered,Delhivery,DL816125,600042,Cold Brew 6-pack x1,540
+DB11142,6955276365,Kavita Pillai,2026-12-13T13:05:17,packed,,,560034,Noise Cancelling Headphones x1,5499
+DB11143,8487401640,Tarun Shah,2026-11-07T10:05:50,delivered,Delhivery,DL123296,110001,Instant Coffee x1,249
+DB11144,6234456557,Sameer Desai,2026-11-13T14:03:08,returned,Ekart,EK653446,411001,"Running Shoes Ultra x2, Wireless Earbuds Pro x3",13495
+DB11145,9904966319,Gaurav Reddy,2026-11-21T01:42:54,delivered,Delhivery,DL915305,395007,Cotton Kurta Set x3,3897
+DB11146,7110475412,Pallavi Saxena,2026-11-27T01:29:24,shipped,Ekart,EK822512,110075,"Wireless Earbuds Pro x1, Laptop Backpack 28L x1",4098
+DB11147,6736576615,Sneha Mehta,2026-11-16T02:35:11,delivered,Ekart,EK224197,560102,"Noise Cancelling Headphones x1, Yoga Mat Anti-Slip 6mm x2",7297
+DB11148,7473647102,Asha Yadav,2026-12-11T17:24:18,shipped,Delhivery,DL350061,500001,"Running Shoes Ultra x1, Denim Jacket Classic x3",9596
+DB11149,8914865281,Tanvi Sinha,2026-12-06T08:15:52,shipped,DTDC,DT668212,380001,Noise Cancelling Headphones x2,10998
+DB11150,9158144914,Varun Dubey,2026-11-23T09:33:30,shipped,DTDC,DT411197,462001,"Yoga Mat Anti-Slip 6mm x1, Electric Kettle 1.5L x1",2248
+DB11151,8244472126,Swati Singh,2026-11-26T05:20:34,delivered,DTDC,DT882188,411001,Noise Cancelling Headphones x1,5499
+DB11152,9125355449,Siddharth Sinha,2026-12-10T10:42:49,shipped,Delhivery,DL212543,380001,"Mechanical Keyboard RGB x2, Instant Coffee x1",8047
+DB11153,8127799799,Isha Kulkarni,2026-12-07T04:55:08,delivered,Ekart,EK037218,560001,Beans 250g x1,399
+DB11154,6734540193,Gaurav Subramanian,2026-12-07T19:55:17,shipped,Delhivery,DL114003,600042,USB-C Fast Charger 65W x2,2998
+DB11155,9478686337,Karan Agarwal,2026-10-24T10:57:03,delivered,Ekart,EK860162,560034,"Ceramic Coffee Mug Set x1, Beans 250g x1",1048
+DB11156,8710405411,Sameer Mishra,2026-10-30T23:42:22,delivered,DTDC,DT501137,560001,Smartwatch Fitness Band x1,3499
+DB11157,6262473178,Isha Malhotra,2026-11-29T21:01:12,delivered,Ekart,EK807279,122001,"Stainless Steel Flask 1L x1, Organic Green Tea Tin x1",1298
+DB11158,7405153195,Simran Singh,2026-12-02T19:04:02,delivered,BlueDart,BD239964,201301,Pour Over Filter Pack x1,349
+DB11159,7047735866,Siddharth Sinha,2026-12-08T20:39:49,shipped,Delhivery,DL248085,400001,"Organic Green Tea Tin x1, Denim Jacket Classic x1",2698
+DB11160,9278742967,Swati Pillai,2026-12-11T02:23:45,shipped,Delhivery,DL690696,110075,Organic Green Tea Tin x1,499
+DB11161,8010310518,Sakshi Mishra,2026-12-07T03:30:28,shipped,Delhivery,DL395215,400076,Pour Over Filter Pack x2,698
+DB11162,9213556909,Shruti Trivedi,2026-11-21T14:21:43,shipped,DTDC,DT084243,201301,"Pour Over Filter Pack x2, Yoga Mat Anti-Slip 6mm x1",1597
+DB11163,6046618398,Shruti Saxena,2026-12-05T14:14:57,shipped,Delhivery,DL691053,400001,Pour Over Filter Pack x1,349
+DB11164,8127799799,Isha Kulkarni,2026-10-22T15:59:31,delivered,DTDC,DT633953,560001,Instant Coffee x1,249
+DB11165,9016668700,Karan Reddy,2026-12-10T23:08:39,packed,BlueDart,BD789615,395007,Yoga Mat Anti-Slip 6mm x1,899
+DB11166,7991022901,Nisha Reddy,2026-12-12T23:36:24,packed,,,411001,Stainless Steel Flask 1L x1,799
+DB11167,7946519098,Swati Saxena,2026-11-19T03:18:46,delivered,Ekart,EK097236,560066,Running Shoes Ultra x2,5998
+DB11168,9728679087,Rohit Trivedi,2026-11-17T06:07:06,delivered,Ekart,EK720517,380015,Organic Green Tea Tin x1,499
+DB11169,6181298266,Farhan Varma,2026-12-10T05:46:14,packed,,,560001,"Stainless Steel Flask 1L x1, USB-C Fast Charger 65W x1, Beans 250g x1",2697
+DB11170,9876543210,Ananya Iyer,2026-10-15T00:16:03,delivered,Delhivery,DL485726,600042,LED Desk Lamp Touch x1,1199
+DB11171,9478686337,Karan Agarwal,2026-12-11T00:23:20,shipped,DTDC,DT076642,560034,Laptop Backpack 28L x1,1599
+DB11172,7303911718,Deepak Shetty,2026-10-26T08:13:42,delivered,Ekart,EK762592,462001,Denim Jacket Classic x1,2199
+DB11173,8127799799,Isha Kulkarni,2026-11-13T16:50:54,delivered,DTDC,DT886932,560001,Smartwatch Fitness Band x2,6998
+DB11174,9238061744,Nisha Iyer,2026-12-12T17:01:02,packed,BlueDart,BD739615,560001,Organic Green Tea Tin x1,499
+DB11175,9876500033,Meera S,2026-12-07T04:08:27,shipped,Delhivery,DL789775,110017,Wireless Earbuds Pro x1,2499
+DB11176,7478872874,Sameer Gupta,2026-11-24T22:18:46,delivered,BlueDart,BD736273,400050,Wireless Earbuds Pro x1,2499
+DB11177,8150317807,Roshni Reddy,2026-12-12T23:41:32,packed,Ekart,EK691716,440001,Running Shoes Ultra x1,2999
+DB11178,8222591365,Rohit Pillai,2026-12-10T21:09:19,packed,Delhivery,DL521690,302001,Wireless Earbuds Pro x1,2499
+DB11179,6634163894,Kavita Kapoor,2026-10-30T21:34:49,returned,DTDC,DT264710,411038,Cold Brew 6-pack x2,1080
+DB11180,9306738302,Aditya Trivedi,2026-12-12T12:08:56,packed,,,600001,"Beans 250g x1, Smartwatch Fitness Band x3",10896
+DB11181,9967054668,Pranav Singh,2026-12-09T09:17:57,shipped,DTDC,DT693172,302001,Organic Green Tea Tin x1,499
+DB11182,7277221704,Aditya Sharma,2026-12-11T20:32:08,packed,,,400050,"Mechanical Keyboard RGB x2, Beans 250g x1, Wireless Earbuds Pro x1",10696
+DB11183,7561100225,Aditya Rao,2026-12-11T14:56:41,packed,,,560034,"USB-C Fast Charger 65W x1, Wireless Earbuds Pro x1",3998
+DB11184,9883552312,Gaurav Dubey,2026-11-26T02:53:52,delivered,DTDC,DT960266,411001,Smartwatch Fitness Band x2,6998
+DB11185,7436995777,Pooja Agarwal,2026-11-21T03:21:18,delivered,Ekart,EK499507,380015,"Denim Jacket Classic x1, Yoga Mat Anti-Slip 6mm x2",3997
+DB11186,7665905151,Nisha Shetty,2026-11-10T14:24:53,returned,Delhivery,DL192902,600042,Instant Coffee x2,498
+DB11187,8247546913,Tanvi Gupta,2026-11-24T19:32:38,delivered,DTDC,DT890932,500001,"Ceramic Coffee Mug Set x1, Cotton Kurta Set x1",1948
+DB11188,9051627136,Roshni Trivedi,2026-11-23T02:37:14,shipped,DTDC,DT501935,110075,Beans 250g x1,399
+DB11189,7054235733,Suresh Tiwari,2026-10-19T21:16:11,delivered,BlueDart,BD933324,201301,"Laptop Backpack 28L x1, Wireless Earbuds Pro x1",4098
+DB11190,9361939909,Harsh Dubey,2026-12-07T18:20:48,shipped,BlueDart,BD441290,110075,Smartwatch Fitness Band x1,3499
+DB11191,8422535841,Ananya Iyer,2026-12-02T13:27:46,delivered,BlueDart,BD763177,411001,Ceramic Coffee Mug Set x1,649
+DB11192,9811223344,Vikram Malhotra,2026-12-06T05:53:50,shipped,BlueDart,BD759192,110016,Organic Green Tea Tin x1,499
+DB11193,6700541199,Arjun Reddy,2026-12-11T00:40:38,shipped,Ekart,EK528646,600001,French Press 600ml x1,1299
+DB11194,9827448570,Sakshi Kapoor,2026-12-12T14:34:19,packed,DTDC,DT524032,462001,"Instant Coffee x1, Ceramic Coffee Mug Set x2",1547
+DB11195,8639821465,Kavita Varma,2026-12-11T14:45:47,packed,,,800001,"Running Shoes Ultra x1, Stainless Steel Flask 1L x1",3798
+DB11196,7094353344,Aditya Gupta,2026-11-06T18:26:39,returned,Ekart,EK925422,600042,"Denim Jacket Classic x1, Yoga Mat Anti-Slip 6mm x1, Stainless Steel Flask 1L x2",4696
+DB11197,9369711798,Meera Iyer,2026-11-03T08:46:56,delivered,Delhivery,DL487706,110001,Laptop Backpack 28L x2,3198
+DB11198,7375564641,Komal Singh,2026-10-23T08:57:18,delivered,Ekart,EK515902,500081,Yoga Mat Anti-Slip 6mm x1,899
+DB11199,8133480396,Sanjay Mishra,2026-12-10T18:02:05,packed,BlueDart,BD825672,560034,Wireless Earbuds Pro x1,2499
+DB11200,8931839335,Neha Nair,2026-10-28T19:45:45,delivered,DTDC,DT435519,462001,Yoga Mat Anti-Slip 6mm x1,899
+DB11201,6923747407,Pallavi Nair,2026-12-12T21:23:33,packed,Ekart,EK247286,440001,Mechanical Keyboard RGB x2,7798
+DB11202,6439533942,Sameer Desai,2026-11-30T09:18:56,delivered,DTDC,DT149929,380001,Cold Brew 6-pack x1,540
+DB11203,9179080759,Farhan Gupta,2026-12-12T10:08:30,shipped,Delhivery,DL450956,560001,Instant Coffee x1,249
+DB11204,8553419283,Simran Shetty,2026-12-11T19:30:52,packed,Delhivery,DL933538,400001,French Press 600ml x1,1299
+DB11205,8685160481,Arjun Joshi,2026-12-12T01:40:55,packed,Ekart,EK082770,500001,Mechanical Keyboard RGB x1,3899
+DB11206,7601367303,Harsh Malhotra,2026-12-06T23:07:00,delivered,BlueDart,BD643850,500001,Smartwatch Fitness Band x1,3499
+DB11207,7964990913,Rahul Trivedi,2026-11-12T00:52:46,delivered,BlueDart,BD133610,380001,"Electric Kettle 1.5L x1, Mechanical Keyboard RGB x1",5248
+DB11208,6923226025,Chirag Sharma,2026-11-30T02:12:38,returned,DTDC,DT137277,226001,"Laptop Backpack 28L x1, Denim Jacket Classic x3",8196
+DB11209,8487401640,Tarun Shah,2026-10-27T07:44:39,delivered,DTDC,DT290461,110001,Smartwatch Fitness Band x1,3499
+DB11210,8010310518,Sakshi Mishra,2026-11-04T18:55:19,returned,BlueDart,BD242024,400076,Organic Green Tea Tin x1,499
+DB11211,6109324808,Manish Trivedi,2026-11-30T07:17:33,delivered,Ekart,EK538694,560102,Cold Brew 6-pack x1,540
+DB11212,6220054364,Farhan Verma,2026-11-22T10:08:20,shipped,Delhivery,DL472386,560001,"Mechanical Keyboard RGB x1, Instant Coffee x3",4646
+DB11213,6578091343,Bhavna Shah,2026-12-07T04:04:08,shipped,DTDC,DT216435,302001,"Electric Kettle 1.5L x2, Cold Brew 6-pack x1",3238
+DB11214,7569902355,Aarav Iyer,2026-11-23T17:07:52,delivered,DTDC,DT761437,800001,Denim Jacket Classic x1,2199
+DB11215,6532871012,Vidya Tiwari,2026-12-07T23:41:14,shipped,DTDC,DT646726,380001,"Laptop Backpack 28L x2, Yoga Mat Anti-Slip 6mm x2",4996
+DB11216,6503731453,Suresh Joshi,2026-10-14T16:29:22,delivered,DTDC,DT899002,110017,Wireless Earbuds Pro x1,2499
+DB11217,8634351751,Pranav Subramanian,2026-11-19T12:50:26,delivered,Ekart,EK043566,600042,Beans 250g x1,399
+DB11218,9318699938,Sameer Reddy,2026-10-29T22:19:42,returned,Delhivery,DL677306,560066,Pour Over Filter Pack x1,349
+DB11219,9728679087,Rohit Trivedi,2026-12-05T22:36:19,shipped,DTDC,DT190878,380015,"Noise Cancelling Headphones x1, Smartwatch Fitness Band x1",8998
+DB11220,6277434873,Varun Tiwari,2026-12-08T01:21:36,shipped,BlueDart,BD898760,411001,"Smartwatch Fitness Band x2, Electric Kettle 1.5L x2",9696
+DB11221,7765213283,Roshni Rao,2026-12-12T16:05:52,packed,,,160017,"Noise Cancelling Headphones x1, Instant Coffee x1",5748
+DB11222,8542784980,Nikhil Dubey,2026-11-22T12:46:51,shipped,Ekart,EK290739,380015,Denim Jacket Classic x2,4398
+DB11223,7841616928,Tanvi Yadav,2026-11-29T23:27:20,delivered,BlueDart,BD653371,411038,Cold Brew 6-pack x1,540
+DB11224,7207446660,Shruti Sinha,2026-11-30T01:57:37,delivered,BlueDart,BD039831,700001,"Stainless Steel Flask 1L x1, Smartwatch Fitness Band x3",11296
+DB11225,7787133150,Meera Sinha,2026-12-10T19:55:29,packed,,,700001,"Electric Kettle 1.5L x1, Wireless Earbuds Pro x2, Instant Coffee x1",6596
+DB11226,8710947775,Sakshi Rao,2026-11-03T09:17:41,returned,DTDC,DT302178,400001,USB-C Fast Charger 65W x1,1499
+DB11227,8053021465,Shruti Mishra,2026-10-30T05:52:41,delivered,Delhivery,DL589016,380015,"Mechanical Keyboard RGB x2, LED Desk Lamp Touch x1",8997
+DB11228,9276747836,Komal Iyer,2026-12-13T08:06:06,packed,,,380015,Electric Kettle 1.5L x3,4047
+DB11229,6551256746,Rhea Sharma,2026-12-13T08:33:23,packed,Delhivery,DL817262,160017,Electric Kettle 1.5L x3,4047
+DB11230,9914856467,Sanjay Gupta,2026-10-17T22:14:07,delivered,Delhivery,DL072889,700001,"LED Desk Lamp Touch x1, Wireless Earbuds Pro x1, Organic Green Tea Tin x1",4197

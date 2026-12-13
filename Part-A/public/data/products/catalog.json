@@ -1,0 +1,26 @@
+[
+  {
+    "id": "classic-cold-brew",
+    "label": "Classic Cold Brew",
+    "shortNote": "18-Hour Pure Arabica",
+    "jsonPath": "/data/products/classic-cold-brew.json"
+  },
+  {
+    "id": "hazelnut-cold-brew",
+    "label": "Hazelnut Cold Brew",
+    "shortNote": "Roasted Hazelnut Infusion",
+    "jsonPath": "/data/products/hazelnut-cold-brew.json"
+  },
+  {
+    "id": "vanilla-cold-brew",
+    "label": "Vanilla Cold Brew",
+    "shortNote": "Madagascar Vanilla Bean",
+    "jsonPath": "/data/products/vanilla-cold-brew.json"
+  },
+  {
+    "id": "mocha-cold-brew",
+    "label": "Dark Mocha Cold Brew",
+    "shortNote": "Belgian Cocoa & Espresso",
+    "jsonPath": "/data/products/mocha-cold-brew.json"
+  }
+]

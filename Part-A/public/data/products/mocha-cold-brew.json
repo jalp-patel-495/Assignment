@@ -1,0 +1,166 @@
+{
+  "id": "mocha-cold-brew",
+  "slug": "mocha-cold-brew",
+  "name": "Daily Brew Dark Mocha Cold Brew",
+  "subtitle": "Bold 18-Hour Chikmagalur Arabica Blended with Single-Origin Dark Cocoa",
+  "tagline": "Velvety dark chocolate depth with zero heaviness.",
+  "pack": "200 ml × 6 pack",
+  "badge": "Limited Batch",
+  "roastLevel": "Dark Roast",
+  "caffeinePerBottle": "150 mg",
+  "price": 610,
+  "mrp": 720,
+  "currency": "₹",
+  "discountLabel": "15% OFF",
+  "rating": 4.9,
+  "reviewCount": 62,
+  "inStock": true,
+  "stockNote": "Small-batch dark cocoa infusion • Ready to ship",
+  "description": "For dark chocolate lovers who refuse watery iced mochas, Daily Brew Dark Mocha Cold Brew marries our darkest 18-hour Chikmagalur Arabica steep with Dutch-processed dark cocoa nib infusion. Rich, crisp, and lightly bittersweet in every chilled 200 ml can.",
+  "images": [
+    {
+      "src": "/images/mocha-hero.jpg",
+      "alt": "Daily Brew Dark Mocha Cold Brew 200 ml matte dark-chocolate and bronze can beside an iced mocha glass",
+      "caption": "200 ml Dark Mocha Can"
+    },
+    {
+      "src": "/images/mocha-pack.jpg",
+      "alt": "Daily Brew Dark Mocha Cold Brew 200 ml × 6 pack carrier box with dark chocolate curls",
+      "caption": "200 ml × 6 Pack Box"
+    },
+    {
+      "src": "/images/mocha-pour.jpg",
+      "alt": "Daily Brew Dark Mocha Cold Brew topped with cocoa crema and chocolate shavings over ice",
+      "caption": "Rich Dark Cocoa Crema"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "single-origin-cocoa",
+      "icon": "sparkles",
+      "title": "Real Dark Cocoa Infusion",
+      "description": "Crafted with roasted cocoa nib extract and Dutch-processed cocoa for deep chocolate notes without syrupy sweetness."
+    },
+    {
+      "id": "bold-energy",
+      "icon": "zap",
+      "title": "150 mg Clean Focus",
+      "description": "Our boldest cold brew caffeine kick paired with natural cocoa theobromine for long, steady afternoon productivity."
+    },
+    {
+      "id": "dairy-free-richness",
+      "icon": "heart",
+      "title": "Dairy-Free & Low Sugar",
+      "description": "Delivers café mocha satisfaction at just 24 kcal per 200 ml serving—completely dairy-free and preservative-free."
+    }
+  ],
+  "ingredients": {
+    "summary": "Dark-roasted Arabica cold brew paired with roasted cocoa nib infusion.",
+    "items": [
+      {
+        "name": "Triple-Filtered Purified Water",
+        "detail": "Pure base to let cocoa and coffee roast notes shine"
+      },
+      {
+        "name": "100% Specialty Arabica Coffee (Chikmagalur)",
+        "detail": "Dark-roasted single-origin beans with fudge undertones"
+      },
+      {
+        "name": "Dutch-Processed Dark Cocoa & Cocoa Nib Extract",
+        "detail": "Rich bittersweet chocolate depth without dairy"
+      },
+      {
+        "name": "Trace Organic Cane Sweetness (< 2.5g)",
+        "detail": "Balances natural cocoa bitterness cleanly"
+      }
+    ],
+    "highlights": [
+      "150 mg Caffeine",
+      "Vegan & Dairy-Free",
+      "Real Cocoa Infusion",
+      "No Artificial Syrups"
+    ],
+    "nutritionPerBottle": {
+      "servingSize": "200 ml (1 Can)",
+      "energy": "24 kcal",
+      "sugar": "2.2 g",
+      "caffeine": "~150 mg"
+    }
+  },
+  "howToServe": [
+    {
+      "step": 1,
+      "title": "Chill & Swirl Well",
+      "description": "Refrigerate at 2–4°C and gently swirl the can before opening so the fine cocoa notes blend evenly."
+    },
+    {
+      "step": 2,
+      "title": "Pour Over Large Ice",
+      "description": "Pour into a chilled glass over ice cubes to enjoy a crisp, bittersweet dark mocha black."
+    },
+    {
+      "step": 3,
+      "title": "Iced Mocha Float",
+      "description": "Top with 60 ml of cold oat or dairy milk and dark chocolate shavings for an indulgent café dessert coffee."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "what-is-cold-brew",
+      "question": "What is cold brew coffee?",
+      "answer": "Cold brew is steeped in cold filtered water for 18 hours rather than brewed hot. Our Dark Mocha pairs that ultra-smooth low-acid base with real dark cocoa nib infusion for rich chocolate character."
+    },
+    {
+      "id": "shelf-life-opened",
+      "question": "How long does it last after opening?",
+      "answer": "Store opened cans covered in the refrigerator and consume within 24–48 hours. Unopened cans stay fresh for up to 180 days."
+    },
+    {
+      "id": "how-to-serve",
+      "question": "How should I serve it?",
+      "answer": "Enjoy chilled straight over ice, or add a splash of milk or oat milk for a creamy iced dark mocha."
+    },
+    {
+      "id": "contains-caffeine",
+      "question": "Does it contain caffeine?",
+      "answer": "Yes. Each 200 ml can contains approximately 150 mg of natural caffeine from dark-roasted Arabica beans plus trace natural cocoa compounds."
+    }
+  ],
+  "reviews": {
+    "demoNotice": "Sample demonstration reviews shown to illustrate customer feedback layout.",
+    "averageRating": 4.9,
+    "totalReviews": 62,
+    "items": [
+      {
+        "id": "rev-mocha-1",
+        "author": "Siddharth Verma",
+        "location": "Mumbai",
+        "rating": 5,
+        "date": "December 05, 2026",
+        "title": "Dark chocolate & coffee perfection",
+        "comment": "Tastes like 70% dark chocolate melted into smooth espresso over ice. Strong, crisp, and zero artificial aftertaste.",
+        "verified": true
+      },
+      {
+        "id": "rev-mocha-2",
+        "author": "Neha Kapoor",
+        "location": "Delhi NCR",
+        "rating": 5,
+        "date": "November 29, 2026",
+        "title": "Best pre-workout cold brew",
+        "comment": "150 mg caffeine with dark cocoa flavor keeps me energized without feeling jittery. Love having 4 flavors to rotate between!",
+        "verified": true
+      },
+      {
+        "id": "rev-mocha-3",
+        "author": "Karthik Subramanian",
+        "location": "Bengaluru",
+        "rating": 5,
+        "date": "November 18, 2026",
+        "title": "Incredible with chilled almond milk",
+        "comment": "Pouring this over ice with a splash of almond milk tastes better than a ₹380 café iced mocha.",
+        "verified": true
+      }
+    ]
+  }
+}

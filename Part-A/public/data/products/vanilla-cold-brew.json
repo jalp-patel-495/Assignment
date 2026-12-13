@@ -1,0 +1,166 @@
+{
+  "id": "vanilla-cold-brew",
+  "slug": "vanilla-cold-brew",
+  "name": "Daily Brew Vanilla Cold Brew",
+  "subtitle": "18-Hour Chikmagalur Arabica Infused with Whole Madagascar Vanilla Beans",
+  "tagline": "Silky vanilla bean warmth meets crisp cold-steeped coffee.",
+  "pack": "200 ml × 6 pack",
+  "badge": "Creamy Classic",
+  "roastLevel": "Medium Roast",
+  "caffeinePerBottle": "130 mg",
+  "price": 570,
+  "mrp": 650,
+  "currency": "₹",
+  "discountLabel": "12% OFF",
+  "rating": 4.8,
+  "reviewCount": 76,
+  "inStock": true,
+  "stockNote": "Small-batch Madagascar vanilla steep • Ready to ship",
+  "description": "Steeped cold for 18 hours with 100% Chikmagalur Arabica and real Madagascar vanilla bean pods, Daily Brew Vanilla Cold Brew delivers gentle floral-caramel sweetness without heavy dairy creamers or artificial syrups. Every chilled 200 ml can pours velvety smooth over ice.",
+  "images": [
+    {
+      "src": "/images/vanilla-hero.jpg",
+      "alt": "Daily Brew Vanilla Cold Brew 200 ml ivory-and-gold can beside an iced vanilla swirl coffee glass",
+      "caption": "200 ml Chilled Vanilla Can"
+    },
+    {
+      "src": "/images/vanilla-pack.jpg",
+      "alt": "Daily Brew Vanilla Cold Brew 200 ml × 6 pack carrier box with vanilla bean pods",
+      "caption": "200 ml × 6 Pack Box"
+    },
+    {
+      "src": "/images/vanilla-pour.jpg",
+      "alt": "Daily Brew Vanilla Cold Brew creamy vanilla swirl over clear ice cubes",
+      "caption": "Madagascar Vanilla Swirl"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "real-vanilla-pods",
+      "icon": "sparkles",
+      "title": "Real Madagascar Vanilla Pods",
+      "description": "Cold-infused with genuine vanilla bean extract rather than synthetic vanillin for authentic pastry-grade aroma."
+    },
+    {
+      "id": "low-acidity",
+      "icon": "shield-check",
+      "title": "Gentle Low-Acid Extraction",
+      "description": "18-hour cold steep preserves natural Arabica sweetness and keeps acidity 65% lower than hot-brewed iced coffee."
+    },
+    {
+      "id": "light-calories",
+      "icon": "leaf",
+      "title": "Light & Clean Ingredients",
+      "description": "No heavy creamers or artificial thickeners—only 18 kcal per 200 ml serving with clean, balanced finish."
+    }
+  ],
+  "ingredients": {
+    "summary": "Specialty Arabica cold brew delicately rounded with real Madagascar vanilla.",
+    "items": [
+      {
+        "name": "Triple-Filtered Purified Water",
+        "detail": "Balanced mineral composition for crisp vanilla aroma"
+      },
+      {
+        "name": "100% Specialty Arabica Coffee (Chikmagalur)",
+        "detail": "Medium-roasted single-origin beans with caramel notes"
+      },
+      {
+        "name": "Madagascar Bourbon Vanilla Extract",
+        "detail": "Cold-steeped natural vanilla pod infusion"
+      },
+      {
+        "name": "Trace Organic Cane Sweetness (< 2g)",
+        "detail": "Subtle touch to lift natural vanilla aromatics"
+      }
+    ],
+    "highlights": [
+      "Only 18 kcal / Can",
+      "Vegan & Dairy-Free",
+      "No Artificial Flavors",
+      "Gluten-Free"
+    ],
+    "nutritionPerBottle": {
+      "servingSize": "200 ml (1 Can)",
+      "energy": "18 kcal",
+      "sugar": "1.6 g",
+      "caffeine": "~130 mg"
+    }
+  },
+  "howToServe": [
+    {
+      "step": 1,
+      "title": "Chill & Swirl Gently",
+      "description": "Keep cans chilled at 2–4°C and invert gently once before popping the tab."
+    },
+    {
+      "step": 2,
+      "title": "Pour Over Clear Ice",
+      "description": "Fill a tall glass with fresh ice and pour straight from the can for a smooth, aromatic iced coffee."
+    },
+    {
+      "step": 3,
+      "title": "Vanilla Sweet Cream Style",
+      "description": "Splash in 50 ml of cold oat milk or dairy milk for an effortless café-style iced vanilla latte."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "what-is-cold-brew",
+      "question": "What is cold brew coffee?",
+      "answer": "Cold brew coffee is made by steeping coarse specialty Arabica grounds in cold filtered water for 18 hours instead of hot water. For our Vanilla edition, natural Madagascar vanilla extract is blended gently post-filtration for smooth sweetness."
+    },
+    {
+      "id": "shelf-life-opened",
+      "question": "How long does it last after opening?",
+      "answer": "Once opened, enjoy chilled within 24–48 hours for peak vanilla aroma. Unopened cans remain fresh for up to 180 days stored in a cool, dry pantry or refrigerator."
+    },
+    {
+      "id": "how-to-serve",
+      "question": "How should I serve it?",
+      "answer": "Serve straight from the chilled 200 ml can over a tall glass of ice. You can also top with cold oat milk or almond milk for a creamy iced vanilla cold brew."
+    },
+    {
+      "id": "contains-caffeine",
+      "question": "Does it contain caffeine?",
+      "answer": "Yes. Each 200 ml can contains approximately 130 mg of natural caffeine from 100% Arabica coffee beans."
+    }
+  ],
+  "reviews": {
+    "demoNotice": "Sample demonstration reviews shown to illustrate customer feedback layout.",
+    "averageRating": 4.8,
+    "totalReviews": 76,
+    "items": [
+      {
+        "id": "rev-vanilla-1",
+        "author": "Meera Iyer",
+        "location": "Chennai",
+        "rating": 5,
+        "date": "December 02, 2026",
+        "title": "Smooth vanilla without cloying syrup",
+        "comment": "Finally a vanilla cold brew that isn't a sugar bomb. Tastes wonderfully balanced over ice with a splash of oat milk.",
+        "verified": true
+      },
+      {
+        "id": "rev-vanilla-2",
+        "author": "Kabir Malhotra",
+        "location": "Gurugram",
+        "rating": 5,
+        "date": "November 26, 2026",
+        "title": "Crisp morning grab-and-go",
+        "comment": "Love the chilled 200 ml cans before heading to the office. Gentle on the stomach and aromatic right when you pop the tab.",
+        "verified": true
+      },
+      {
+        "id": "rev-vanilla-3",
+        "author": "Divya Menon",
+        "location": "Kochi",
+        "rating": 4,
+        "date": "November 12, 2026",
+        "title": "Subtle and refreshing",
+        "comment": "Real vanilla bean aroma stands out immediately. Great alternative when I want something softer than black Classic Cold Brew.",
+        "verified": true
+      }
+    ]
+  }
+}

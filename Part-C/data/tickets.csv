@@ -1,0 +1,426 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,where is my order??,open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,9811223344,2026-12-13T04:34:55,phone,My order has not arrived yet! It was shipped over 10 days ago.,open
+T504,9811223344,2026-12-13T12:34:55,whatsapp,Still waiting for an update on my delayed shipment DB10235.,open
+T505,9876500022,2026-12-08T14:34:55,email,"Received my Beans 250g pack in good condition, thanks!",closed
+T506,7667010651,2026-12-10T06:17:55,phone,My order has not arrived yet. Please check with the courier.,open
+T507,7667010651,2026-12-09T13:11:55,whatsapp,"Delivery is taking too long, please help expedite my shipment.",open
+T508,6532871012,2026-12-12T18:03:55,email,"AWB tracking seems stuck, where is my parcel?",open
+T509,6532871012,2026-12-13T01:34:55,phone,Where is my order? Tracking has not updated.,open
+T510,9954198763,2026-12-08T05:14:55,email,Where is my order? It still shows packed.,open
+T511,9954198763,2026-12-09T02:33:55,whatsapp,Where is my order? It still shows packed.,open
+T512,7310033092,2026-12-12T21:33:55,phone,When will my order arrive? It has been in transit for days.,open
+T513,7310033092,2026-12-08T22:09:55,whatsapp,When will my order arrive? It has been in transit for days.,open
+T514,6811266912,2026-12-09T02:36:55,phone,"I received my order, but one item seems damaged.",open
+T515,6811266912,2026-12-08T01:54:55,phone,Received the parcel today. How do I initiate a return?,open
+T516,9759464743,2026-12-08T21:34:55,whatsapp,Received the parcel today. How do I initiate a return?,open
+T517,9759464743,2026-12-11T04:56:55,phone,Received the parcel today. How do I initiate a return?,open
+T518,8634351751,2026-12-10T04:50:55,email,"I received my order, thank you! Need an invoice copy.",open
+T519,8634351751,2026-12-11T11:19:55,email,"I received my order, but one item seems damaged.",open
+T520,8634351751,2026-12-12T00:31:55,whatsapp,Received the parcel today. How do I initiate a return?,open
+T521,9772625701,2026-12-11T14:02:55,phone,My order has not arrived yet. Please check with the courier.,open
+T522,9772625701,2026-12-09T19:32:55,phone,Where is my order? Tracking has not updated.,open
+T523,9772625701,2026-12-08T15:32:55,phone,"Delivery is taking too long, please help expedite my shipment.",open
+T524,8945116868,2026-12-07T16:27:55,phone,"I received my order, thank you! Need an invoice copy.",open
+T525,8945116868,2026-12-08T10:42:55,phone,"I received my order, thank you! Need an invoice copy.",open
+T526,6300979251,2026-12-13T12:22:55,phone,When will my order be shipped? Waiting for dispatch.,open
+T527,6300979251,2026-12-09T22:28:55,whatsapp,When will my order be shipped? Waiting for dispatch.,open
+T528,6300979251,2026-12-08T21:59:55,email,"Order placed a few days ago, please share shipping update.",open
+T529,6981693406,2026-12-12T02:19:55,whatsapp,My order has not arrived yet. Please check with the courier.,open
+T530,6981693406,2026-12-12T14:53:55,email,Where is my order? Tracking has not updated.,open
+T531,7946368872,2026-12-09T16:51:55,whatsapp,I want a refund or replacement for the item I received.,open
+T532,7946368872,2026-12-13T00:20:55,phone,"I received my order, but one item seems damaged.",open
+T533,6482366299,2026-12-09T23:17:55,email,"I received my order, thank you! Need an invoice copy.",open
+T534,6482366299,2026-12-10T18:48:55,phone,I want a refund or replacement for the item I received.,open
+T535,6482366299,2026-12-08T08:37:55,phone,"I received my order, thank you! Need an invoice copy.",open
+T536,8278376938,2026-12-12T23:46:55,whatsapp,When will my order arrive? It has been in transit for days.,open
+T537,8278376938,2026-12-09T11:30:55,phone,My order has not arrived yet. Please check with the courier.,open
+T538,6270289517,2026-12-09T06:08:55,email,I want a refund for my returned order.,open
+T539,6270289517,2026-12-10T05:39:55,email,When will my refund be processed for the returned item?,open
+T540,6270289517,2026-12-11T19:50:55,phone,I want a refund for my returned order.,open
+T541,7375564641,2026-12-11T07:34:55,whatsapp,"I never got my coffee, refund please",open
+T542,7375564641,2026-12-12T11:00:55,email,When will my refund be processed for the returned item?,open
+T543,7375564641,2026-12-11T19:03:55,phone,"I never got my coffee, refund please",open
+T544,9369711798,2026-12-12T02:01:55,email,Where is my order? Tracking has not updated.,open
+T545,9369711798,2026-12-11T09:09:55,whatsapp,Where is my order? Tracking has not updated.,open
+T546,9369711798,2026-12-09T18:19:55,email,Where is my order? Tracking has not updated.,open
+T547,9100623120,2026-12-13T09:48:55,phone,My order was returned to origin without a delivery attempt. Please help.,open
+T548,9100623120,2026-12-07T14:07:55,email,"I never got my coffee, refund please",open
+T549,8717744905,2026-12-13T07:57:55,whatsapp,Where is my order? It still shows packed.,open
+T550,8717744905,2026-12-12T08:43:55,phone,Where is my order? It still shows packed.,open
+T551,9856271875,2026-12-12T03:26:55,whatsapp,"I received my order, thank you! Need an invoice copy.",open
+T552,9856271875,2026-12-11T04:50:55,whatsapp,I want a refund or replacement for the item I received.,open
+T553,9238061744,2026-12-08T23:50:55,phone,"Order placed a few days ago, please share shipping update.",open
+T554,9238061744,2026-12-12T06:58:55,phone,"Order placed a few days ago, please share shipping update.",open
+T555,9238061744,2026-12-10T05:31:55,phone,When will my order be shipped? Waiting for dispatch.,open
+T556,7952694958,2026-12-12T00:12:55,email,Where is my order? It still shows packed.,open
+T557,7952694958,2026-12-08T00:18:55,email,"Order placed a few days ago, please share shipping update.",open
+T558,7952694958,2026-12-12T20:16:55,phone,When will my order be shipped? Waiting for dispatch.,open
+T559,9799118384,2026-12-11T07:02:55,whatsapp,My order has not arrived yet. Please check with the courier.,open
+T560,9799118384,2026-12-09T09:54:55,phone,Where is my order? Tracking has not updated.,open
+T561,9799118384,2026-12-07T12:56:55,email,Where is my order? Tracking has not updated.,open
+T562,6533963605,2026-12-09T08:16:55,email,My order has not arrived yet. Please check with the courier.,open
+T563,6533963605,2026-12-09T22:24:55,whatsapp,My order has not arrived yet. Please check with the courier.,open
+T564,6533963605,2026-12-07T19:25:55,whatsapp,"Delivery is taking too long, please help expedite my shipment.",open
+T565,8622660937,2026-12-10T13:14:55,phone,"Delivery is taking too long, please help expedite my shipment.",open
+T566,8622660937,2026-12-10T10:19:55,email,"AWB tracking seems stuck, where is my parcel?",open
+T567,8622660937,2026-12-10T02:15:55,phone,Where is my order? Tracking has not updated.,open
+T568,6836134074,2026-12-10T14:16:55,email,Where is my order? It still shows packed.,open
+T569,6836134074,2026-12-09T22:33:55,whatsapp,When will my order be shipped? Waiting for dispatch.,open
+T570,6836134074,2026-12-11T04:11:55,phone,When will my order be shipped? Waiting for dispatch.,open
+T571,6758692617,2026-12-13T03:22:55,phone,Where is my order? Tracking has not updated.,open
+T572,6758692617,2026-12-12T20:20:55,phone,Where is my order? Tracking has not updated.,open
+T573,6758692617,2026-12-09T14:43:55,whatsapp,Where is my order? Tracking has not updated.,open
+T574,6774186256,2026-12-13T03:01:55,email,When will my refund be processed for the returned item?,open
+T575,6774186256,2026-12-11T06:23:55,email,"I never got my coffee, refund please",open
+T576,6774186256,2026-12-13T00:19:55,phone,My order was returned to origin without a delivery attempt. Please help.,open
+T577,9820377889,2026-12-10T23:58:55,email,My order has not arrived yet. Please check with the courier.,open
+T578,9820377889,2026-11-17T02:18:55,phone,"I received my order. Everything looks great, thanks!",closed
+T579,7445189520,2026-12-12T10:51:55,email,My order has not arrived yet. Please check with the courier.,open
+T580,7445189520,2026-11-21T13:14:55,phone,"Refund confirmation received, thank you for the support.",closed
+T581,8017426841,2026-12-12T19:35:55,phone,"AWB tracking seems stuck, where is my parcel?",open
+T582,8017426841,2026-11-14T17:35:55,phone,"I received my order. Everything looks great, thanks!",closed
+T583,8652735435,2026-12-09T14:35:55,email,Received the parcel today. How do I initiate a return?,open
+T584,8652735435,2026-11-21T08:07:55,email,"Refund confirmation received, thank you for the support.",closed
+T585,7746872343,2026-12-12T21:19:55,whatsapp,Received the parcel today. How do I initiate a return?,open
+T586,7746872343,2026-11-16T19:03:55,email,"Thanks for sharing the AWB number, tracking works now.",closed
+T587,6964715890,2026-12-09T21:34:55,email,When will my refund be processed for the returned item?,open
+T588,6964715890,2026-12-08T09:19:55,phone,"Refund confirmation received, thank you for the support.",closed
+T589,7492519254,2026-12-09T15:29:55,phone,Can you dispatch my order urgently? Still showing packed.,open
+T590,7492519254,2026-12-02T13:43:55,phone,"Thanks for sharing the AWB number, tracking works now.",closed
+T591,9283857865,2026-12-09T09:24:55,whatsapp,Where is my order? Tracking has not updated.,open
+T592,9283857865,2026-11-28T01:03:55,whatsapp,"Issue resolved over call, appreciate the quick help.",closed
+T593,7991022901,2026-12-12T09:50:55,phone,When will my order be shipped? Waiting for dispatch.,open
+T594,7991022901,2026-11-16T23:21:55,phone,"Issue resolved over call, appreciate the quick help.",closed
+T595,8757584419,2026-12-11T19:39:55,email,When will my order be shipped? Waiting for dispatch.,open
+T596,8757584419,2026-12-01T13:23:55,phone,"Thanks for sharing the AWB number, tracking works now.",closed
+T597,7973103241,2026-12-11T06:46:55,whatsapp,"I received my order, but one item seems damaged.",open
+T598,7973103241,2026-11-14T00:10:55,phone,"Refund confirmation received, thank you for the support.",closed
+T599,9586938068,2026-12-08T09:18:55,whatsapp,"Delivery is taking too long, please help expedite my shipment.",open
+T600,9586938068,2026-11-24T06:55:55,phone,"Refund confirmation received, thank you for the support.",closed
+T601,7827390219,2026-12-11T15:00:55,email,When will my order arrive? It has been in transit for days.,open
+T602,7827390219,2026-12-08T10:19:55,phone,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T603,6734540193,2026-12-12T20:28:55,email,When will my order be shipped? Waiting for dispatch.,open
+T604,6734540193,2026-12-07T00:55:55,whatsapp,"I received my order. Everything looks great, thanks!",closed
+T605,6135785294,2026-12-11T22:17:55,email,"I received my order, but one item seems damaged.",open
+T606,6135785294,2026-12-03T05:03:55,phone,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T607,8171210032,2026-12-08T20:01:55,whatsapp,"I received my order, thank you! Need an invoice copy.",open
+T608,8171210032,2026-12-08T17:04:55,email,"Issue resolved over call, appreciate the quick help.",closed
+T609,6403910651,2026-12-13T03:41:55,email,I want a refund or replacement for the item I received.,open
+T610,6403910651,2026-12-05T02:31:55,email,"Thanks for sharing the AWB number, tracking works now.",closed
+T611,6632016328,2026-12-09T19:50:55,phone,My order has not arrived yet. Please check with the courier.,open
+T612,6632016328,2026-12-07T07:59:55,whatsapp,"Issue resolved over call, appreciate the quick help.",closed
+T613,8834735977,2026-12-13T13:49:55,email,Where is my order? Tracking has not updated.,open
+T614,8834735977,2026-12-02T07:51:55,whatsapp,"Thanks for sharing the AWB number, tracking works now.",closed
+T615,8811386338,2026-12-09T17:48:55,whatsapp,When will my order arrive? It has been in transit for days.,open
+T616,8811386338,2026-11-24T00:05:55,email,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T617,7094353344,2026-12-12T12:08:55,phone,I want a refund for my returned order.,open
+T618,7094353344,2026-11-17T13:09:55,email,"Issue resolved over call, appreciate the quick help.",closed
+T619,8809202428,2026-12-07T23:33:55,email,I want a refund or replacement for the item I received.,open
+T620,8809202428,2026-12-02T21:11:55,whatsapp,"I received my order. Everything looks great, thanks!",closed
+T621,8615171827,2026-12-10T13:13:55,phone,"I received my order, but one item seems damaged.",open
+T622,8615171827,2026-12-03T19:02:55,email,"Thanks for sharing the AWB number, tracking works now.",closed
+T623,8487401640,2026-12-08T05:29:55,phone,"I received my order, but one item seems damaged.",open
+T624,8487401640,2026-11-18T22:44:55,phone,"I received my order. Everything looks great, thanks!",closed
+T625,9432898614,2026-12-08T13:26:55,email,My order has not arrived yet. Please check with the courier.,open
+T626,9432898614,2026-12-08T16:53:55,email,"Thanks for sharing the AWB number, tracking works now.",closed
+T627,8829973763,2026-12-10T22:24:55,email,Received the parcel today. How do I initiate a return?,open
+T628,8829973763,2026-11-26T10:11:55,phone,"Refund confirmation received, thank you for the support.",closed
+T629,6401658202,2026-12-10T09:34:55,whatsapp,Where is my order? It still shows packed.,open
+T630,6401658202,2026-11-17T02:22:55,phone,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T631,7137977236,2026-12-08T01:38:55,email,My order has not arrived yet. Please check with the courier.,open
+T632,7137977236,2026-11-16T12:16:55,phone,"Refund confirmation received, thank you for the support.",closed
+T633,9998616229,2026-12-11T03:56:55,email,When will my refund be processed for the returned item?,open
+T634,9998616229,2026-12-03T11:01:55,whatsapp,"Issue resolved over call, appreciate the quick help.",closed
+T635,9037917693,2026-12-07T19:51:55,email,"Delivery is taking too long, please help expedite my shipment.",open
+T636,9037917693,2026-11-12T20:49:55,email,"Issue resolved over call, appreciate the quick help.",closed
+T637,7088210099,2026-12-13T05:56:55,phone,"Delivery is taking too long, please help expedite my shipment.",open
+T638,7088210099,2026-11-26T12:57:55,phone,"Issue resolved over call, appreciate the quick help.",closed
+T639,8258713971,2026-12-11T13:39:55,email,I want a refund or replacement for the item I received.,open
+T640,8258713971,2026-11-16T17:21:55,whatsapp,"Issue resolved over call, appreciate the quick help.",closed
+T641,7046173574,2026-12-10T05:21:55,whatsapp,When will my refund be processed for the returned item?,open
+T642,7046173574,2026-11-16T06:57:55,email,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T643,8095935186,2026-12-13T10:28:55,whatsapp,"AWB tracking seems stuck, where is my parcel?",open
+T644,8095935186,2026-11-20T15:35:55,phone,"Issue resolved over call, appreciate the quick help.",closed
+T645,9937452991,2026-12-08T11:13:55,phone,Where is my order? It still shows packed.,open
+T646,9937452991,2026-11-22T04:20:55,email,"Thanks for sharing the AWB number, tracking works now.",closed
+T647,7905807787,2026-12-12T16:30:55,whatsapp,Where is my order? Tracking has not updated.,open
+T648,7905807787,2026-11-25T14:50:55,whatsapp,"Refund confirmation received, thank you for the support.",closed
+T649,7101622499,2026-12-11T20:01:55,phone,When will my order arrive? It has been in transit for days.,open
+T650,7101622499,2026-11-24T05:23:55,phone,"Thanks for sharing the AWB number, tracking works now.",closed
+T651,7036900343,2026-12-07T23:47:55,phone,When will my refund be processed for the returned item?,open
+T652,6220054364,2026-11-22T22:01:55,whatsapp,"I received my order. Everything looks great, thanks!",closed
+T653,8805719838,2026-12-03T00:01:55,phone,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T654,7730652407,2026-12-13T03:52:55,phone,Received the parcel today. How do I initiate a return?,open
+T655,9850163159,2026-12-07T02:01:55,whatsapp,"Thanks for sharing the AWB number, tracking works now.",closed
+T656,7731217271,2026-12-08T07:50:55,phone,"I received my order, thank you! Need an invoice copy.",open
+T657,8639821465,2026-12-10T05:05:55,phone,"Order placed a few days ago, please share shipping update.",open
+T658,7865094801,2026-11-22T06:09:55,whatsapp,"Issue resolved over call, appreciate the quick help.",closed
+T659,9016668700,2026-11-23T00:51:55,email,"Thanks for sharing the AWB number, tracking works now.",closed
+T660,8278469973,2026-11-15T02:22:55,phone,"Issue resolved over call, appreciate the quick help.",closed
+T661,7840862118,2026-12-09T00:25:55,whatsapp,Where is my order? It still shows packed.,open
+T662,6284639208,2026-12-12T21:31:55,phone,"I received my order, thank you! Need an invoice copy.",open
+T663,6503731453,2026-12-07T02:09:55,whatsapp,"Refund confirmation received, thank you for the support.",closed
+T664,6578091343,2026-12-11T02:37:55,email,"AWB tracking seems stuck, where is my parcel?",open
+T665,7665905151,2026-11-26T06:13:55,email,"Issue resolved over call, appreciate the quick help.",closed
+T666,8102027588,2026-11-27T04:14:55,email,"Issue resolved over call, appreciate the quick help.",closed
+T667,9669784801,2026-12-06T09:18:55,email,"Thanks for sharing the AWB number, tracking works now.",closed
+T668,8150317807,2026-12-13T13:10:55,phone,Where is my order? It still shows packed.,open
+T669,7964990913,2026-12-09T21:40:55,whatsapp,"Delivery is taking too long, please help expedite my shipment.",open
+T670,7415667652,2026-12-11T12:08:55,email,Where is my order? It still shows packed.,open
+T671,7946519098,2026-12-13T10:23:55,email,I want a refund or replacement for the item I received.,open
+T672,7890260127,2026-12-06T21:57:55,phone,"Thanks for sharing the AWB number, tracking works now.",closed
+T673,6507527354,2026-12-13T09:43:55,whatsapp,I want a refund or replacement for the item I received.,open
+T674,8253817933,2026-12-09T01:33:55,phone,"AWB tracking seems stuck, where is my parcel?",open
+T675,9648909010,2026-11-12T22:39:55,whatsapp,"Thanks for sharing the AWB number, tracking works now.",closed
+T676,9832421024,2026-12-09T07:08:55,whatsapp,"Refund confirmation received, thank you for the support.",closed
+T677,6513709859,2026-12-11T06:25:55,whatsapp,"Delivery is taking too long, please help expedite my shipment.",open
+T678,8553419283,2026-12-13T09:32:55,phone,Can you dispatch my order urgently? Still showing packed.,open
+T679,7787133150,2026-12-08T18:47:55,phone,Where is my order? Tracking has not updated.,open
+T680,8742054932,2026-12-08T12:21:55,email,I want a refund or replacement for the item I received.,open
+T681,7270103930,2026-11-21T00:54:55,whatsapp,"I received my order. Everything looks great, thanks!",closed
+T682,9783908470,2026-11-19T22:39:55,phone,"Refund confirmation received, thank you for the support.",closed
+T683,7473647102,2026-11-13T06:13:55,whatsapp,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T684,7355609320,2026-12-03T03:10:55,phone,"I received my order. Everything looks great, thanks!",closed
+T685,7054235733,2026-12-11T03:36:55,whatsapp,Where is my order? It still shows packed.,open
+T686,9477434902,2026-12-09T16:03:55,email,I want a refund or replacement for the item I received.,open
+T687,7958803955,2026-11-21T04:03:55,phone,"I received my order. Everything looks great, thanks!",closed
+T688,9489025039,2026-11-21T05:51:55,whatsapp,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T689,6223306046,2026-11-12T17:46:55,phone,"Issue resolved over call, appreciate the quick help.",closed
+T690,8010310518,2026-12-13T08:49:55,phone,Can you dispatch my order urgently? Still showing packed.,open
+T691,7216073375,2026-12-08T12:43:55,whatsapp,When will my order arrive? It has been in transit for days.,open
+T692,9544796275,2026-11-22T18:46:55,whatsapp,"Thanks for sharing the AWB number, tracking works now.",closed
+T693,7709521456,2026-12-09T14:05:55,whatsapp,My order has not arrived yet. Please check with the courier.,open
+T694,7779071416,2026-12-08T07:28:55,phone,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T695,7257991366,2026-11-24T05:00:55,email,"Refund confirmation received, thank you for the support.",closed
+T696,8517908641,2026-12-12T17:15:55,whatsapp,I want a refund or replacement for the item I received.,open
+T697,6968164535,2026-12-08T05:36:55,phone,Received the parcel today. How do I initiate a return?,open
+T698,7303911718,2026-12-12T14:02:55,phone,"I received my order, but one item seems damaged.",open
+T699,9051627136,2026-11-12T19:14:55,phone,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T700,9851569154,2026-12-07T21:43:55,email,Can you dispatch my order urgently? Still showing packed.,open
+T701,7160529751,2026-12-12T06:53:55,whatsapp,Can you dispatch my order urgently? Still showing packed.,open
+T702,7685366498,2026-12-12T14:53:55,email,Received the parcel today. How do I initiate a return?,open
+T703,9232812067,2026-11-16T18:46:55,email,"Refund confirmation received, thank you for the support.",closed
+T704,9958498254,2026-12-10T04:35:55,phone,Can you dispatch my order urgently? Still showing packed.,open
+T705,8459334419,2026-12-11T16:34:55,email,"AWB tracking seems stuck, where is my parcel?",open
+T706,9827448570,2026-12-07T17:36:55,phone,When will my order be shipped? Waiting for dispatch.,open
+T707,6824896383,2026-12-09T12:05:55,phone,Where is my order? Tracking has not updated.,open
+T708,7165604945,2026-12-12T01:42:55,email,"Order placed a few days ago, please share shipping update.",open
+T709,9125355449,2026-11-30T00:55:55,phone,"Issue resolved over call, appreciate the quick help.",closed
+T710,8123476490,2026-11-26T10:19:55,whatsapp,"I received my order. Everything looks great, thanks!",closed
+T711,7243754025,2026-12-11T18:04:55,whatsapp,When will my order arrive? It has been in transit for days.,open
+T712,7188442258,2026-12-12T09:20:55,email,Where is my order? It still shows packed.,open
+T713,6346706562,2026-12-08T12:49:55,email,"Issue resolved over call, appreciate the quick help.",closed
+T714,6532697311,2026-12-07T20:54:55,phone,My order has not arrived yet. Please check with the courier.,open
+T715,7765213283,2026-12-09T23:57:55,email,"Order placed a few days ago, please share shipping update.",open
+T716,8747411249,2026-11-19T00:08:55,email,"I received my order. Everything looks great, thanks!",closed
+T717,8127799799,2026-12-08T22:30:55,phone,When will my order be shipped? Waiting for dispatch.,open
+T718,6401557788,2026-12-09T15:21:55,email,"I received my order, thank you! Need an invoice copy.",open
+T719,7024455022,2026-12-09T12:14:55,email,My order has not arrived yet. Please check with the courier.,open
+T720,7066504427,2026-11-21T05:11:55,phone,"Issue resolved over call, appreciate the quick help.",closed
+T721,6320101702,2026-12-04T01:42:55,phone,"Refund confirmation received, thank you for the support.",closed
+T722,7827109104,2026-12-08T22:06:55,email,My order has not arrived yet. Please check with the courier.,open
+T723,6346157173,2026-12-12T13:51:55,email,"I received my order, thank you! Need an invoice copy.",open
+T724,9276747836,2026-12-11T20:09:55,phone,When will my order be shipped? Waiting for dispatch.,open
+T725,6287334270,2026-12-07T16:56:55,whatsapp,Where is my order? Tracking has not updated.,open
+T726,7396136749,2026-11-16T11:59:55,phone,"Thanks for sharing the AWB number, tracking works now.",closed
+T727,6544209494,2026-12-08T11:02:55,whatsapp,Received the parcel today. How do I initiate a return?,open
+T728,8352110392,2026-11-18T23:34:55,email,"I received my order. Everything looks great, thanks!",closed
+T729,6014363495,2026-12-13T13:05:55,phone,Where is my order? It still shows packed.,open
+T730,9083505830,2026-12-11T19:59:55,whatsapp,When will my refund be processed for the returned item?,open
+T731,8133480396,2026-12-12T05:37:55,phone,When will my order be shipped? Waiting for dispatch.,open
+T732,6624671978,2026-12-08T04:56:55,email,"AWB tracking seems stuck, where is my parcel?",open
+T733,6848666188,2026-11-17T04:32:55,email,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T734,6976438156,2026-12-08T19:08:55,phone,Received the parcel today. How do I initiate a return?,open
+T735,9241182449,2026-12-03T04:12:55,phone,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T736,6769453147,2026-12-10T06:47:55,whatsapp,"AWB tracking seems stuck, where is my parcel?",open
+T737,9671657262,2026-12-06T04:13:55,email,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T738,6888610158,2026-11-24T16:37:55,whatsapp,"Thanks for sharing the AWB number, tracking works now.",closed
+T739,8997877293,2026-12-08T22:55:55,phone,Where is my order? Tracking has not updated.,open
+T740,7438404608,2026-11-23T05:49:55,email,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T741,9262174596,2026-12-10T22:00:55,whatsapp,My order was returned to origin without a delivery attempt. Please help.,open
+T742,9606853615,2026-12-11T12:15:55,email,Where is my order? It still shows packed.,open
+T743,8695944064,2026-11-15T09:35:55,whatsapp,"I received my order. Everything looks great, thanks!",closed
+T744,9172400504,2026-12-08T08:09:55,phone,"Thanks for sharing the AWB number, tracking works now.",closed
+T745,6317970623,2026-11-28T17:46:55,email,"I received my order. Everything looks great, thanks!",closed
+T746,9158144914,2026-11-20T11:47:55,whatsapp,"Issue resolved over call, appreciate the quick help.",closed
+T747,7110475412,2026-11-24T19:06:55,phone,"Refund confirmation received, thank you for the support.",closed
+T748,9449972787,2026-12-11T18:15:55,phone,"I received my order, but one item seems damaged.",open
+T749,8691559428,2026-12-09T05:18:55,email,"AWB tracking seems stuck, where is my parcel?",open
+T750,6154516808,2026-11-14T05:33:55,whatsapp,"Issue resolved over call, appreciate the quick help.",closed
+T751,7345581223,2026-11-16T01:15:55,whatsapp,"Refund confirmation received, thank you for the support.",closed
+T752,8097289623,2026-12-11T19:14:55,email,When will my order be shipped? Waiting for dispatch.,open
+T753,8927129666,2026-12-08T17:21:55,whatsapp,When will my refund be processed for the returned item?,open
+T754,6569998808,2026-12-10T23:49:55,whatsapp,Received the parcel today. How do I initiate a return?,open
+T755,9418328569,2026-11-18T00:20:55,whatsapp,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T756,8859770348,2026-12-08T13:26:55,phone,When will my order be shipped? Waiting for dispatch.,open
+T757,7940781618,2026-11-22T02:36:55,phone,"Thanks for sharing the AWB number, tracking works now.",closed
+T758,7930853686,2026-11-13T07:20:55,whatsapp,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T759,8252880957,2026-12-08T03:30:55,phone,Received the parcel today. How do I initiate a return?,open
+T760,9831367837,2026-12-09T06:57:55,email,"Order placed a few days ago, please share shipping update.",open
+T761,7601367303,2026-11-25T08:15:55,email,"I received my order. Everything looks great, thanks!",closed
+T762,9085899441,2026-11-17T06:10:55,whatsapp,"Refund confirmation received, thank you for the support.",closed
+T763,8665918463,2026-11-15T17:58:55,email,"Thanks for sharing the AWB number, tracking works now.",closed
+T764,7228421020,2026-12-07T23:17:55,phone,Where is my order? Tracking has not updated.,open
+T765,6923747407,2026-12-06T01:30:55,email,"Issue resolved over call, appreciate the quick help.",closed
+T766,9361939909,2026-12-12T09:30:55,phone,Where is my order? Tracking has not updated.,open
+T767,9494787300,2026-11-20T21:30:55,phone,"Refund confirmation received, thank you for the support.",closed
+T768,8166587603,2026-12-06T06:44:55,email,"Thanks for sharing the AWB number, tracking works now.",closed
+T769,8106903311,2026-11-26T15:38:55,whatsapp,"Refund confirmation received, thank you for the support.",closed
+T770,8524105648,2026-11-12T21:21:55,phone,"Thanks for sharing the AWB number, tracking works now.",closed
+T771,7841616928,2026-12-11T13:47:55,whatsapp,Can you dispatch my order urgently? Still showing packed.,open
+T772,8422535841,2026-11-22T02:16:55,phone,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T773,8016571208,2026-12-03T13:43:55,whatsapp,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T774,7835030564,2026-12-08T13:58:55,phone,I want a refund or replacement for the item I received.,open
+T775,6993136565,2026-11-17T09:27:55,phone,"Refund confirmation received, thank you for the support.",closed
+T776,8528669296,2026-11-27T00:05:55,whatsapp,"Refund confirmation received, thank you for the support.",closed
+T777,9448183219,2026-11-26T01:07:55,whatsapp,"Refund confirmation received, thank you for the support.",closed
+T778,8731585149,2026-12-08T01:36:55,whatsapp,My order has not arrived yet. Please check with the courier.,open
+T779,9326773602,2026-12-12T10:26:55,phone,"I never got my coffee, refund please",open
+T780,7371473210,2026-11-30T18:57:55,phone,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T781,7995342836,2026-12-08T00:07:55,phone,When will my order arrive? It has been in transit for days.,open
+T782,6072832684,2026-12-10T02:55:55,phone,Received the parcel today. How do I initiate a return?,open
+T783,6113055488,2026-12-09T19:30:55,email,Received the parcel today. How do I initiate a return?,open
+T784,9606071596,2026-12-11T02:27:55,email,My order was returned to origin without a delivery attempt. Please help.,open
+T785,9823374989,2026-12-12T06:45:55,email,When will my order be shipped? Waiting for dispatch.,open
+T786,8460953962,2026-12-10T03:07:55,email,I want a refund or replacement for the item I received.,open
+T787,6046226567,2026-12-13T10:59:55,email,Can you dispatch my order urgently? Still showing packed.,open
+T788,9179080759,2026-12-10T08:30:55,phone,When will my order arrive? It has been in transit for days.,open
+T789,8620672400,2026-11-15T18:10:55,phone,"Thanks for sharing the AWB number, tracking works now.",closed
+T790,9204179291,2026-11-21T08:54:55,whatsapp,"Thanks for sharing the AWB number, tracking works now.",closed
+T791,9317310967,2026-12-10T05:43:55,whatsapp,When will my refund be processed for the returned item?,open
+T792,8389083863,2026-12-13T07:35:55,phone,Where is my order? Tracking has not updated.,open
+T793,9422410988,2026-12-08T04:13:55,whatsapp,"I received my order, but one item seems damaged.",open
+T794,8752654793,2026-11-13T05:45:55,email,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T795,8330307053,2026-11-22T02:04:55,whatsapp,"Thanks for sharing the AWB number, tracking works now.",closed
+T796,9277038430,2026-12-09T14:15:55,email,I want a refund for my returned order.,open
+T797,8209690295,2026-12-07T05:35:55,email,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T798,7569902355,2026-12-10T17:04:55,email,Where is my order? Tracking has not updated.,open
+T799,8346800722,2026-12-05T03:29:55,whatsapp,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T800,6923226025,2026-12-08T22:05:55,phone,Received the parcel today. How do I initiate a return?,open
+T801,9467866912,2026-12-07T09:39:55,phone,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T802,9914856467,2026-12-09T04:16:55,whatsapp,"I received my order, thank you! Need an invoice copy.",open
+T803,6234456557,2026-12-10T11:02:55,whatsapp,When will my refund be processed for the returned item?,open
+T804,9643171390,2026-12-09T13:31:55,whatsapp,"Order placed a few days ago, please share shipping update.",open
+T805,9618175344,2026-11-24T07:29:55,email,"Issue resolved over call, appreciate the quick help.",closed
+T806,6785289226,2026-12-11T12:30:55,email,Where is my order? Tracking has not updated.,open
+T807,7939982455,2026-12-09T01:24:55,phone,Received the parcel today. How do I initiate a return?,open
+T808,7621689363,2026-12-09T21:30:55,phone,"I never got my coffee, refund please",open
+T809,6312241797,2026-12-08T17:09:55,phone,"I received my order, thank you! Need an invoice copy.",open
+T810,7571928565,2026-12-11T10:13:55,email,Received the parcel today. How do I initiate a return?,open
+T811,9863536541,2026-11-18T20:53:55,whatsapp,"Refund confirmation received, thank you for the support.",closed
+T812,8755037589,2026-12-08T17:22:55,whatsapp,"AWB tracking seems stuck, where is my parcel?",open
+T813,7795137116,2026-11-28T06:23:55,phone,"I received my order. Everything looks great, thanks!",closed
+T814,8847818913,2026-11-27T13:31:55,whatsapp,"I received my order. Everything looks great, thanks!",closed
+T815,6752895392,2026-12-09T00:39:55,email,When will my order be shipped? Waiting for dispatch.,open
+T816,9937618478,2026-11-17T13:51:55,email,"Thanks for sharing the AWB number, tracking works now.",closed
+T817,9827553942,2026-12-04T04:47:55,whatsapp,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T818,9491905865,2026-12-13T02:08:55,email,"I received my order, but one item seems damaged.",open
+T819,9620034244,2026-12-13T06:14:55,phone,My order has not arrived yet. Please check with the courier.,open
+T820,6806867177,2026-12-09T10:39:55,email,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T821,7124782613,2026-12-11T15:01:55,whatsapp,"I received my order, but one item seems damaged.",open
+T822,7922220644,2026-12-11T13:32:55,email,"I received my order, but one item seems damaged.",open
+T823,8168739774,2026-12-11T17:23:55,whatsapp,"I received my order, but one item seems damaged.",open
+T824,6881914858,2026-12-08T14:28:55,phone,When will my order arrive? It has been in transit for days.,open
+T825,9429396856,2026-12-07T10:46:55,whatsapp,"I received my order. Everything looks great, thanks!",closed
+T826,6043315410,2026-12-12T06:58:55,whatsapp,My order was returned to origin without a delivery attempt. Please help.,open
+T827,8075626368,2026-12-11T09:01:55,email,When will my order arrive? It has been in transit for days.,open
+T828,7599281615,2026-11-14T08:24:55,whatsapp,"I received my order. Everything looks great, thanks!",closed
+T829,6848588006,2026-11-29T00:51:55,email,"Thanks for sharing the AWB number, tracking works now.",closed
+T830,8644249363,2026-12-11T09:02:55,email,"I received my order, but one item seems damaged.",open
+T831,6984789611,2026-12-09T00:07:55,whatsapp,I want a refund or replacement for the item I received.,open
+T832,6392855749,2026-12-10T08:17:55,whatsapp,Can you dispatch my order urgently? Still showing packed.,open
+T833,6046618398,2026-11-28T07:07:55,email,"Issue resolved over call, appreciate the quick help.",closed
+T834,6174648877,2026-11-19T07:17:55,phone,"Refund confirmation received, thank you for the support.",closed
+T835,9883552312,2026-12-03T19:04:55,whatsapp,"Thanks for sharing the AWB number, tracking works now.",closed
+T836,9464989319,2026-12-10T16:23:55,email,"I received my order, thank you! Need an invoice copy.",open
+T837,6407905696,2026-11-28T03:58:55,whatsapp,"Refund confirmation received, thank you for the support.",closed
+T838,9727889579,2026-12-12T02:44:55,whatsapp,Can you dispatch my order urgently? Still showing packed.,open
+T839,8765991624,2026-12-07T18:36:55,email,"Issue resolved over call, appreciate the quick help.",closed
+T840,9002578729,2026-12-10T22:44:55,email,Where is my order? Tracking has not updated.,open
+T841,8767242388,2026-12-08T16:11:55,whatsapp,Received the parcel today. How do I initiate a return?,open
+T842,8499118773,2026-12-11T02:07:55,phone,Received the parcel today. How do I initiate a return?,open
+T843,8053021465,2026-12-11T07:59:55,phone,"I received my order, but one item seems damaged.",open
+T844,8120216979,2026-12-04T17:38:55,phone,"Refund confirmation received, thank you for the support.",closed
+T845,6551256746,2026-11-16T07:25:55,email,"Thanks for sharing the AWB number, tracking works now.",closed
+T846,8637454589,2026-12-09T20:25:55,email,"AWB tracking seems stuck, where is my parcel?",open
+T847,8827422579,2026-12-13T08:53:55,email,"AWB tracking seems stuck, where is my parcel?",open
+T848,8181599706,2026-12-02T14:54:55,phone,"Refund confirmation received, thank you for the support.",closed
+T849,9522047277,2026-12-01T07:52:55,email,"Thanks for sharing the AWB number, tracking works now.",closed
+T850,9548687403,2026-12-08T15:07:55,whatsapp,"Order placed a few days ago, please share shipping update.",open
+T851,9983584168,2026-11-26T11:09:55,phone,"I received my order. Everything looks great, thanks!",closed
+T852,9438983640,2026-12-08T22:57:55,phone,I want a refund or replacement for the item I received.,open
+T853,6812914283,2026-12-08T17:30:55,email,"Delivery is taking too long, please help expedite my shipment.",open
+T854,6199758172,2026-12-07T22:29:55,whatsapp,"I received my order, but one item seems damaged.",open
+T855,7188888067,2026-12-08T00:29:55,whatsapp,When will my order be shipped? Waiting for dispatch.,open
+T856,9797968868,2026-12-11T23:26:55,email,Received the parcel today. How do I initiate a return?,open
+T857,7016579055,2026-12-13T11:17:55,phone,When will my order arrive? It has been in transit for days.,open
+T858,6851612275,2026-11-21T16:33:55,phone,"Refund confirmation received, thank you for the support.",closed
+T859,7775901751,2026-11-16T05:58:55,whatsapp,"Refund confirmation received, thank you for the support.",closed
+T860,6439533942,2026-12-11T01:44:55,whatsapp,Where is my order? It still shows packed.,open
+T861,9967054668,2026-11-14T00:09:55,whatsapp,"Thanks for sharing the AWB number, tracking works now.",closed
+T862,9201836675,2026-12-11T14:57:55,phone,My order has not arrived yet. Please check with the courier.,open
+T863,7387584282,2026-12-11T02:21:55,whatsapp,I want a refund or replacement for the item I received.,open
+T864,6154379937,2026-12-04T14:35:55,phone,"Refund confirmation received, thank you for the support.",closed
+T865,7099770088,2026-11-19T05:34:55,whatsapp,"Issue resolved over call, appreciate the quick help.",closed
+T866,7271111615,2026-12-10T21:40:55,phone,"Delivery is taking too long, please help expedite my shipment.",open
+T867,7932525002,2026-12-11T18:08:55,phone,"I never got my coffee, refund please",open
+T868,9207016016,2026-11-21T00:29:55,phone,"Thanks for sharing the AWB number, tracking works now.",closed
+T869,9318699938,2026-12-09T16:38:55,phone,Where is my order? Tracking has not updated.,open
+T870,6562890028,2026-12-11T19:27:55,whatsapp,I want a refund or replacement for the item I received.,open
+T871,6813767426,2026-12-13T09:12:55,phone,"AWB tracking seems stuck, where is my parcel?",open
+T872,8498182992,2026-12-08T06:58:55,phone,Received the parcel today. How do I initiate a return?,open
+T873,7146270482,2026-12-13T08:20:55,whatsapp,Where is my order? It still shows packed.,open
+T874,8102707903,2026-12-11T22:36:55,phone,My order was returned to origin without a delivery attempt. Please help.,open
+T875,9433218196,2026-12-08T07:51:55,email,Received the parcel today. How do I initiate a return?,open
+T876,8918785191,2026-12-11T12:42:55,phone,Where is my order? Tracking has not updated.,open
+T877,7352408240,2026-12-12T15:31:55,whatsapp,"Order placed a few days ago, please share shipping update.",open
+T878,8681579812,2026-11-20T08:32:55,whatsapp,"Refund confirmation received, thank you for the support.",closed
+T879,7034471349,2026-12-07T11:09:55,whatsapp,"Issue resolved over call, appreciate the quick help.",closed
+T880,8206038505,2026-11-18T15:57:55,phone,"Issue resolved over call, appreciate the quick help.",closed
+T881,8741608989,2026-12-08T04:53:55,whatsapp,"I received my order. Everything looks great, thanks!",closed
+T882,7677005184,2026-12-04T21:59:55,email,"I received my order. Everything looks great, thanks!",closed
+T883,8710947775,2026-11-26T21:32:55,phone,"I received my order. Everything looks great, thanks!",closed
+T884,9950052812,2026-11-20T13:19:55,email,"Issue resolved over call, appreciate the quick help.",closed
+T885,7405153195,2026-12-10T21:37:55,phone,"I received my order, but one item seems damaged.",open
+T886,9793597820,2026-11-22T05:38:55,whatsapp,"Thanks for sharing the AWB number, tracking works now.",closed
+T887,6267658617,2026-11-29T08:30:55,email,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T888,9981794695,2026-12-08T17:28:55,email,Received the parcel today. How do I initiate a return?,open
+T889,7309251142,2026-12-06T07:36:55,phone,"Issue resolved over call, appreciate the quick help.",closed
+T890,6262473178,2026-12-10T23:28:55,phone,"I received my order, thank you! Need an invoice copy.",open
+T891,9478596969,2026-12-06T07:38:55,whatsapp,"Refund confirmation received, thank you for the support.",closed
+T892,6761847230,2026-11-20T17:15:55,whatsapp,"I received my order. Everything looks great, thanks!",closed
+T893,7876963938,2026-11-24T16:39:55,whatsapp,"Thanks for sharing the AWB number, tracking works now.",closed
+T894,6236887676,2026-12-11T12:27:55,whatsapp,"I received my order, thank you! Need an invoice copy.",open
+T895,9107139660,2026-11-19T05:14:55,whatsapp,"Refund confirmation received, thank you for the support.",closed
+T896,9712748467,2026-11-14T19:21:55,email,"I received my order. Everything looks great, thanks!",closed
+T897,6080869782,2026-12-10T23:10:55,email,"Delivery is taking too long, please help expedite my shipment.",open
+T898,6461200471,2026-11-20T12:19:55,phone,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T899,7277221704,2026-12-07T18:03:55,email,"I received my order. Everything looks great, thanks!",closed
+T900,6109324808,2026-11-18T02:27:55,phone,"I received my order. Everything looks great, thanks!",closed
+T901,9010943969,2026-12-01T18:25:55,whatsapp,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T902,8222591365,2026-12-12T16:19:55,whatsapp,Where is my order? It still shows packed.,open
+T903,9904966319,2026-11-29T13:08:55,phone,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T904,6924991251,2026-11-27T12:08:55,phone,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T905,8244472126,2026-12-11T09:14:55,whatsapp,My order has not arrived yet. Please check with the courier.,open
+T906,7353462475,2026-11-16T04:37:55,whatsapp,"Refund confirmation received, thank you for the support.",closed
+T907,6736576615,2026-12-10T22:48:55,whatsapp,"Order placed a few days ago, please share shipping update.",open
+T908,9080996930,2026-11-20T20:56:55,phone,"Refund confirmation received, thank you for the support.",closed
+T909,7424932149,2026-11-23T03:07:55,email,"Issue resolved over call, appreciate the quick help.",closed
+T910,7478872874,2026-11-20T19:20:55,whatsapp,"Issue resolved over call, appreciate the quick help.",closed
+T911,6480162456,2026-12-08T17:50:55,phone,Where is my order? Tracking has not updated.,open
+T912,8520566474,2026-12-10T16:36:55,email,Received the parcel today. How do I initiate a return?,open
+T913,9166088019,2026-12-09T04:38:55,whatsapp,I want a refund or replacement for the item I received.,open
+T914,6524372805,2026-11-24T17:48:55,whatsapp,"Where is my order? Update: got delivered just now, closing ticket.",closed
+T915,7654722698,2026-12-10T09:46:55,phone,Received the parcel today. How do I initiate a return?,open
+T916,6766506180,2026-12-13T06:10:55,whatsapp,My order was returned to origin without a delivery attempt. Please help.,open
+T917,7678544587,2026-12-13T04:40:55,phone,Where is my order? It still shows packed.,open
+T918,9943114262,2026-11-13T07:34:55,email,"I received my order. Everything looks great, thanks!",closed
+T919,8361386120,2026-12-12T06:32:55,phone,"AWB tracking seems stuck, where is my parcel?",open
+T920,8148951343,2026-12-13T13:54:55,email,"I received my order, thank you! Need an invoice copy.",open
+T921,7047735866,2026-12-08T05:43:55,whatsapp,Where is my order? It still shows packed.,open
+T922,8386922219,2026-12-12T23:08:55,whatsapp,"I received my order, but one item seems damaged.",open
+T923,8356939290,2026-12-13T02:39:55,phone,"I received my order, thank you! Need an invoice copy.",open
+T924,8247546913,2026-12-11T21:25:55,whatsapp,"I received my order, but one item seems damaged.",open
+T925,9876543210,2026-12-11T14:00:55,email,When will my order arrive? It has been in transit for days.,open
