@@ -961,8 +961,16 @@ padding-bottom: 0.7rem;
 div[data-testid="stBottom"] > div {
 background-color: transparent !important;
 }
+div[data-testid="stChatInput"],
+div[data-testid="stChatInput"] > div,
+div[data-testid="stChatInputTextArea"],
+div[data-testid="stChatInputTextArea"] > div,
+div[data-testid="stChatInput"] [data-baseweb="textarea"],
+div[data-testid="stChatInput"] [data-baseweb="base-input"] {
+background-color: #FFFFFF !important;
+}
 div[data-testid="stChatInput"] {
-background-color: var(--soft-white);
+background-color: #FFFFFF !important;
 border: 1.5px solid rgba(199, 139, 74, 0.6);
 border-radius: 18px;
 box-shadow: 0 8px 24px rgba(50, 25, 15, 0.09);
@@ -974,7 +982,8 @@ box-shadow: 0 0 0 3px rgba(199, 139, 74, 0.26);
 }
 div[data-testid="stChatInputTextArea"] textarea {
 color: var(--text-primary) !important;
-background-color: transparent !important;
+background-color: #FFFFFF !important;
+caret-color: var(--espresso) !important;
 font-size: 0.94rem !important;
 }
 div[data-testid="stChatInputTextArea"] textarea::placeholder {
