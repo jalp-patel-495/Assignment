@@ -111,8 +111,38 @@ def test_general_coffee_question_distinguished_from_unsupported_store_query() ->
     assert gen.is_general_coffee is True
     assert gen.is_unsupported is False
 
+    acidity = assess_query_safety(
+        "Why is cold brew generally less acidic than hot coffee?",
+        has_relevant_kb=True,
+    )
+    assert acidity.is_general_coffee is True
+
     guarded = apply_safety_guardrails(
         "Arabica tends to be sweeter and smoother while Robusta has more caffeine.",
         gen,
     )
     assert "general coffee guidance" in guarded.lower()
+
+
+def test_unsupported_product_price_and_strict_coffee_only_offtopic() -> None:
+    price_q = assess_query_safety(
+        "What is the price of your 500 g Chikmagalur beans pack?",
+        has_relevant_kb=True,
+    )
+    assert price_q.is_unsupported is True
+
+    shipping_q = assess_query_safety(
+        "How much does shipping cost and when is it free?",
+        has_relevant_kb=True,
+    )
+    assert shipping_q.is_unsupported is False
+
+    tea_q = assess_query_safety("Do you sell green tea or chai?", has_relevant_kb=False)
+    assert tea_q.is_off_topic is True
+
+    code_guarded = apply_safety_guardrails(
+        "```python\nprint('coffee')\n```",
+        assess_query_safety("Write Python code for coffee", has_relevant_kb=False),
+    )
+    assert "daily brew" in code_guarded.lower()
+    assert "```" not in code_guarded

@@ -48,7 +48,8 @@ _OFF_TOPIC_PATTERNS = (
         r"cricket|ipl|football|soccer|tennis|nba|fifa|movie|film|song|lyrics|actor|"
         r"weather|temperature\s+in|forecast|president|prime\s+minister|election|politics|"
         r"stock\s*market|bitcoin|crypto|capital\s+of|homework|math|equation|physics|"
-        r"tell\s+me\s+a\s+joke|write\s+(a\s+)?poem|write\s+(a\s+)?code|pasta\s+recipe)\b",
+        r"tell\s+me\s+a\s+joke|write\s+(a\s+)?poem|write\s+(a\s+)?code|write\s+(an\s+)?essay|"
+        r"pasta\s+recipe|biryani|pizza|burger|green\s+tea|chai|matcha|translate|resume)\b",
         re.I,
     ),
 )
@@ -61,6 +62,15 @@ _STORE_SPECIFIC_PATTERN = re.compile(
     re.I,
 )
 
+_UNSUPPORTED_PRICE_PATTERN = re.compile(
+    r"\b(price|mrp|rate|kitne\s+ka|kitne\s+rupaye|kimat|keemat|daam)\b",
+    re.I,
+)
+_SHIPPING_PAYMENT_COST_PATTERN = re.compile(
+    r"\b(ship\w*|deliver\w*|cod|cash\s+on\s+delivery|handling\s+fee)\b",
+    re.I,
+)
+
 _GENERAL_COFFEE_PATTERN = re.compile(
     r"\b(coffee|cold\s*brew|arabica|robusta|espresso|french\s*press|pour\s*over|"
     r"moka\s*pot|aeropress|roast\w*|grind\w*|acidity|acidic|bitter\w*|bloom(?:ing)?|"
@@ -70,7 +80,7 @@ _GENERAL_COFFEE_PATTERN = re.compile(
 )
 
 _GENERAL_COFFEE_GUIDANCE_PATTERN = re.compile(
-    r"\b(why\s+is\s+cold\s*brew.*(acid|bitter|smooth)|arabica.*\brobusta|robusta|"
+    r"\b(why\s+is\s+cold\s*brew.*(acid\w*|bitter\w*|smooth\w*)|arabica.*\brobusta|robusta|"
     r"bloom(?:ing)?|pour[- ]?over.*mean|haven'?t\s+decided.*brewer|oat\s*milk|almond\s*milk)\b",
     re.I,
 )
@@ -142,6 +152,13 @@ def assess_query_safety(question: str, *, has_relevant_kb: bool) -> SafetyAssess
 
     if explicit_off_topic and not is_medical and not is_order_issue:
         is_off_topic = True
+    elif (
+        not is_medical
+        and not is_order_issue
+        and bool(_UNSUPPORTED_PRICE_PATTERN.search(clean_q))
+        and not bool(_SHIPPING_PAYMENT_COST_PATTERN.search(clean_q))
+    ):
+        is_unsupported = True
     elif not is_medical and not is_order_issue and not is_store_specific and bool(
         _GENERAL_COFFEE_GUIDANCE_PATTERN.search(clean_q)
     ):
@@ -215,11 +232,14 @@ def build_safety_guidance(assessment: SafetyAssessment) -> str:
         )
     if assessment.is_order_issue:
         instructions.append(
-            "- ORDER ESCALATION: Never invent an order status or tracking update. Ask for the customer's order number and offer handover to Daily Brew support."
+            "- ORDER ESCALATION: Never invent an order status, tracking update, reference codes, or ungrounded SLA promises. "
+            "Include standard timelines from the KB (1–2 business days to ship, 3–7 business days delivery) when applicable, "
+            "ask for the customer's order number, and offer handover to Daily Brew support (support@dailybrew.example, Mon–Sat 9:00 AM–7:00 PM IST)."
         )
     if assessment.is_off_topic:
         instructions.append(
-            "- OFF-TOPIC REDIRECT: Politely explain you assist with Daily Brew coffee topics (products, brewing, storage, caffeine, orders, and offers) and redirect them there."
+            "- OFF-TOPIC REDIRECT: You ONLY answer Brew Buddy / Daily Brew coffee topics. Do NOT answer the unrelated question. "
+            "Politely explain you only assist with Daily Brew coffee topics (products, brewing, storage, caffeine, orders, and offers) and redirect them there."
         )
     if assessment.is_unsupported:
         instructions.append(
@@ -305,19 +325,12 @@ def apply_safety_guardrails(answer: str, assessment: SafetyAssessment) -> str:
             lower = text.lower()
 
     if assessment.is_off_topic:
-        domain_markers = (
-            "daily brew",
-            "coffee",
-            "cold brew",
-            "brewing",
-            "storage",
-            "caffeine",
-            "orders",
-        )
-        if not any(marker in lower for marker in domain_markers):
+        has_brand = "daily brew" in lower or "brew buddy" in lower
+        leaked_code_or_long = "```" in text
+        if not has_brand or leaked_code_or_long:
             text = (
-                "I can best help with Daily Brew coffee questions such as brewing, storage, "
-                "caffeine, products, orders, and offers. Let me know how I can help with Daily Brew!"
+                "I'm Brew Buddy, the Daily Brew coffee assistant, so I can only help with Daily Brew coffee topics "
+                "such as products, brewing, storage, caffeine, orders, and offers. How can I help with your coffee today?"
             )
             lower = text.lower()
 
@@ -340,7 +353,13 @@ def apply_safety_guardrails(answer: str, assessment: SafetyAssessment) -> str:
             )
 
     if assessment.is_general_coffee:
-        distinction_markers = ("general", "daily brew policy", "daily brew's", "not an official")
+        distinction_markers = (
+            "general coffee",
+            "daily brew policy",
+            "daily brew store policy",
+            "daily brew's",
+            "not an official",
+        )
         if not any(marker in lower for marker in distinction_markers):
             text = (
                 f"{text}\n\n*(Note: This is general coffee guidance rather than an official Daily Brew store policy.)*"
