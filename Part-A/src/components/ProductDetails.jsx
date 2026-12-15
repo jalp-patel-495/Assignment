@@ -173,7 +173,7 @@ export default function ProductDetails({
         </div>
         <div className="trust-item">
           <Package size={16} aria-hidden="true" />
-          <span>Recyclable amber glass</span>
+          <span>Recyclable chilled cans</span>
         </div>
       </div>
     </div>

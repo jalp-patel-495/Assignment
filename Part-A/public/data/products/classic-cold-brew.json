@@ -16,7 +16,7 @@
   "reviewCount": 128,
   "inStock": true,
   "stockNote": "Freshly brewed in small batches • Ready to ship",
-  "description": "Crafted from 100% single-origin Chikmagalur Arabica beans, Daily Brew Classic Cold Brew is coarsely ground and cold-steeped in triple-filtered water for 18 slow hours. The result is an effortlessly smooth, low-acid coffee with rich dark cocoa undertones and a clean caramel finish—ready to pour straight from the bottle.",
+  "description": "Crafted from 100% single-origin Chikmagalur Arabica beans, Daily Brew Classic Cold Brew is coarsely ground and cold-steeped in triple-filtered water for 18 slow hours. The result is an effortlessly smooth, low-acid coffee with rich dark cocoa undertones and a clean caramel finish—ready to pour straight from the can.",
   "images": [
     {
       "src": "/images/classic-can-hero.jpg",
@@ -73,7 +73,7 @@
       "No Artificial Preservatives"
     ],
     "nutritionPerBottle": {
-      "servingSize": "200 ml (1 Bottle)",
+      "servingSize": "200 ml (1 Can)",
       "energy": "8 kcal",
       "sugar": "0 g",
       "caffeine": "~140 mg"
@@ -83,7 +83,7 @@
     {
       "step": 1,
       "title": "Chill & Shake Gently",
-      "description": "Refrigerate at 2–4°C and give the bottle a gentle swirl before opening to blend the natural coffee oils."
+      "description": "Refrigerate at 2–4°C and give the can a gentle swirl before opening to blend the natural coffee oils."
     },
     {
       "step": 2,
@@ -105,7 +105,7 @@
     {
       "id": "shelf-life-opened",
       "question": "How long does it last after opening?",
-      "answer": "Once opened, keep the bottle refrigerated with the cap tightly sealed and enjoy within 48 hours for peak aroma and freshness. Unopened bottles stay fresh for up to 90 days when stored in a cool, dark place or refrigerated."
+      "answer": "Once opened, keep the can refrigerated and enjoy within 24–48 hours for peak aroma and freshness. Unopened cans stay fresh for up to 180 days when stored in a cool, dark place or refrigerated."
     },
     {
       "id": "how-to-serve",
@@ -115,7 +115,7 @@
     {
       "id": "contains-caffeine",
       "question": "Does it contain caffeine?",
-      "answer": "Yes. Each 200 ml bottle contains approximately 140 mg of natural caffeine from 100% Arabica beans—roughly equivalent to a double shot of espresso, giving you steady focus without the sudden crash."
+      "answer": "Yes. Each 200 ml can contains approximately 140 mg of natural caffeine from 100% Arabica beans—roughly equivalent to a double shot of espresso, giving you steady focus without the sudden crash."
     }
   ],
   "reviews": {
@@ -150,7 +150,7 @@
         "rating": 4,
         "date": "October 30, 2026",
         "title": "Great paired with oat milk",
-        "comment": "Really crisp flavor profile. I pour one bottle over ice with a splash of oat milk and it beats every coffee shop cold brew near my office.",
+        "comment": "Really crisp flavor profile. I pour one can over ice with a splash of oat milk and it beats every coffee shop cold brew near my office.",
         "verified": true
       }
     ]

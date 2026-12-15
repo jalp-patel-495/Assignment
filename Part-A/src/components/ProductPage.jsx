@@ -255,8 +255,8 @@ export default function ProductPage({
                   Daily Brew began with a simple obsession: cold brew shouldn’t taste
                   burnt, watery, or overly sweet. We partner directly with shade-grown
                   Arabica farms in Chikmagalur, roast in micro-batches, and steep every
-                  drop in cold triple-filtered water for 18 hours before bottling in
-                  UV-protective amber glass.
+                  drop in cold triple-filtered water for 18 hours before sealing in
+                  UV-protective chilled aluminum cans.
                 </p>
               </div>
               <div className="story-stats">
@@ -274,7 +274,7 @@ export default function ProductPage({
                 </div>
                 <div className="story-stat-card">
                   <strong>200 ml</strong>
-                  <span>Ready-to-pour glass bottles</span>
+                  <span>Ready-to-pour chilled cans</span>
                 </div>
               </div>
             </div>

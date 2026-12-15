@@ -16,16 +16,16 @@
   "reviewCount": 94,
   "inStock": true,
   "stockNote": "Small-batch hazelnut infusion • Ready to ship",
-  "description": "Our signature Chikmagalur Arabica cold brew elevated with natural roasted hazelnut essence. Slow-steeped for 18 hours and subtly balanced without heavy syrups, Daily Brew Hazelnut Cold Brew delivers warm praline aroma, silky mouthfeel, and crisp coffee clarity in every 200 ml chilled bottle.",
+  "description": "Our signature Chikmagalur Arabica cold brew elevated with natural roasted hazelnut essence. Slow-steeped for 18 hours and subtly balanced without heavy syrups, Daily Brew Hazelnut Cold Brew delivers warm praline aroma, silky mouthfeel, and crisp coffee clarity in every 200 ml chilled can.",
   "images": [
     {
-      "src": "/images/hazelnut-cream-hero.jpg",
-      "alt": "Daily Brew Hazelnut Cold Brew 200 ml matte cream and copper bottle beside an iced hazelnut cold brew glass on dark walnut wood",
-      "caption": "200 ml Hazelnut Infusion"
+      "src": "/images/hazelnut-can-hero.jpg",
+      "alt": "Daily Brew Hazelnut Cold Brew 200 ml matte copper and cream can beside an iced hazelnut cold brew glass on dark walnut wood",
+      "caption": "200 ml Hazelnut Cold Brew Can"
     },
     {
-      "src": "/images/hazelnut-walnut-pack-v2.jpg",
-      "alt": "Daily Brew Hazelnut Cold Brew 200 ml × 6 pack espresso-and-gold gift box with roasted hazelnuts",
+      "src": "/images/hazelnut-can-pack.jpg",
+      "alt": "Daily Brew Hazelnut Cold Brew 200 ml × 6 pack carrier box of chilled cans with roasted hazelnuts",
       "caption": "200 ml × 6 Pack Box"
     },
     {
@@ -81,7 +81,7 @@
       "Contains Hazelnut Extract"
     ],
     "nutritionPerBottle": {
-      "servingSize": "200 ml (1 Bottle)",
+      "servingSize": "200 ml (1 Can)",
       "energy": "22 kcal",
       "sugar": "1.8 g",
       "caffeine": "~135 mg"
@@ -91,7 +91,7 @@
     {
       "step": 1,
       "title": "Chill Thoroughly",
-      "description": "Keep refrigerated at 2–4°C and invert the bottle twice gently to awaken the roasted hazelnut aroma."
+      "description": "Keep refrigerated at 2–4°C and invert the can twice gently to awaken the roasted hazelnut aroma."
     },
     {
       "step": 2,
@@ -113,17 +113,17 @@
     {
       "id": "shelf-life-opened",
       "question": "How long does it last after opening?",
-      "answer": "Store any opened bottle in the refrigerator with the cap secured and consume within 48 hours. Unopened bottles have a 90-day shelf life when stored away from direct heat and sunlight."
+      "answer": "Store any opened can in the refrigerator and consume within 24–48 hours. Unopened cans have a 180-day shelf life when stored away from direct heat and sunlight."
     },
     {
       "id": "how-to-serve",
       "question": "How should I serve it?",
-      "answer": "It is crafted to be enjoyed straight over ice, chilled right out of the bottle. For a creamier café-style drink, splash in chilled milk, almond milk, or oat milk."
+      "answer": "It is crafted to be enjoyed straight over ice, chilled right out of the can. For a creamier café-style drink, splash in chilled milk, almond milk, or oat milk."
     },
     {
       "id": "contains-caffeine",
       "question": "Does it contain caffeine?",
-      "answer": "Yes. Each 200 ml bottle provides about 135 mg of naturally occurring caffeine from Chikmagalur Arabica beans, offering calm, steady focus throughout your day."
+      "answer": "Yes. Each 200 ml can provides about 135 mg of naturally occurring caffeine from Chikmagalur Arabica beans, offering calm, steady focus throughout your day."
     }
   ],
   "reviews": {

@@ -13,7 +13,7 @@ export const DELIVERY_STAGES = [
   {
     id: 'packed',
     label: 'Brewed & Chilled Pack',
-    detail: 'Freshly bottled, sealed, and packed in insulated ice-gel sleeves.',
+    detail: 'Freshly canned, sealed, and packed in insulated ice-gel sleeves.',
   },
   {
     id: 'out_for_delivery',

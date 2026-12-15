@@ -54,7 +54,7 @@ export default function Ingredients({ ingredients }) {
             <div className="nutrition-card">
               <h3 className="nutrition-title">Nutrition Facts</h3>
               <p className="nutrition-serving">
-                Serving size: {nutrition.servingSize || '200 ml (1 Bottle)'}
+                Serving size: {nutrition.servingSize || '200 ml (1 Can)'}
               </p>
 
               <dl className="nutrition-table">

@@ -14,7 +14,7 @@ export default function HowToServe({ steps = [] }) {
             How to Serve
           </h2>
           <p className="section-subtitle">
-            Ready to pour straight from the bottle—no brewing equipment required.
+            Ready to pour straight from the can—no brewing equipment required.
           </p>
         </div>
 
