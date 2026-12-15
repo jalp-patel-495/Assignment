@@ -798,55 +798,71 @@ justify-content: flex-end !important;
 margin-top: -0.25rem !important;
 margin-bottom: 0.45rem !important;
 }
-.typing-card {
-background-color: var(--soft-white);
-border: 1px solid var(--border-warm);
-border-radius: 20px 20px 20px 4px;
-padding: 0.95rem 1.15rem;
-max-width: 82%;
-box-shadow: var(--shadow-soft);
-margin-bottom: 0.75rem;
-animation: brewFadeIn 0.2s ease-out;
-}
-.typing-header {
-display: flex;
+.chatgpt-dots-only {
+display: inline-flex;
 align-items: center;
-gap: 0.5rem;
-font-size: 0.84rem;
-font-weight: 600;
-color: var(--espresso);
-margin-bottom: 0.55rem;
+padding: 0.3rem 0.25rem;
+min-height: 24px;
 }
 .typing-dots {
 display: inline-flex;
-gap: 4px;
+gap: 6px;
 align-items: center;
 }
 .typing-dots span {
-width: 6px;
-height: 6px;
+width: 8px;
+height: 8px;
 border-radius: 50%;
-background-color: var(--caramel);
+background-color: var(--espresso);
 display: inline-block;
-animation: typingBounce 1.2s infinite ease-in-out;
+animation: typingBounce 1.15s infinite ease-in-out;
 }
 .typing-dots span:nth-child(2) { animation-delay: 0.18s; }
 .typing-dots span:nth-child(3) { animation-delay: 0.36s; }
 @keyframes typingBounce {
-0%, 80%, 100% { transform: translateY(0); opacity: 0.45; }
-40% { transform: translateY(-4px); opacity: 1; }
+0%, 75%, 100% { transform: translateY(0) scale(0.85); opacity: 0.38; }
+38% { transform: translateY(-5px) scale(1.05); opacity: 1; }
 }
-.skeleton-line {
-height: 10px;
-border-radius: 999px;
-margin-top: 0.4rem;
-background: linear-gradient(90deg, #F3E5D5 25%, #FFF7ED 50%, #F3E5D5 75%);
-background-size: 200% 100%;
-animation: brewShimmer 1.4s infinite linear;
+.st-key-stop_gen_wrap {
+position: fixed !important;
+z-index: 99999 !important;
+margin: 0 !important;
+padding: 0 !important;
+width: 36px !important;
+height: 36px !important;
+opacity: 0;
+pointer-events: none;
 }
-@keyframes brewShimmer {
-from { background-position: 200% 0; }
-to { background-position: -200% 0; }
+.st-key-stop_gen_wrap.stop-ready {
+opacity: 1 !important;
+pointer-events: auto !important;
+}
+section[data-testid="stMain"] .st-key-stop_gen_wrap button,
+section[data-testid="stMain"] .st-key-stop_gen_wrap button[kind="secondary"] {
+width: 36px !important;
+height: 36px !important;
+min-height: 36px !important;
+padding: 0 !important;
+border-radius: 12px !important;
+background-color: var(--espresso) !important;
+background-image: none !important;
+color: var(--cream) !important;
+border: none !important;
+display: flex !important;
+align-items: center !important;
+justify-content: center !important;
+font-size: 13px !important;
+line-height: 1 !important;
+box-shadow: 0 2px 8px rgba(50, 25, 15, 0.18) !important;
+}
+section[data-testid="stMain"] .st-key-stop_gen_wrap button:hover {
+background-color: var(--dark-coffee) !important;
+color: var(--cream) !important;
+transform: scale(1.03);
+}
+body:has(.chatgpt-dots-only) button[data-testid="stChatInputSubmitButton"] {
+opacity: 0 !important;
+pointer-events: none !important;
 }
 section[data-testid="stMain"] div[data-testid="stButton"] > button,
 section[data-testid="stMain"] button[data-testid="stBaseButton-secondary"],
@@ -1288,26 +1304,59 @@ def _init_session_state() -> None:
             st.session_state[key] = val
 
 
-def _render_typing_skeleton(slot: Any, label: str = "Brew Buddy is brewing your answer") -> None:
-    """Display an animated typing indicator, loading skeleton, and Stop button inside slot."""
-    cleaned = "\n".join(
-        line.strip()
-        for line in f"""
-        <div class="typing-card">
-        <div class="typing-header">
-        <span>☕ {html.escape(label)}</span>
-        <span class="typing-dots"><span></span><span></span><span></span></span>
-        </div>
-        <div class="skeleton-line" style="width: 92%;"></div>
-        <div class="skeleton-line" style="width: 78%;"></div>
-        <div class="skeleton-line" style="width: 58%;"></div>
-        </div>
-        """.splitlines()
-        if line.strip()
-    )
+def _render_typing_skeleton(
+    slot: Any,
+    label: str = "Brew Buddy is brewing your answer",
+    *,
+    user_preview: str | None = None,
+) -> None:
+    """Display ChatGPT-style moving 3-dot loader and turn the input Send button into Stop."""
     with slot.container():
-        st.markdown(cleaned, unsafe_allow_html=True)
-        st.button("⏹ Stop generating", key=f"stop_gen_{st.session_state.get('scroll_nonce', 0)}")
+        if user_preview:
+            with st.chat_message("user", avatar="🧑"):
+                _render_html('<div class="role-flag-user"></div>')
+                st.markdown(user_preview)
+        with st.chat_message("assistant", avatar="☕"):
+            _render_html('<div class="role-flag-ai"></div>')
+            _render_html(
+                f'<div class="chatgpt-dots-only" title="{html.escape(label)}" '
+                'aria-label="Generating response">'
+                '<span class="typing-dots"><span></span><span></span><span></span></span>'
+                "</div>"
+            )
+        with st.container(key="stop_gen_wrap"):
+            st.button(
+                "■",
+                key=f"stop_gen_{st.session_state.get('scroll_nonce', 0)}",
+                help="Stop generating",
+            )
+        components.html(
+            """
+            <script>
+            (function() {
+              const doc = window.parent.document;
+              function placeStopBtn() {
+                const sendBtn = doc.querySelector('button[data-testid="stChatInputSubmitButton"]');
+                const stopWrap = doc.querySelector('.st-key-stop_gen_wrap');
+                if (!sendBtn || !stopWrap) return;
+                const rect = sendBtn.getBoundingClientRect();
+                if (rect.width > 0 && rect.height > 0) {
+                  stopWrap.style.left = rect.left + 'px';
+                  stopWrap.style.top = rect.top + 'px';
+                  stopWrap.style.width = rect.width + 'px';
+                  stopWrap.style.height = rect.height + 'px';
+                  stopWrap.classList.add('stop-ready');
+                }
+              }
+              placeStopBtn();
+              setTimeout(placeStopBtn, 60);
+              setTimeout(placeStopBtn, 180);
+              window.parent.addEventListener('resize', placeStopBtn);
+            })();
+            </script>
+            """,
+            height=0,
+        )
 
 
 def _submit_question(
@@ -1328,7 +1377,7 @@ def _submit_question(
     st.session_state["editing_msg_id"] = None
 
     typing_slot = st.empty()
-    _render_typing_skeleton(typing_slot)
+    _render_typing_skeleton(typing_slot, user_preview=display_text or clean_query)
     try:
         assistant_payload, error_msg = query_brew_buddy(clean_query, id_to_topic)
     finally:
